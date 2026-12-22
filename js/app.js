@@ -1,37 +1,19 @@
-import { LL2, SNAPI, slimLaunch, slimArticle, halfTravel, matchesCompany } from './shared.js';
+import { LL2, SNAPI, slimLaunch, slimArticle, slimDetail, halfTravel, matchesCompany } from './shared.js';
+import { h, link, store, json, local, money, fmt, F, ago, nameOf, COUNTRY } from './util.js';
+import { flightPage, stopFlight, rocketCards, returnLine, posts } from './flight.js';
+import { setRockets } from './rockets.js';
 
 const main = document.getElementById('main');
 const tip = document.getElementById('tip');
 const NEWS_EVERY = 5 * 60e3;      // news check
 const LAUNCHES_EVERY = 30 * 60e3; // Launch Library allows 15 free requests an hour per visitor
 
-/* ---------- helpers ---------- */
-const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const link = (u) => (/^https?:\/\//i.test(u || '') ? h(u) : '#');
-const store = {
-  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode or full */ } },
-};
-const json = async (url, opt) => { const r = await fetch(url, opt); if (!r.ok) throw new Error(r.status); return r.json(); };
-const local = (name) => json(`data/${name}`, { cache: 'no-cache' }).catch(() => null);
-const money = (m) => (m == null ? null : m >= 1000 ? `$${(m / 1000).toFixed(m >= 10000 ? 0 : 1).replace(/\.0$/, '')}B` : `$${Math.round(m)}M`);
-const fmt = (o) => new Intl.DateTimeFormat('en-GB', o);
-const F = {
-  day: fmt({ weekday: 'short', day: 'numeric', month: 'short' }), full: fmt({ day: 'numeric', month: 'short', year: 'numeric' }),
-  time: fmt({ hour: '2-digit', minute: '2-digit' }), month: fmt({ month: 'long', year: 'numeric' }), tz: fmt({ timeZoneName: 'short', hour: '2-digit' }),
-};
-const ago = (iso) => {
-  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60e3));
-  return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.floor(m / 60)} hr ago` : F.full.format(new Date(iso));
-};
-const nameOf = (c) => c.short || c.name;
-const COUNTRY = { US: 'United States', NZ: 'New Zealand', FR: 'France', DE: 'Germany', IT: 'Italy', NO: 'Norway', CA: 'Canada', JP: 'Japan', CN: 'China', IN: 'India' };
-
 /* ---------- data ---------- */
-const S = { companies: [], records: {}, recordsAt: null, year: null, history: [], upcoming: [], past: [], launchesAt: null, launchError: false, articles: [], newsAt: null, newsError: false, extra: {} };
+const S = { companies: [], records: {}, recordsAt: null, year: null, history: [], upcoming: [], past: [], launchesAt: null, launchError: false, articles: [], newsAt: null, newsError: false, extra: {}, details: {}, detailsAt: null, top: [] };
 
 async function loadLocal() {
-  const [c, r, y, hist, l, n] = await Promise.all(['companies.json', 'records.json', 'year.json', 'history.json', 'launches.json', 'news.json'].map(local));
+  const [c, r, y, hist, l, n, d, rk, ph] = await Promise.all(['companies.json', 'records.json', 'year.json', 'history.json', 'launches.json', 'news.json', 'details.json', 'rockets.json', 'photos.json'].map(local));
+  S.details = d?.items || {}; S.detailsAt = d?.updated; S.top = c?.top || []; setRockets(rk?.rockets, ph);
   S.companies = c?.companies || []; S.checked = c?.checked;
   S.records = r?.records || {}; S.recordsAt = r?.updated;
   S.year = y?.launches?.length ? y : null; S.history = hist || [];
@@ -55,6 +37,26 @@ function useLaunches(d) {
   const seen = new Set(d.prev.map((l) => l.id));
   S.past = [...d.prev, ...(S.year?.launches || []).filter((l) => !seen.has(l.id))];
 }
+const inFlight = (d) => { const t = (Date.now() - new Date(d.net)) / 1000; const end = Math.max(3600, d.timeline.at(-1)?.t || 0) + 7200; return t > -7200 && t < end; };
+// Full record for one launch: the saved copy when it is recent enough, otherwise straight from Launch Library.
+async function getDetail(id) {
+  const kept = store.get('details') || {}; let best = S.details[id] ? { at: S.detailsAt, d: S.details[id] } : null;
+  if (kept[id] && (!best || kept[id].at > best.at)) best = kept[id];
+  const age = best ? Date.now() - new Date(best.at) : Infinity;
+  const settled = best && best.d.outcome !== 'pending' && !inFlight(best.d);
+  if (best && (settled ? age < 30 * 864e5 : inFlight(best.d) ? age < 10 * 60e3 : age < 4 * 36e5)) return { d: best.d };
+  try {
+    const d = slimDetail(await json(`${LL2}/launches/${encodeURIComponent(id)}/?mode=detailed`)); kept[id] = { at: new Date().toISOString(), d };
+    store.set('details', Object.fromEntries(Object.entries(kept).sort((a, b) => b[1].at.localeCompare(a[1].at)).slice(0, 12))); return { d };
+  } catch { return best ? { d: best.d, stale: true } : null; }
+}
+async function launchPage(id) {
+  document.title = 'Launch: enroutetomars'; main.innerHTML = '<div class="wrap section"><p class="lede">Loading this flight…</p></div>';
+  const got = await getDetail(id); if (route()[0] !== 'launch' || route()[1] !== id) return;
+  if (!got) { main.innerHTML = '<div class="wrap section"><h1>This flight could not be loaded</h1><p class="lede">The launch database limits how often each visitor can ask. Try again in an hour, or go back to <a href="#/launches">all launches</a>.</p></div>'; return; }
+  document.title = `${got.d.mission || got.d.name}: enroutetomars`; flightPage(main, got.d, got);
+}
+
 async function refreshNews() {
   try {
     const r = await json(`${SNAPI}/articles/?limit=200`);
@@ -78,7 +80,7 @@ function when(l) {
   return [F.month.format(d), 'Date not set'];
 }
 const stateClass = (l) => (l.outcome !== 'pending' ? l.outcome : l.statusAbbrev === 'Go' ? 'go' : '');
-const stateText = (l) => ({ success: 'Success', failure: 'Failure', partial: 'Partial failure' }[l.outcome] || ({ Go: 'Confirmed', TBC: 'Unconfirmed', TBD: 'Provisional', Hold: 'On hold', 'In Flight': 'In flight' }[l.statusAbbrev] || l.status || 'Planned'));
+const stateText = (l) => (l.statusAbbrev === 'Deployed' ? 'Payload delivered' : {  success: 'Success', failure: 'Failure', partial: 'Partial failure' }[l.outcome] || ({ Go: 'Confirmed', TBC: 'Unconfirmed', TBD: 'Provisional', Hold: 'On hold', 'In Flight': 'In flight' }[l.statusAbbrev] || l.status || 'Planned'));
 const rocketOf = (l) => l.rocket || (l.name || '').split(' | ')[0];
 const missionOf = (l) => l.mission || (l.name || '').split(' | ')[1] || '';
 
@@ -90,14 +92,14 @@ function launchesPage() {
   main.innerHTML = `
   <div class="hero"><div class="wrap">
     <div class="next">
-      <div><h1>${next ? h(next.name.replace(' | ', ', ')) : 'Rocket launches worldwide'}</h1>
+      <div><h1>${next ? `<a href="#/launch/${h(next.id)}">${h(next.name.replace(' | ', ', '))}</a>` : 'Rocket launches worldwide'}</h1>
       <p>${next ? `Next up. ${h(next.provider)} from ${h(next.site)}, ${when(next).join(', ')} your time` : all.length ? 'No launch has a confirmed time right now.' : 'Loading the schedule…'}</p></div>
       <div class="count" id="count" aria-live="off"></div>
     </div>
     <div class="rail" id="rail"></div>
     <div class="key"><span><i></i>Time set</span><span><i class="k-loose"></i>Day set, time open</span><span><i class="k-good"></i>Success</span><span><i class="k-bad"></i>Failure</span></div>
   </div></div>
-  <div class="wrap section"><h2>All launches</h2>
+  <div class="wrap section">${flyingNow()}<h2>All launches</h2>
     <div class="bar"><div class="seg" role="group" aria-label="Which launches">
       <button data-tab="upcoming" aria-pressed="${LV.tab === 'upcoming'}">Upcoming</button><button data-tab="past" aria-pressed="${LV.tab === 'past'}">Past</button></div>
       <label>Country <select id="f-country"></select></label><label>Operator <select id="f-provider"></select></label>
@@ -105,6 +107,11 @@ function launchesPage() {
     <div id="rows"></div></div>`;
   drawRail(all); drawRows(); startCount(next);
   main.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { Object.assign(LV, { tab: b.dataset.tab, shown: 25, country: '', provider: '' }); main.querySelectorAll('[data-tab]').forEach((x) => x.setAttribute('aria-pressed', x === b)); drawRows(); }));
+}
+// Flights still in progress: something is in the air, or a return is still to come.
+function flyingNow() {
+  const list = Object.values(S.details).filter((d) => { const t = (Date.now() - new Date(d.net)) / 1000; return t > 0 && t < (d.timeline.at(-1)?.t || 0) + 900 && d.outcome !== 'failure'; });
+  return list.map(flyingCard).join('');
 }
 function drawRows() {
   const now = Date.now();
@@ -125,9 +132,9 @@ function drawRows() {
   rows.innerHTML = `<div class="list">${list.slice(0, LV.shown).map((l) => {
     const [d, t] = when(l);
     return `<div class="row" id="l-${h(l.id)}"><div class="when">${h(d)}<span>${h(t)}</span></div>
-      <div><h3>${h(missionOf(l) || rocketOf(l))}</h3><span class="sub">${h(rocketOf(l))}, ${h(l.provider)}</span></div>
+      <div><h3><a href="#/launch/${h(l.id)}">${h(missionOf(l) || rocketOf(l))}</a></h3><span class="sub">${h(rocketOf(l))}, ${h(l.provider)}</span></div>
       <div class="sub">${h(l.site)}</div><div class="state ${stateClass(l)}">${h(stateText(l))}</div>
-      ${l.about ? `<details><summary>About this mission</summary><p>${h(l.about)}</p>${l.orbit && l.orbit !== 'Unknown' ? `<p>Destination: ${h(l.orbit)}</p>` : ''}</details>` : ''}</div>`;
+      <a class="see" href="#/launch/${h(l.id)}">${l.outcome === 'pending' ? 'Video, tracker and photos' : 'Replay, photos and results'}</a></div>`;
   }).join('')}</div>${list.length > LV.shown ? `<button class="quiet more" id="more">Show more launches</button>` : ''}`;
   const more = document.getElementById('more'); if (more) more.onclick = () => { LV.shown += 25; drawRows(); };
 }
@@ -147,12 +154,7 @@ function drawRail(all) {
     out += `<button class="mark ${i.l.outcome !== 'pending' ? i.l.outcome : PRECISE.includes(i.l.precision) ? '' : 'loose'}" style="left:${i.x}px;top:${40 + i.lane * 32}px" data-id="${h(i.l.id)}" data-tip="${h(i.l.name)}" data-tip2="${h(`${d}, ${t}. ${stateText(i.l)}`)}" aria-label="${h(`${i.l.name}, ${d}, ${t}, ${stateText(i.l)}`)}"><i></i></button>`;
   }
   rail.innerHTML = out;
-  rail.onclick = (e) => {
-    const b = e.target.closest('.mark'); if (!b) return;
-    const l = all.find((q) => q.id === b.dataset.id); Object.assign(LV, { tab: l.outcome === 'pending' ? 'upcoming' : 'past', country: '', provider: '', shown: 100 });
-    main.querySelectorAll('[data-tab]').forEach((q) => q.setAttribute('aria-pressed', q.dataset.tab === LV.tab)); drawRows();
-    const row = document.getElementById(`l-${l.id}`); if (row) { row.classList.add('hit'); row.scrollIntoView({ block: 'center' }); }
-  };
+  rail.onclick = (e) => { const b = e.target.closest('.mark'); if (b) location.hash = `#/launch/${b.dataset.id}`; };
 }
 let ticker;
 function startCount(l) {
@@ -292,31 +294,57 @@ function profilePage(id) {
   document.title = `${c.name}: enroutetomars`; const r = rec(c); const n = flown(c);
   const rows = (o) => o.map(([a, b]) => `<li><b>${h(a)}</b><span>${h(b)}</span></li>`).join('');
   const stories = S.articles.filter((a) => matchesCompany(a, c)).slice(0, 4);
-  main.innerHTML = `<div class="wrap pro"><nav class="pick" aria-label="Companies">${S.companies.map((q) => `<a href="#/profiles/${q.id}" ${q === c ? 'aria-current="page"' : ''}>${h(nameOf(q))}</a>`).join('')}</nav>
-    <label class="pick-m">Company <select id="pm">${S.companies.map((q) => `<option value="${q.id}" ${q === c ? 'selected' : ''}>${h(q.name)}</option>`).join('')}</select></label>
+  main.innerHTML = `<div class="wrap pro"><label class="pick-m">Company <select id="pm">${S.companies.map((q) => `<option value="${q.id}" ${q === c ? 'selected' : ''}>${h(q.name)}</option>`).join('')}</select></label>
     <article><h1>${h(c.name)}</h1><p class="lede">${h(c.summary)}</p>
     <dl class="facts"><div><dt>Founded</dt><dd>${c.founded}<small>${h(c.hq)}</small></dd></div>
       <div><dt>Flight record</dt><dd>${n ? `${r.success} of ${n}` : r ? 'None yet' : '–'}<small>${n ? `succeeded, ${r.failure} failed` : 'No flights so far'}</small></dd></div>
       <div><dt>Raised</dt><dd>${money(c.raised.usd) || 'Not published'}<small>${c.raised.conf === 'estimate' ? 'Estimate' : c.raised.usd ? 'From published figures' : ''}</small></dd></div>
       <div><dt>Spent</dt><dd>${money(c.spent.usd) || 'Not published'}<small>${h(c.spent.kind || '')}</small></dd></div></dl>
-    <section><h2>From founding to today</h2><ul class="time">${c.history.map(([y, t]) => `<li><b>${y}</b><span>${h(t)}</span></li>`).join('')}</ul></section>
+    ${flightsOf(c)}
+    ${rocketCards(c.id) ? `<section id="p-rockets"><h2>${c.id === 'spacex' ? 'The rockets, up close' : 'Rockets'}</h2><p class="lede">Select a photo to open it at full size.</p>${rocketCards(c.id)}</section>` : ''}
+    <section id="p-story"><h2>From founding to today</h2><ul class="time">${c.history.map(([y, t]) => `<li><b>${y}</b><span>${h(t)}</span></li>`).join('')}</ul></section>
     <section><h2>Who runs it</h2><ul class="pairs">${rows(c.staff)}</ul><p class="sub" style="margin-top:8px">Checked ${F.full.format(new Date(S.checked))}</p></section>
-    <section><h2>Money</h2><ul class="pairs">${rows([['Funded by', c.fundingText], ['Raised', c.raised.note], ['Spent', c.spent.note]])}</ul></section>
+    <section id="p-money"><h2>Money</h2><ul class="pairs">${rows([['Funded by', c.fundingText], ['Raised', c.raised.note], ['Spent', c.spent.note]])}</ul></section>
     <section class="two"><div><h2>Where it operates</h2><ul class="pairs">${Object.entries(c.countries).map(([k, v]) => `<li style="grid-template-columns:130px 1fr"><b>${h(COUNTRY[k] || k)}</b><span>${h(v)}</span></li>`).join('')}</ul></div>
       <div><h2>Rockets and ownership</h2><ul class="pairs">${c.rockets.map((q) => `<li style="display:block"><b>${h(q)}</b></li>`).join('')}<li style="display:block"><span>${h(c.type)}</span></li></ul></div></section>
-    ${stories.length ? `<section><h2>Latest news</h2><div class="news">${stories.map((a) => story(a)).join('')}</div></section>` : ''}
+    ${stories.length ? `<section id="p-news"><h2>Latest news</h2><div class="news">${stories.map((a) => story(a)).join('')}</div></section>` : ''}
     <section class="src"><h2>Sources</h2>${c.sources.map((q) => `<a href="${link(q.u)}" target="_blank" rel="noopener">${h(q.t)}</a>`).join('')}</section></article></div>`;
   document.getElementById('pm').onchange = (e) => { location.hash = `#/profiles/${e.target.value}`; };
 }
 
+// Recent and coming flights for one company, with where each booster ended up.
+function flightsOf(c) {
+  const mine = Object.values(S.details).filter((d) => d.providerId === c.ll).sort((a, b) => b.net.localeCompare(a.net)); const now = Date.now();
+  const done = mine.filter((d) => new Date(d.net) < now && d.outcome !== 'pending').slice(0, 12); const next = allLaunches().filter((l) => l.providerId === c.ll && l.outcome === 'pending' && new Date(l.net) > now).sort((a, b) => a.net.localeCompare(b.net)).slice(0, 5);
+  const r = S.records[c.id]; const air = done.find((d) => (now - new Date(d.net)) / 1000 < (d.timeline.at(-1)?.t || 0) + 900 && d.timeline.length);
+  const x = c.x ? `<a class="stream" href="https://x.com/${h(c.x)}" target="_blank" rel="noopener"><b>${h(nameOf(c))} on X</b><span>Live broadcasts and the newest posts, on X.</span></a>` : '';
+  const live = mine.flatMap((d) => d.videos.filter((v) => /^https:\/\/x\.com\/i\/broadcasts/.test(v.url) && !v.end).map((v) => ({ v, d }))).slice(0, 1);
+  const says = [...new Map(mine.flatMap((d) => d.updates.filter((u) => new RegExp(`^https://(x|twitter)\\.com/${c.x || '-'}/status/`, 'i').test(u.url)).map((u) => [u.url, u]))).values()].sort((a, b) => b.at.localeCompare(a.at)).slice(0, 5);
+  if (!done.length && !next.length && !x) return '';
+  return `<section id="p-flights"><h2>Flights</h2>${air ? flyingCard(air) : ''}
+    ${done.length ? `<h3 style="margin-top:14px">Latest flights${r?.landings ? ` and where the boosters landed` : ''}</h3>${r?.landings ? `<p class="sub">${r.landings} successful booster landings from ${r.landingAttempts} attempts so far.</p>` : ''}<div class="scroll"><table class="fl"><thead><tr><th>Date</th><th>Flight</th><th>Result</th><th>Booster</th><th>Return</th></tr></thead><tbody>${done.map((d) => { const b = d.boosters; const ship = d.ships.find((s) => s.reusableStage && s.landing?.attempt); return `<tr><td>${h(F.day.format(new Date(d.net)))}</td><td><a href="#/launch/${h(d.id)}">${h(d.mission || d.name)}</a><span class="sub">${h(d.rocket)}</span></td><td><span class="state ${d.outcome}">${h(stateText(d))}</span></td><td>${b.map((q) => `${h(q.serial || '–')}${q.flight ? `, flight ${q.flight}` : ''}`).join('<br>') || '–'}</td><td>${b.map((q) => h(returnLine(q.landing))).join('<br>') || 'Not recovered'}${ship ? `<br>Ship: ${h(returnLine(ship.landing, 'Ship').toLowerCase())}` : ''}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+    ${next.length ? `<h3 style="margin-top:22px">Coming up</h3><ul class="pairs">${next.map((l) => `<li><b>${h(when(l).join(', '))}</b><span><a href="#/launch/${h(l.id)}">${h(missionOf(l) || l.name)}</a>, ${h(rocketOf(l))}</span></li>`).join('')}</ul>` : ''}</section>
+    ${x ? `<section id="p-x"><h2>${h(nameOf(c))} on X</h2>${live.map(({ v, d }) => `<a class="stream" href="${link(v.url)}" target="_blank" rel="noopener"><b>${v.live ? '<i class="on"></i>Live: ' : ''}${h(d.mission)}</b><span>Official broadcast. It opens on X, which does not allow its broadcasts to play on other sites.</span></a>`).join('')}${x}${says.length ? `<ul class="pairs" style="margin-top:14px">${posts(says)}</ul>` : ''}</section>` : ''}`;
+}
+const flyingCard = (d) => { const b = d.boosters[0]; const s = d.ships.find((q) => q.reusableStage && q.landing?.attempt); const back = new Date(+new Date(d.net) + (d.timeline.at(-1)?.t || 0) * 1000);
+  return `<a class="flying" href="#/launch/${h(d.id)}"><b>In flight: ${h(d.mission)}</b><span>${b ? `${h(b.serial)}: ${h(returnLine(b.landing))}. ` : ''}${s ? `${h(s.serial)}: ${s.landing.success == null ? `due back at the tower around ${F.time.format(back)} your time` : h(returnLine(s.landing, 'Ship'))}. ` : ''}Open the tracker</span></a>`; };
+
+function drawSide() {
+  const [page, id] = route(); const el = document.getElementById('side'); const here = page === 'profiles' ? id || S.companies[0]?.id : ''; const now = Date.now(); const soon = allLaunches().filter((l) => l.outcome === 'pending' && new Date(l.net) > now).sort((a, b) => a.net.localeCompare(b.net));
+  el.innerHTML = `<h2>Top companies</h2><ul>${S.top.map((k) => S.companies.find((c) => c.id === k)).filter(Boolean).map((c) => { const r = S.records[c.id]; const nx = soon.find((l) => l.providerId === c.ll);
+    return `<li><a href="#/profiles/${c.id}" ${here === c.id ? 'aria-current="page"' : ''}><b>${h(nameOf(c))}</b><span>${r ? `${(r.success + r.failure).toLocaleString('en-GB')} flights` : ''}${nx ? `<br>Next: ${h(when(nx)[0])}` : ''}</span></a>${here === c.id ? `<ul class="jump">${[['p-flights', 'Flights'], ['p-x', 'On X'], ['p-rockets', 'Rockets'], ['p-story', 'History and staff'], ['p-money', 'Money'], ['p-news', 'News']].filter(([k]) => document.getElementById(k)).map(([k, t]) => `<li><button type="button" data-jump="${k}">${t}</button></li>`).join('')}</ul>` : ''}</li>`; }).join('')}</ul><a class="allc" href="#/compare">Compare all ${S.companies.length}</a>`;
+}
+document.getElementById('side').addEventListener('click', (e) => { const b = e.target.closest('[data-jump]'); if (b) document.getElementById(b.dataset.jump)?.scrollIntoView({ block: 'start' }); });
+
 /* ---------- shell ---------- */
 const route = () => { const p = location.hash.replace(/^#\/?/, '').split('/'); return [p[0] || 'launches', p[1]]; };
 function render() {
-  const [page, id] = route(); clearInterval(ticker); hideTip();
-  document.querySelectorAll('#tabs a').forEach((a) => (a.getAttribute('href') === `#/${page}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
-  ({ launches: launchesPage, 'company-news': companyNews, compare: comparePage, profiles: () => profilePage(id), 'space-news': spaceNews }[page] || launchesPage)();
+  const [page, id] = route(); clearInterval(ticker); stopFlight(); hideTip();
+  document.querySelectorAll('#tabs a').forEach((a) => (a.getAttribute('href') === `#/${page === 'launch' ? 'launches' : page}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  ({ launches: launchesPage, 'company-news': companyNews, compare: comparePage, profiles: () => profilePage(id), launch: () => launchPage(id), 'space-news': spaceNews }[page] || launchesPage)();
+  drawSide();
 }
-const busy = () => ['SELECT', 'INPUT'].includes(document.activeElement?.tagName) || main.querySelector('details[open]:not(.panel details)');
+const busy = () => ['SELECT', 'INPUT'].includes(document.activeElement?.tagName) || main.querySelector('details[open]:not(.panel details), iframe');
 function soften(pages) { if (!pages.includes(route()[0]) || busy()) return; const y = scrollY; render(); scrollTo(0, y); }
 
 function showTip(t, x, y) {
@@ -340,7 +368,8 @@ let rw = innerWidth; addEventListener('resize', () => { if (innerWidth !== rw &&
 
 await loadLocal(); render();
 refreshNews().then(() => soften(['space-news', 'company-news', 'profiles']));
-refreshLaunches().then(() => soften(['launches']));
+refreshLaunches().then(() => { soften(['launches', 'profiles']); drawSide(); });
+setInterval(() => { const [p, id] = route(); if (p === 'launch' && !busy()) getDetail(id).then((g) => { if (g && route()[1] === id && !busy() && scrollY < 200) flightPage(main, g.d, g); }); }, 10 * 60e3 + 5000);
 setInterval(() => refreshNews().then(() => soften(['space-news', 'company-news'])), NEWS_EVERY);
 setInterval(() => refreshLaunches().then(() => soften(['launches'])), LAUNCHES_EVERY);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && S.newsAt && Date.now() - new Date(S.newsAt) > NEWS_EVERY) refreshNews().then(() => soften(['space-news', 'company-news'])); });

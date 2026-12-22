@@ -74,3 +74,33 @@ export function matchesCompany(a, company) {
   const text = `${a.title} ${a.summary}`;
   return company.kw.some((k) => new RegExp(`(^|[^\\p{L}\\p{N}])${esc(k)}(?![\\p{L}\\p{N}])`, 'iu').test(text));
 }
+
+// "PT2M18S", "-PT50M", "P0D", "P1DT2H" -> seconds from liftoff
+export function seconds(iso) {
+  const m = /^(-)?P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?)?$/.exec(iso || '');
+  if (!m) return null;
+  return (m[1] ? -1 : 1) * ((+m[2] || 0) * 86400 + (+m[3] || 0) * 3600 + (+m[4] || 0) * 60 + (+m[5] || 0));
+}
+const pic = (i) => (i?.image_url ? { url: i.image_url, thumb: i.thumbnail_url || i.image_url, name: i.name || '', credit: i.credit || '', license: i.license?.name && i.license.name !== 'Unknown' ? i.license.name : '' } : null);
+const landing = (l) => (l ? { attempt: !!l.attempt, success: l.success ?? null, about: l.description || '', place: l.landing_location?.name || '', code: l.landing_location?.abbrev || '', type: l.type?.abbrev || '', typeName: l.type?.name || '' } : null);
+
+export function slimDetail(l) {
+  const c = l.rocket?.configuration || {};
+  return {
+    ...slimLaunch(l),
+    about: l.mission?.description || '',
+    updatedAt: l.last_updated || '',
+    image: pic(l.image), padImage: pic(l.pad?.image), rocketImage: pic(c.image), infographic: l.infographic || '',
+    patch: l.mission_patches?.[0]?.image_url || '',
+    live: !!l.webcast_live, weather: l.probability ?? null, weatherNote: l.weather_concerns || '', failReason: l.failreason || '',
+    mapUrl: l.pad?.map_url || '', yearCount: l.agency_launch_attempt_count_year ?? null, worldYearCount: l.orbital_launch_attempt_count_year ?? null,
+    customer: (l.mission?.agencies || []).map((a) => a.name).join(', '),
+    spec: { height: c.length ?? null, diameter: c.diameter ?? null, mass: c.launch_mass ?? null, thrust: c.to_thrust ?? null, leo: c.leo_capacity ?? null, gto: c.gto_capacity ?? null, flights: c.total_launch_count ?? null, successes: c.successful_launches ?? null },
+    boosters: (l.rocket?.launcher_stage || []).map((s) => ({ serial: s.launcher?.serial_number || '', type: s.type || '', flight: s.launcher_flight_number ?? null, reused: !!s.reused, about: s.launcher?.details || '', previous: s.previous_flight_date || '', landing: landing(s.landing) })),
+    ships: (l.rocket?.spacecraft_stage || []).map((s) => ({ serial: s.spacecraft?.name || '', about: s.spacecraft?.description || '', destination: s.destination || '', reusableStage: /upper stage/i.test(s.spacecraft?.spacecraft_config?.type?.name || ''), image: pic(s.spacecraft?.image), landing: landing(s.landing), crew: (s.launch_crew || []).map((x) => ({ name: x.astronaut?.name || '', role: x.role?.role || '' })) })),
+    timeline: (l.timeline || []).map((e) => ({ t: seconds(e.relative_time), name: e.type?.abbrev || '', about: e.type?.description || '' })).filter((e) => e.t != null && e.name !== 'Excitement Guaranteed').sort((a, b) => a.t - b.t),
+    videos: (l.vid_urls || []).map((v) => ({ url: v.url, title: v.title || '', by: v.publisher || v.source || '', kind: v.type?.name || '', image: v.feature_image || '', live: !!v.live, start: v.start_time || '', end: v.end_time || '', lang: v.language?.code || '' })),
+    links: (l.info_urls || []).map((v) => ({ url: v.url, title: v.title || v.source || v.url, by: v.source || '' })),
+    updates: (l.updates || []).slice(0, 14).map((u) => ({ at: u.created_on, text: u.comment || '', url: u.info_url || '' })),
+  };
+}

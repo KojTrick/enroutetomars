@@ -1,5 +1,12 @@
 {
  "checked": "2026-12-22",
+ "top": [
+  "spacex",
+  "rocketlab",
+  "blueorigin",
+  "ula",
+  "arianespace"
+ ],
  "companies": [
   {
    "id": "spacex",
@@ -106,7 +113,8 @@
      "t": "SpaceX on Wikipedia",
      "u": "https://en.wikipedia.org/wiki/SpaceX"
     }
-   ]
+   ],
+   "x": "SpaceX"
   },
   {
    "id": "blueorigin",
@@ -206,7 +214,8 @@
      "t": "Wowtale on Bezos’s spending",
      "u": "https://en.wowtale.net/2026/12/08/236316/"
     }
-   ]
+   ],
+   "x": "blueorigin"
   },
   {
    "id": "rocketlab",
@@ -299,7 +308,8 @@
      "t": "Analysis of SEC filings",
      "u": "https://sec-api.io/insights/rocket-lab-rklb-q3-2026-earnings-3-57bn-backlog-neutron-moved-to-2027-and-the-pending-iridium-deal-sec-filing-analysis"
     }
-   ]
+   ],
+   "x": "RocketLab"
   },
   {
    "id": "ula",
@@ -395,7 +405,8 @@
      "t": "Company timeline",
      "u": "https://www.whathappen.ai/to/united-launch-alliance-ula"
     }
-   ]
+   ],
+   "x": "ulalaunch"
   },
   {
    "id": "arianespace",
@@ -490,7 +501,8 @@
      "t": "Ariane 6 costs",
      "u": "https://spaceodysseyhub.com/programs/ariane-6"
     }
-   ]
+   ],
+   "x": "Arianespace"
   },
   {
    "id": "avio",

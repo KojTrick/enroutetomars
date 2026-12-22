@@ -2,8 +2,11 @@
  "updated": "2026-12-22T12:00:00Z",
  "records": {
   "spacex": {
-   "success": 744,
-   "failure": 15
+   "success": 743,
+   "failure": 15,
+   "pending": 133,
+   "landings": 703,
+   "landingAttempts": 732
   },
   "blueorigin": {
    "success": 39,

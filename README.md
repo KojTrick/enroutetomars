@@ -20,12 +20,23 @@ The site appears at `https://YOUR-NAME.github.io/enroutetomars/`.
 
 If the "Save data" step is refused, open **Settings > Actions > General > Workflow permissions** and choose **Read and write permissions**.
 
+## What each launch page shows
+
+Select any launch to open its page: live video, a flight tracker, photos of each stage, the rocket and booster involved, the full timeline and recent updates.
+
+- **Tracker.** It moves the booster and upper stage along the published timeline and switches to the confirmed result when a landing or tower catch is recorded. It is not radar data: no company publishes a free live position feed.
+- **Video.** YouTube streams play on the page. X does not let its broadcasts play on other sites, so SpaceX's official stream opens on X.
+- **Photos.** `data/rockets.json` lists freely licensed photos from Wikimedia Commons with their credits. The first few updates copy them into `photos/`. Keep the credits if you change the list. Pages for past flights also search Commons for photos of that exact mission.
+- **Side bar.** The five companies come from `top` in `data/companies.json`. Reorder or swap them there.
+
 ## What updates by itself
 
 | What | How often | Where from |
 |---|---|---|
 | News | Every 5 minutes while a page is open | Spaceflight News API |
 | Launch schedule | On opening the site, then every 30 minutes | Launch Library 2 |
+| Pages for launches about to fly or in flight | Every 10 minutes while open | Launch Library 2 |
+| Pages for the next 25 and most recent flights | Every 3 hours, by GitHub | Launch Library 2 |
 | Success and failure records, launches this year | Every 3 hours, by GitHub | Launch Library 2 |
 | Record history | Whenever a record changes; old points are never deleted | `data/history.json` |
 

@@ -1,7 +1,7 @@
 // Refreshes the files in /data. Run by .github/workflows/update.yml, or locally with: node scripts/update.mjs
 // Every step is independent: if one source is down, the last good file stays in place.
-import { readFile, writeFile } from 'node:fs/promises';
-import { LL2, SNAPI, slimLaunch, slimArticle } from '../js/shared.js';
+import { readFile, writeFile, access } from 'node:fs/promises';
+import { LL2, SNAPI, slimLaunch, slimArticle, slimDetail } from '../js/shared.js';
 
 const file = (name) => new URL(`../data/${name}`, import.meta.url);
 const read = async (name, fallback) => {
@@ -29,6 +29,18 @@ await step('Upcoming launches', async () => {
   if (!r.results?.length) throw new Error('empty response');
   await write('launches.json', { updated: now, launches: r.results.map(slimLaunch) });
   return r.results.length;
+});
+
+await step('Flight details', async () => {
+  // Full pages for the next 25 launches, the last 20 worldwide and the last 20 by SpaceX.
+  const urls = ['upcoming/?limit=25', 'previous/?limit=20', 'previous/?limit=20&lsp__id=121'];
+  const old = await read('details.json', { items: {} });
+  const items = {};
+  for (const u of urls) for (const l of (await get(`${LL2}/launches/${u}&mode=detailed`)).results) items[l.id] = slimDetail(l);
+  const cutoff = Date.now() - 45 * 864e5; // keep recent flights that have dropped off the lists
+  for (const [id, d] of Object.entries(old.items)) if (!items[id] && new Date(d.net) > cutoff && new Date(d.net) < Date.now()) items[id] = d;
+  await write('details.json', { updated: now, items });
+  return Object.keys(items).length;
 });
 
 await step('Launches this year', async () => {
@@ -86,4 +98,22 @@ await step('News', async () => {
   return r.results.length;
 });
 
-if (failures === 4) { console.error('Every source failed.'); process.exitCode = 1; }
+await step('Rocket photos', async () => {
+  // Copies freely licensed photos from Wikimedia Commons once, a few per run, so visitors load them from this site.
+  const { rockets } = await read('rockets.json', { rockets: [] });
+  const have = new Set(await read('photos.json', []));
+  let added = 0;
+  for (const p of rockets.flatMap((r) => r.photos)) {
+    const target = new URL(`../photos/${p.slug}.jpg`, import.meta.url);
+    if (have.has(p.slug) && await access(target).then(() => true, () => false)) continue;
+    if (added === 8) break;
+    const res = await fetch(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.file)}?width=1280`, { headers: { 'User-Agent': 'enroutetomars/1.0 (GitHub Pages site; copies its own photo set once)' }, signal: AbortSignal.timeout(60_000) });
+    if (!res.ok || !/^image\//.test(res.headers.get('content-type') || '')) { console.warn(`  photo ${p.slug}: ${res.status}`); break; }
+    await writeFile(target, Buffer.from(await res.arrayBuffer())); have.add(p.slug); added++;
+    await new Promise((r) => setTimeout(r, 5000));
+  }
+  await write('photos.json', [...have]);
+  return `${added} added, ${have.size} in total`;
+});
+
+if (failures === 6) { console.error('Every source failed.'); process.exitCode = 1; }

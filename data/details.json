@@ -1,0 +1,540 @@
+{
+ "updated": "2026-12-22T13:00:00Z",
+ "items": {
+  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:13:57Z",
+   "precision": "SEC",
+   "status": "Payload Deployed",
+   "statusAbbrev": "Deployed",
+   "outcome": "success",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Starship V3",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "missionType": "Communications",
+   "about": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Orbital Launch Mount B",
+   "site": "SpaceX Starbase, TX, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-22T09:14:17Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+    "name": "Starship 42 during catch attempt",
+    "credit": "SpaceX",
+    "license": ""
+   },
+   "padImage": null,
+   "rocketImage": null,
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
+   "live": false,
+   "weather": 100,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=25.996603,-97.158251",
+   "yearCount": null,
+   "worldYearCount": null,
+   "customer": "SpaceX",
+   "spec": {
+    "height": 124.4,
+    "diameter": 9,
+    "mass": 5250,
+    "thrust": 80807,
+    "leo": 100000,
+    "gto": null,
+    "flights": 5,
+    "successes": 4
+   },
+   "boosters": [
+    {
+     "serial": "Booster 23",
+     "type": "Core",
+     "flight": 1,
+     "reused": false,
+     "about": "Fifth Block 3 Super Heavy booster to fly, with Raptor 3 engines, an integrated interstage and three grid fins.",
+     "previous": "",
+     "landing": {
+      "attempt": true,
+      "success": true,
+      "about": "The Super Heavy Booster 23 has returned back to the launch site at Starbase.",
+      "place": "Orbital Launch Mount B",
+      "code": "OLM-B",
+      "type": "RTLS",
+      "typeName": "Return to Launch Site"
+     }
+    }
+   ],
+   "ships": [
+    {
+     "serial": "Ship 43",
+     "about": "Fifth V3 Starship to fly.",
+     "destination": "Low Earth Orbit",
+     "reusableStage": true,
+     "image": {
+      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_20261213170435.jpg",
+      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_thumbnail_20261213170436.jpeg",
+      "name": "Starship Ship 43 Static Fire",
+      "credit": "SpaceX",
+      "license": ""
+     },
+     "landing": {
+      "attempt": true,
+      "success": null,
+      "about": "Ship 43 will attempt to return to its launch site at Starbase.",
+      "place": "Orbital Launch Mount B",
+      "code": "OLM-B",
+      "type": "RTLS",
+      "typeName": "Return to Launch Site"
+     },
+     "crew": []
+    }
+   ],
+   "timeline": [
+    {
+     "t": -3000,
+     "name": "GO for Prop Load",
+     "about": "Launch director verifies go for propellant load"
+    },
+    {
+     "t": -2165,
+     "name": "Stage 2 LOX Load",
+     "about": ""
+    },
+    {
+     "t": -2153,
+     "name": "Stage 1 LOX Load",
+     "about": ""
+    },
+    {
+     "t": -2094,
+     "name": "Stage 2 LNG Load",
+     "about": ""
+    },
+    {
+     "t": -2035,
+     "name": "Stage 1 LNG Load",
+     "about": ""
+    },
+    {
+     "t": -1300,
+     "name": "Engine Chill",
+     "about": "Start of engine chilling"
+    },
+    {
+     "t": -170,
+     "name": "Stage 1 Propellant Load Complete",
+     "about": ""
+    },
+    {
+     "t": -130,
+     "name": "Stage 2 Propellant Load Complete",
+     "about": ""
+    },
+    {
+     "t": -30,
+     "name": "GO for Launch",
+     "about": "Launch director verifies go for launch"
+    },
+    {
+     "t": -17,
+     "name": "Flame Deflector Activation",
+     "about": ""
+    },
+    {
+     "t": -3,
+     "name": "Ignition",
+     "about": ""
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": ""
+    },
+    {
+     "t": 58,
+     "name": "Max-Q",
+     "about": ""
+    },
+    {
+     "t": 138,
+     "name": "MECO",
+     "about": ""
+    },
+    {
+     "t": 140,
+     "name": "Stage 2 Separation",
+     "about": ""
+    },
+    {
+     "t": 145,
+     "name": "Booster Boostback Burn Startup",
+     "about": ""
+    },
+    {
+     "t": 182,
+     "name": "Booster Boostback Burn Shutdown",
+     "about": ""
+    },
+    {
+     "t": 364,
+     "name": "Stage 1 Landing Burn",
+     "about": ""
+    },
+    {
+     "t": 389,
+     "name": "Stage 1 Landing",
+     "about": ""
+    },
+    {
+     "t": 488,
+     "name": "SECO-1",
+     "about": ""
+    },
+    {
+     "t": 1556,
+     "name": "Orbital Insertion Burn Start",
+     "about": ""
+    },
+    {
+     "t": 1576,
+     "name": "Orbital Insertion Burn End",
+     "about": ""
+    },
+    {
+     "t": 2087,
+     "name": "Payload Deployment Sequence Start",
+     "about": ""
+    },
+    {
+     "t": 4510,
+     "name": "Payload Deployment Sequence End",
+     "about": ""
+    },
+    {
+     "t": 5256,
+     "name": "Starship Return Check",
+     "about": ""
+    },
+    {
+     "t": 25373,
+     "name": "Starship Return Check",
+     "about": ""
+    },
+    {
+     "t": 74312,
+     "name": "Starship Return Check",
+     "about": ""
+    },
+    {
+     "t": 77727,
+     "name": "Deorbit Burn Start",
+     "about": ""
+    },
+    {
+     "t": 77737,
+     "name": "Deorbit Burn End",
+     "about": ""
+    },
+    {
+     "t": 79801,
+     "name": "Atmospheric Entry",
+     "about": ""
+    },
+    {
+     "t": 80947,
+     "name": "Starship Transonic",
+     "about": ""
+    },
+    {
+     "t": 80987,
+     "name": "Starship Subsonic",
+     "about": ""
+    },
+    {
+     "t": 81111,
+     "name": "Starship Landing Burn",
+     "about": ""
+    },
+    {
+     "t": 81112,
+     "name": "Landing Flip",
+     "about": ""
+    },
+    {
+     "t": 81121,
+     "name": "Starship Landing",
+     "about": ""
+    },
+    {
+     "t": 81129,
+     "name": "Starship Catch",
+     "about": "Starship is caught by the tower"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
+     "title": "SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 21, 2026",
+     "by": "SPACE AFFAIRS",
+     "kind": "Unofficial Re-stream",
+     "image": "https://i.ytimg.com/vi/sZ1Q-9AcoAs/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T20:22:40Z",
+     "end": "2026-12-22T08:15:54Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
+     "title": "Starship Flight 16",
+     "by": "X",
+     "kind": "Official Webcast",
+     "image": "",
+     "live": true,
+     "start": "2026-12-21T20:27:03Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
+     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
+     "by": "Spaceflight Now",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/7A95TdC6PCg/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T19:01:13Z",
+     "end": "2026-12-21T22:39:48Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
+     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+     "by": "NASASpaceflight",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/Mx-Z-yyhORk/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T16:59:59Z",
+     "end": "2026-12-22T00:33:33Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+     "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
+     "by": "Everyday Astronaut",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/fMIxeBzASrA/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T19:01:05Z",
+     "end": "2026-12-21T23:28:21Z",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/starship-flight-16",
+     "title": "SpaceX",
+     "by": "spacex.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-20T20:54:00Z",
+     "text": "Scrubbed for the day.",
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+    },
+    {
+     "at": "2026-12-20T20:51:00Z",
+     "text": "Hold at T-20 minutes due to GSE issue.",
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+    },
+    {
+     "at": "2026-12-20T17:45:00Z",
+     "text": "Updated launch weather, 45% GO.",
+     "url": "https://x.com/SpaceX/status/2134709791477952657"
+    },
+    {
+     "at": "2026-12-15T18:57:00Z",
+     "text": "FAA regulatory approval for launch received.",
+     "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001"
+    },
+    {
+     "at": "2026-12-14T19:14:00Z",
+     "text": "NET December 20, pending regulatory approval.",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    }
+   ]
+  },
+  "22e117bf-041c-49d5-9d09-7b180036e143": {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-23T00:36:00Z",
+   "precision": "MIN",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "Arianespace",
+   "providerId": 115,
+   "rocket": "Ariane 62",
+   "mission": "Metop-SG B1",
+   "missionType": "Earth Science",
+   "about": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Ariane Launch Area 4",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana",
+   "updatedAt": "2026-12-21T20:36:24Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "name": "Ariane 62 liftoff (Maiden Flight)",
+    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_20240310184036.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_thumbnail_20240310184037.jpeg",
+    "name": "ELA-4",
+    "credit": "ESA/CNES/Arianespace/Optique Vidéo du CSG - P. PIRON",
+    "license": "ESA Standard Licence"
+   },
+   "rocketImage": null,
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
+   "yearCount": null,
+   "worldYearCount": null,
+   "customer": "EUMETSAT",
+   "spec": {
+    "height": 63,
+    "diameter": 5.4,
+    "mass": 530,
+    "thrust": 10370,
+    "leo": 10900,
+    "gto": 5100,
+    "flights": 6,
+    "successes": 6
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [
+    {
+     "t": -7,
+     "name": "Ignition",
+     "about": ""
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": ""
+    },
+    {
+     "t": 135,
+     "name": "SRB Separation",
+     "about": ""
+    },
+    {
+     "t": 208,
+     "name": "Fairing Separation",
+     "about": ""
+    },
+    {
+     "t": 459,
+     "name": "MECO",
+     "about": ""
+    },
+    {
+     "t": 465,
+     "name": "Stage 2 Separation",
+     "about": ""
+    },
+    {
+     "t": 473,
+     "name": "SES-1",
+     "about": ""
+    },
+    {
+     "t": 1171,
+     "name": "SECO-1",
+     "about": ""
+    },
+    {
+     "t": 3270,
+     "name": "SES-2",
+     "about": ""
+    },
+    {
+     "t": 3318,
+     "name": "SECO-2",
+     "about": ""
+    },
+    {
+     "t": 3894,
+     "name": "Payload Separation",
+     "about": ""
+    },
+    {
+     "t": 7140,
+     "name": "SES-3",
+     "about": ""
+    },
+    {
+     "t": 7158,
+     "name": "SECO-3",
+     "about": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+     "title": "Flight VA272 | Metop-SGB1 | Ariane 6",
+     "by": "Arianespace",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/mBuMJ2oDjbQ/maxresdefault.jpg",
+     "live": false,
+     "start": "",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+     "by": "European Space Agency, ESA",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/KctsOOi_jis/maxresdefault.jpg",
+     "live": false,
+     "start": "",
+     "end": "",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+     "title": "Flight VA272 - Metop-SGB1",
+     "by": "arianespace.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T23:08:00Z",
+     "text": "Delayed to December 22 UTC due to high-altitude winds.",
+     "url": "https://x.com/Arianespace/status/2134421856664862855"
+    },
+    {
+     "at": "2026-12-18T00:40:00Z",
+     "text": "Scrub for the day.",
+     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "rockets": [
+  {
+   "id": "starship",
+   "company": "spacex",
+   "name": "Starship",
+   "match": "^Starship",
+   "about": "The largest rocket ever flown. The Super Heavy booster lifts the ship off the pad, turns around about two and a half minutes into flight and flies back to the launch tower, where two steel arms, nicknamed the chopsticks, catch it in midair. The ship on top carries on to orbit, releases its cargo and is meant to come back to the same tower.",
+   "parts": [
+    [
+     "Super Heavy booster",
+     "33 methane-burning Raptor engines push the whole stack through the thick lower atmosphere."
+    ],
+    [
+     "Ship",
+     "The upper stage and spacecraft in one. Heat-shield tiles on its belly protect it on the way back down."
+    ],
+    [
+     "Launch tower",
+     "Stacks the vehicle before flight and catches the pieces afterwards."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "124.4 m"
+    ],
+    [
+     "Diameter",
+     "9 m"
+    ],
+    [
+     "Mass at liftoff",
+     "5,250 t"
+    ],
+    [
+     "Payload to low orbit",
+     "100 t"
+    ],
+    [
+     "Version",
+     "V3, flying since May 2026"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "pad",
+     "slug": "starship-pad",
+     "file": "SpaceX Starship before IFT-5.jpg",
+     "w": 3848,
+     "h": 2573,
+     "by": "Steve Jurvetson",
+     "lic": "CC BY 2.0",
+     "cap": "Starship on the pad before Flight 5, October 2024"
+    },
+    {
+     "phase": "ignition",
+     "slug": "starship-ignition",
+     "file": "SpaceX Ignition (54063834163).jpg",
+     "w": 3648,
+     "h": 2631,
+     "by": "Steve Jurvetson",
+     "lic": "CC BY 2.0",
+     "cap": "Booster engines light for Flight 5, October 2024"
+    },
+    {
+     "phase": "liftoff",
+     "slug": "starship-liftoff",
+     "file": "Liftoff of SpaceX IFT-5 (54064037095).jpg",
+     "w": 3648,
+     "h": 4180,
+     "by": "Steve Jurvetson",
+     "lic": "CC BY 2.0",
+     "cap": "Flight 5 lifts off, October 2024"
+    },
+    {
+     "phase": "climb",
+     "slug": "starship-climb",
+     "file": "Starship-IFT2-ascent.jpg",
+     "w": 2000,
+     "h": 4000,
+     "by": "Osunpokeh",
+     "lic": "CC BY-SA 4.0",
+     "cap": "Flight 2 climbing, November 2023"
+    },
+    {
+     "phase": "return",
+     "slug": "starship-return",
+     "file": "Starship Booster Return on Final Approach (54063904149).jpg",
+     "w": 2648,
+     "h": 3684,
+     "by": "Steve Jurvetson",
+     "lic": "CC BY 2.0",
+     "cap": "The Flight 5 booster on final approach to the tower, October 2024"
+    },
+    {
+     "phase": "landing",
+     "slug": "starship-catch",
+     "file": "Starship Booster Landing on Mechzilla (54064036815).jpg",
+     "w": 2974,
+     "h": 3335,
+     "by": "Steve Jurvetson",
+     "lic": "CC BY 2.0",
+     "cap": "The tower arms catch the Flight 5 booster, October 2024"
+    },
+    {
+     "phase": "space",
+     "slug": "starship-from-iss",
+     "file": "Launch of SpaceX Starship 6 rocket seen from the International Space Station (iss072e220043, cropped).jpg",
+     "w": 3003,
+     "h": 2007,
+     "by": "NASA/Don Pettit",
+     "lic": "Public domain",
+     "cap": "Flight 6 seen from the International Space Station, November 2024"
+    }
+   ]
+  },
+  {
+   "id": "falcon9",
+   "company": "spacex",
+   "name": "Falcon 9",
+   "match": "^Falcon 9",
+   "about": "The busiest rocket in the world. Its first stage does the heavy lifting, then flips over, slows itself with its own engines and lands on a pad or a ship at sea, ready to fly again. The second stage is used once and carries the satellites or Dragon capsule to orbit.",
+   "parts": [
+    [
+     "First stage",
+     "Nine Merlin engines burning kerosene and liquid oxygen, with four fold-out landing legs."
+    ],
+    [
+     "Second stage",
+     "One Merlin engine built to work in vacuum. It can restart to reach different orbits."
+    ],
+    [
+     "Nose cone",
+     "Two halves protect satellites on the way up. SpaceX recovers and reuses them."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "70 m"
+    ],
+    [
+     "Diameter",
+     "3.7 m"
+    ],
+    [
+     "Mass at liftoff",
+     "549 t"
+    ],
+    [
+     "Payload to low orbit",
+     "22.8 t when not recovered"
+    ],
+    [
+     "First flight",
+     "2010"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "pad",
+     "slug": "falcon9-pad",
+     "file": "SpaceX Crew-3 Falcon 9 Vertical at LC 39A (KSC-20211027-PH-SPX02 0001).jpg",
+     "w": 3000,
+     "h": 2000,
+     "by": "SpaceX",
+     "lic": "CC0",
+     "cap": "Falcon 9 and Crew Dragon on the pad before Crew-3, October 2021"
+    },
+    {
+     "phase": "climb",
+     "slug": "falcon9-climb",
+     "file": "Falcon 9 - Starlink 10-40 Launch (9548681).jpg",
+     "w": 6048,
+     "h": 4032,
+     "by": "U.S. Space Force/Gwendolyn Kurzen",
+     "lic": "Public domain",
+     "cap": "Long exposure of the Starlink 10-40 launch"
+    },
+    {
+     "phase": "separation",
+     "slug": "falcon9-separation",
+     "file": "First Stage Separation (30232095607).jpg",
+     "w": 4864,
+     "h": 3648,
+     "by": "Marty B",
+     "lic": "CC BY-SA 2.0",
+     "cap": "The two stages after separation, seen from the ground at night"
+    },
+    {
+     "phase": "return",
+     "slug": "falcon9-land",
+     "file": "Sentinel-6 First Stage Booster Landing (KSC-20201121-PH-ILW01 0145).jpg",
+     "w": 6720,
+     "h": 4480,
+     "by": "NASA/Isaac Watson",
+     "lic": "Public domain",
+     "cap": "The Sentinel-6 booster coming back to land, November 2020"
+    },
+    {
+     "phase": "landing",
+     "slug": "falcon9-droneship",
+     "file": "Falcon 9 first stage landing on Droneship.jpg",
+     "w": 3000,
+     "h": 2000,
+     "by": "SpaceX",
+     "lic": "CC0",
+     "cap": "A first stage landing on a droneship"
+    }
+   ]
+  },
+  {
+   "id": "falconheavy",
+   "company": "spacex",
+   "name": "Falcon Heavy",
+   "match": "^Falcon Heavy",
+   "about": "Three Falcon 9 first stages strapped together, with 27 engines firing at liftoff. The two side boosters often fly home and land side by side. SpaceX uses it for the heaviest satellites and for missions into deep space.",
+   "parts": [
+    [
+     "Side boosters",
+     "Two modified Falcon 9 first stages that separate first."
+    ],
+    [
+     "Center core",
+     "Keeps burning after the side boosters leave."
+    ],
+    [
+     "Second stage",
+     "The same upper stage as Falcon 9."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "70 m"
+    ],
+    [
+     "Width",
+     "12.2 m"
+    ],
+    [
+     "Mass at liftoff",
+     "1,420 t"
+    ],
+    [
+     "Payload to low orbit",
+     "63.8 t when not recovered"
+    ],
+    [
+     "First flight",
+     "2018"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "pad",
+     "slug": "falconheavy-pad",
+     "file": "Falcon Heavy on the Launch Pad.jpg",
+     "w": 6016,
+     "h": 4016,
+     "by": "Daniel Oberhaus",
+     "lic": "CC BY-SA 4.0",
+     "cap": "Falcon Heavy on the launch pad"
+    },
+    {
+     "phase": "liftoff",
+     "slug": "falconheavy-liftoff",
+     "file": "Falcon Heavy Demo Mission (40126461851).jpg",
+     "w": 3000,
+     "h": 2000,
+     "by": "SpaceX",
+     "lic": "CC0",
+     "cap": "First Falcon Heavy launch, February 2018"
+    },
+    {
+     "phase": "climb",
+     "slug": "falconheavy-night",
+     "file": "SpaceX Falcon Heavy DoD STP-2 Launch (NHQ201906250105).jpg",
+     "w": 4132,
+     "h": 2869,
+     "by": "NASA/Joel Kowsky",
+     "lic": "Public domain",
+     "cap": "Night launch of the STP-2 mission, June 2019"
+    },
+    {
+     "phase": "landing",
+     "slug": "falconheavy-landing",
+     "file": "Falcon Heavy side boosters landing at KSC 04.jpg",
+     "w": 4372,
+     "h": 6558,
+     "by": "NASA/Kim Shiflett",
+     "lic": "Public domain",
+     "cap": "Side boosters landing at Kennedy Space Center"
+    }
+   ]
+  },
+  {
+   "id": "dragon",
+   "company": "spacex",
+   "name": "Dragon",
+   "match": "$^",
+   "about": "The capsule that carries astronauts and cargo to the International Space Station on top of a Falcon 9. It docks by itself, stays for weeks or months, then drops into the sea under parachutes.",
+   "parts": [
+    [
+     "Capsule",
+     "Pressurized cabin, reused between missions."
+    ],
+    [
+     "Trunk",
+     "An unpressurized section that carries cargo and solar cells."
+    ]
+   ],
+   "specs": [
+    [
+     "Height with trunk",
+     "8.1 m"
+    ],
+    [
+     "Diameter",
+     "4 m"
+    ],
+    [
+     "Crew",
+     "Usually four"
+    ],
+    [
+     "Launched on",
+     "Falcon 9"
+    ]
+   ],
+   "photos": []
+  },
+  {
+   "id": "electron",
+   "company": "rocketlab",
+   "name": "Electron",
+   "match": "^(Electron|HASTE)",
+   "about": "A small rocket for small satellites, built from carbon composite with 3D-printed engines. Customers buy a whole launch instead of sharing a larger one. HASTE is a version that flies hypersonic tests below orbit.",
+   "parts": [
+    [
+     "First stage",
+     "Nine Rutherford engines with battery-powered pumps."
+    ],
+    [
+     "Second stage",
+     "One Rutherford engine for vacuum."
+    ],
+    [
+     "Kick stage",
+     "Places each satellite in its exact orbit."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "18 m"
+    ],
+    [
+     "Diameter",
+     "1.2 m"
+    ],
+    [
+     "Mass at liftoff",
+     "13 t"
+    ],
+    [
+     "Payload to low orbit",
+     "0.3 t"
+    ],
+    [
+     "First orbit",
+     "2018"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "liftoff",
+     "slug": "electron-liftoff",
+     "file": "TROPICS Rocket Launch (KSC-20230507-PH-RLS01 0001-reupload).jpg",
+     "w": 6851,
+     "h": 4567,
+     "by": "NASA/Rocket Lab",
+     "lic": "Public domain",
+     "cap": "Electron launches NASA’s TROPICS satellites, May 2023"
+    },
+    {
+     "phase": "climb",
+     "slug": "electron-climb",
+     "file": "Rocket Lab PREFIRE and Ice Launch (KSC-20240605-PH-RKL01 0001).jpg",
+     "w": 6861,
+     "h": 4574,
+     "by": "NASA/Rocket Lab",
+     "lic": "Public domain",
+     "cap": "Electron launches NASA’s PREFIRE mission, June 2024"
+    }
+   ]
+  },
+  {
+   "id": "newglenn",
+   "company": "blueorigin",
+   "name": "New Glenn",
+   "match": "^New Glenn",
+   "about": "Blue Origin’s heavy-lift rocket, named after John Glenn. The first stage lands on a ship in the Atlantic so it can fly again. Its wide nose cone holds larger satellites than most rockets can.",
+   "parts": [
+    [
+     "First stage",
+     "Seven BE-4 engines burning liquefied natural gas."
+    ],
+    [
+     "Second stage",
+     "Two hydrogen-fueled BE-3U engines."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "98 m"
+    ],
+    [
+     "Diameter",
+     "7 m"
+    ],
+    [
+     "Payload to low orbit",
+     "45 t"
+    ],
+    [
+     "First orbit",
+     "January 2025"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "liftoff",
+     "slug": "newglenn-liftoff",
+     "file": "Blue Origin New Glenn Rocket Successful Launch (9387521).jpg",
+     "w": 5858,
+     "h": 3905,
+     "by": "U.S. Space Force/Samuel Becker",
+     "lic": "Public domain",
+     "cap": "New Glenn’s second launch, November 2025"
+    },
+    {
+     "phase": "climb",
+     "slug": "newglenn-trail",
+     "file": "New Glenn - BlueBird 7 Launch (9628268).jpg",
+     "w": 5164,
+     "h": 7746,
+     "by": "U.S. Space Force/Gwendolyn Kurzen",
+     "lic": "Public domain",
+     "cap": "New Glenn’s trail over Cape Canaveral, April 2026"
+    }
+   ]
+  },
+  {
+   "id": "newshepard",
+   "company": "blueorigin",
+   "name": "New Shepard",
+   "match": "^New Shepard",
+   "about": "A short-hop rocket that carries a capsule of passengers or experiments just past the edge of space and back in about ten minutes. The booster lands upright and the capsule comes down under parachutes.",
+   "parts": [
+    [
+     "Booster",
+     "One hydrogen-fueled BE-3 engine."
+    ],
+    [
+     "Capsule",
+     "Seats up to six, with large windows."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "About 18 m"
+    ],
+    [
+     "Passengers",
+     "Up to six"
+    ],
+    [
+     "First flight",
+     "2015"
+    ]
+   ],
+   "photos": []
+  },
+  {
+   "id": "vulcan",
+   "company": "ula",
+   "name": "Vulcan",
+   "match": "^Vulcan",
+   "about": "ULA’s replacement for Atlas V and Delta IV. It can carry up to six solid boosters depending on how heavy the cargo is. The first stage is used once.",
+   "parts": [
+    [
+     "First stage",
+     "Two BE-4 engines made by Blue Origin."
+    ],
+    [
+     "Solid boosters",
+     "None, two, four or six."
+    ],
+    [
+     "Centaur V",
+     "A hydrogen-fueled upper stage that can restart several times."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "61.6 m, or 67.3 m with the long nose cone"
+    ],
+    [
+     "Diameter",
+     "5.4 m"
+    ],
+    [
+     "Payload to low orbit",
+     "27.2 t"
+    ],
+    [
+     "First flight",
+     "January 2024"
+    ]
+   ],
+   "photos": [
+    {
+     "phase": "pad",
+     "slug": "vulcan-rollout",
+     "file": "Vulcan Centaur rollout (Peregrine).jpg",
+     "w": 6720,
+     "h": 4480,
+     "by": "NASA/Ben Smegelsky",
+     "lic": "Public domain",
+     "cap": "Vulcan rolls out for its first launch, January 2024"
+    },
+    {
+     "phase": "liftoff",
+     "slug": "vulcan-liftoff",
+     "file": "ULA's Vulcan VC2S rocket launch (8192440).jpg",
+     "w": 4415,
+     "h": 2943,
+     "by": "U.S. Space Force/Joshua Conti",
+     "lic": "Public domain",
+     "cap": "Vulcan’s first launch, January 2024"
+    },
+    {
+     "phase": "climb",
+     "slug": "vulcan-climb",
+     "file": "Vulcan Launches First Amazon Leo Mission from Cape Canaveral (10116295).jpg",
+     "w": 5232,
+     "h": 3481,
+     "by": "U.S. Space Force/Daryn Grace Hancock",
+     "lic": "Public domain",
+     "cap": "Vulcan launches for Amazon Leo, November 2026"
+    }
+   ]
+  },
+  {
+   "id": "atlasv",
+   "company": "ula",
+   "name": "Atlas V",
+   "match": "^Atlas V",
+   "about": "ULA’s long-serving rocket, now flying out its last missions. It has launched Mars rovers, military satellites and Boeing’s Starliner capsule.",
+   "parts": [
+    [
+     "First stage",
+     "One RD-180 engine, with up to five solid boosters."
+    ],
+    [
+     "Centaur",
+     "A hydrogen-fueled upper stage."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "58.3 m"
+    ],
+    [
+     "Diameter",
+     "3.8 m"
+    ],
+    [
+     "Payload to low orbit",
+     "18.9 t"
+    ],
+    [
+     "First flight",
+     "2002"
+    ]
+   ],
+   "photos": []
+  },
+  {
+   "id": "ariane6",
+   "company": "arianespace",
+   "name": "Ariane 6",
+   "match": "^Ariane 6",
+   "about": "Europe’s main rocket, launched from French Guiana. Ariane 62 has two solid boosters and Ariane 64 has four. The upper stage can restart, so one launch can reach several orbits.",
+   "parts": [
+    [
+     "Core stage",
+     "One Vulcain 2.1 engine burning hydrogen."
+    ],
+    [
+     "Solid boosters",
+     "Two or four, giving most of the push at liftoff."
+    ],
+    [
+     "Upper stage",
+     "A restartable Vinci engine."
+    ]
+   ],
+   "specs": [
+    [
+     "Height",
+     "Up to 63 m"
+    ],
+    [
+     "Diameter",
+     "5.4 m"
+    ],
+    [
+     "Payload to low orbit",
+     "10.9 t (Ariane 62), 21.6 t (Ariane 64)"
+    ],
+    [
+     "First flight",
+     "July 2024"
+    ]
+   ],
+   "photos": []
+  }
+ ]
+}
