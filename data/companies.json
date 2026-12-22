@@ -1,0 +1,1344 @@
+{
+ "checked": "2026-12-22",
+ "companies": [
+  {
+   "id": "spacex",
+   "ll": 121,
+   "name": "SpaceX",
+   "founded": 2002,
+   "hq": "Starbase, Texas",
+   "type": "Public company (Nasdaq: SPCX)",
+   "rockets": [
+    "Falcon 9",
+    "Falcon Heavy",
+    "Starship"
+   ],
+   "kw": [
+    "spacex",
+    "starship",
+    "falcon 9",
+    "falcon heavy"
+   ],
+   "countries": {
+    "US": "Headquarters, factories and every launch site"
+   },
+   "summary": "Elon Musk started SpaceX with money from the sale of PayPal, aiming to make rockets cheap enough to settle Mars. Reusing Falcon 9 boosters made it the busiest launch company in the world. In 2026 it merged with xAI, listed on the stock market and flew Starship to orbit.",
+   "history": [
+    [
+     2002,
+     "Founded by Elon Musk"
+    ],
+    [
+     2008,
+     "Falcon 1 reaches orbit on its fourth try"
+    ],
+    [
+     2015,
+     "First Falcon 9 booster lands after an orbital launch"
+    ],
+    [
+     2020,
+     "Carries NASA astronauts to the International Space Station"
+    ],
+    [
+     2023,
+     "First full Starship test flight"
+    ],
+    [
+     2026,
+     "Merges with xAI, lists on Nasdaq in June, and Starship reaches orbit in September"
+    ]
+   ],
+   "staff": [
+    [
+     "Elon Musk",
+     "Chief executive, chief technical officer and chairman"
+    ],
+    [
+     "Gwynne Shotwell",
+     "President and chief operating officer"
+    ],
+    [
+     "Bret Johnsen",
+     "Chief financial officer"
+    ],
+    [
+     "Mark Juncosa",
+     "Vice president, leads Starship development"
+    ]
+   ],
+   "raised": {
+    "usd": 97600,
+    "conf": "reported",
+    "note": "$11.9B from private rounds plus $85.7B from the June 2026 share listing."
+   },
+   "spent": {
+    "usd": 15000,
+    "kind": "Starship development",
+    "conf": "reported",
+    "note": "More than $15B on Starship so far. Falcon 9 cost about $400M to develop. Company-wide capital spending, including Starlink and AI, was $20.7B in 2025 alone."
+   },
+   "funding": {
+    "public": 1,
+    "private": 1,
+    "contracts": 1,
+    "debt": 1
+   },
+   "fundingText": "Stock market listing, venture and private investors, Starlink and launch customers, NASA and US military contracts, and loans.",
+   "milestones": {
+    "space": 2007,
+    "orbit": 2008,
+    "landing": 2015,
+    "reuse": 2017,
+    "crew": 2020,
+    "deep": 2015
+   },
+   "sources": [
+    {
+     "t": "SpaceX S-1 filing",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm"
+    },
+    {
+     "t": "S-1 breakdown",
+     "u": "https://www.mostlymetrics.com/p/spacex-ipo-s1-breakdown"
+    },
+    {
+     "t": "SpaceX on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/SpaceX"
+    }
+   ]
+  },
+  {
+   "id": "blueorigin",
+   "ll": 141,
+   "name": "Blue Origin",
+   "founded": 2000,
+   "hq": "Kent, Washington",
+   "type": "Private company",
+   "rockets": [
+    "New Glenn",
+    "New Shepard"
+   ],
+   "kw": [
+    "blue origin",
+    "new glenn",
+    "new shepard"
+   ],
+   "countries": {
+    "US": "Headquarters, factories and launch sites in Florida and Texas"
+   },
+   "summary": "Jeff Bezos founded Blue Origin and paid for it largely by selling Amazon stock. It spent two decades on engines and short passenger hops before New Glenn reached orbit in 2025. It took outside investors for the first time in December 2026.",
+   "history": [
+    [
+     2000,
+     "Founded by Jeff Bezos"
+    ],
+    [
+     2015,
+     "New Shepard reaches space and lands upright"
+    ],
+    [
+     2021,
+     "Bezos flies on the first crewed New Shepard flight"
+    ],
+    [
+     2023,
+     "Dave Limp becomes chief executive in December"
+    ],
+    [
+     2025,
+     "New Glenn reaches orbit in January"
+    ],
+    [
+     2026,
+     "New Glenn mission fails in April; a test explosion in May damages the Florida pad; raises more than $10B in December"
+    ]
+   ],
+   "staff": [
+    [
+     "Dave Limp",
+     "Chief executive"
+    ],
+    [
+     "Tory Bruno",
+     "President, National Security Group"
+    ],
+    [
+     "Jeff Bezos",
+     "Founder and lead investor"
+    ]
+   ],
+   "raised": {
+    "usd": 36000,
+    "conf": "estimate",
+    "note": "About $28B put in by Bezos according to press reports, plus roughly $8B from others in the December 2026 round."
+   },
+   "spent": {
+    "usd": 28000,
+    "kind": "Total spending, press estimate",
+    "conf": "estimate",
+    "note": "Press reports put Bezos’s spending on the company at $28B to $30B. Blue Origin does not publish accounts."
+   },
+   "funding": {
+    "founder": 1,
+    "private": 1,
+    "contracts": 1
+   },
+   "fundingText": "Jeff Bezos, then Coatue, Amazon, Nvidia, OpenAI and others from December 2026, plus NASA and US military contracts.",
+   "milestones": {
+    "space": 2015,
+    "orbit": 2025,
+    "landing": 2025,
+    "reuse": 2026,
+    "crew": 2021,
+    "deep": 2025
+   },
+   "sources": [
+    {
+     "t": "Seattle Times on the funding round",
+     "u": "https://www.seattletimes.com/business/bezos-blue-origin-raises-more-than-10b-in-first-external-funding-round/"
+    },
+    {
+     "t": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    },
+    {
+     "t": "Wowtale on Bezos’s spending",
+     "u": "https://en.wowtale.net/2026/12/08/236316/"
+    }
+   ]
+  },
+  {
+   "id": "rocketlab",
+   "ll": 147,
+   "name": "Rocket Lab",
+   "founded": 2006,
+   "hq": "Long Beach, California",
+   "type": "Public company (Nasdaq: RKLB)",
+   "rockets": [
+    "Electron",
+    "HASTE",
+    "Neutron (in development)"
+   ],
+   "kw": [
+    "rocket lab",
+    "rocketlab",
+    "neutron rocket",
+    "electron rocket"
+   ],
+   "countries": {
+    "US": "Headquarters, and launch sites in Virginia",
+    "NZ": "Main Electron launch site at Mahia",
+    "DE": "Mynaric laser communications unit"
+   },
+   "summary": "Peter Beck started Rocket Lab in New Zealand and later moved its base to California. Its small Electron was the second most frequently launched orbital rocket in 2025. It now earns most of its revenue from building spacecraft and is developing the larger, reusable Neutron.",
+   "history": [
+    [
+     2006,
+     "Founded in New Zealand by Peter Beck"
+    ],
+    [
+     2017,
+     "First Electron test flight"
+    ],
+    [
+     2018,
+     "Electron reaches orbit"
+    ],
+    [
+     2021,
+     "Lists on Nasdaq"
+    ],
+    [
+     2022,
+     "Launches NASA’s CAPSTONE mission to the Moon"
+    ],
+    [
+     2026,
+     "Neutron’s first flight slips to 2027; agrees to buy Iridium"
+    ]
+   ],
+   "staff": [
+    [
+     "Sir Peter Beck",
+     "Founder and chief executive"
+    ],
+    [
+     "Adam Spice",
+     "Chief financial officer"
+    ]
+   ],
+   "raised": {
+    "usd": 6990,
+    "conf": "derived",
+    "note": "Paid-in capital worked out from accounts at 30 September 2026: $5.80B equity plus $1.19B accumulated losses. Includes shares issued for acquisitions and staff."
+   },
+   "spent": {
+    "usd": 1190,
+    "kind": "Accumulated losses since founding",
+    "conf": "reported",
+    "note": "$1.19B at 30 September 2026. Research and development ran at $98.4M in the third quarter of 2026."
+   },
+   "funding": {
+    "public": 1,
+    "private": 1,
+    "contracts": 1
+   },
+   "fundingText": "Stock market investors, earlier venture funding, commercial launch customers, and US defense and NASA contracts.",
+   "milestones": {
+    "space": 2017,
+    "orbit": 2018,
+    "deep": 2022
+   },
+   "sources": [
+    {
+     "t": "Q3 2026 earnings call",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "t": "Analysis of SEC filings",
+     "u": "https://sec-api.io/insights/rocket-lab-rklb-q3-2026-earnings-3-57bn-backlog-neutron-moved-to-2027-and-the-pending-iridium-deal-sec-filing-analysis"
+    }
+   ]
+  },
+  {
+   "id": "ula",
+   "ll": 124,
+   "name": "United Launch Alliance",
+   "short": "ULA",
+   "founded": 2006,
+   "hq": "Centennial, Colorado",
+   "type": "Joint venture of Boeing and Lockheed Martin",
+   "rockets": [
+    "Vulcan",
+    "Atlas V"
+   ],
+   "kw": [
+    "united launch alliance",
+    "ula",
+    "vulcan",
+    "atlas v"
+   ],
+   "countries": {
+    "US": "Headquarters, factory in Alabama, launch sites in Florida and California"
+   },
+   "summary": "Boeing and Lockheed Martin merged their rocket businesses to form ULA, mainly to serve the US government. It built a long record of successful flights on Atlas and Delta. It is now replacing both with Vulcan.",
+   "history": [
+    [
+     2006,
+     "Formed by Boeing and Lockheed Martin"
+    ],
+    [
+     2014,
+     "Tory Bruno becomes chief executive and starts work on Vulcan"
+    ],
+    [
+     2024,
+     "First Vulcan launch, last Delta launch, and first crewed Starliner launch on Atlas V"
+    ],
+    [
+     2025,
+     "Bruno leaves for Blue Origin in December"
+    ],
+    [
+     2026,
+     "Mark Peller becomes chief executive in August; a Vulcan launch for Amazon Leo fails in November"
+    ]
+   ],
+   "staff": [
+    [
+     "Mark Peller",
+     "President and chief executive"
+    ],
+    [
+     "Robert Lightfoot",
+     "Board chair for Lockheed Martin (as of December 2025)"
+    ],
+    [
+     "Kay Sears",
+     "Board chair for Boeing (as of December 2025)"
+    ]
+   ],
+   "raised": {
+    "usd": null,
+    "conf": "none",
+    "note": "No total is published. Boeing and Lockheed Martin fund it as owners, and it was reported to have sold $1.5B of bonds in 2026."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "ULA does not publish what it spent developing Vulcan."
+   },
+   "funding": {
+    "parent": 1,
+    "contracts": 1,
+    "debt": 1
+   },
+   "fundingText": "Its owners Boeing and Lockheed Martin, US military and NASA launch contracts, Amazon, and bonds.",
+   "milestones": {
+    "space": 2006,
+    "orbit": 2006,
+    "crew": 2024,
+    "deep": 2007
+   },
+   "sources": [
+    {
+     "t": "New chief executive",
+     "u": "https://certi.news/en/article/12594"
+    },
+    {
+     "t": "ULA board statement",
+     "u": "https://newsroom.ulalaunch.com/releases/statement-from-robert-lightfoot-and-kay-sears"
+    },
+    {
+     "t": "Company timeline",
+     "u": "https://www.whathappen.ai/to/united-launch-alliance-ula"
+    }
+   ]
+  },
+  {
+   "id": "arianespace",
+   "ll": 115,
+   "name": "Arianespace",
+   "founded": 1980,
+   "hq": "Évry-Courcouronnes, France",
+   "type": "Subsidiary of ArianeGroup (Airbus and Safran)",
+   "rockets": [
+    "Ariane 6"
+   ],
+   "kw": [
+    "arianespace",
+    "ariane 6",
+    "ariane 62",
+    "ariane 64",
+    "arianegroup"
+   ],
+   "countries": {
+    "FR": "Headquarters, and launch site in French Guiana",
+    "DE": "ArianeGroup upper-stage production"
+   },
+   "summary": "Arianespace was the first company set up to sell satellite launches commercially. It sells and operates the Ariane rockets that ArianeGroup builds with European government money. Ariane 6 replaced Ariane 5 in 2024.",
+   "history": [
+    [
+     1980,
+     "Founded as the first commercial launch company"
+    ],
+    [
+     1996,
+     "Ariane 5 fails on its first flight, then becomes a mainstay"
+    ],
+    [
+     2021,
+     "Launches the James Webb Space Telescope"
+    ],
+    [
+     2023,
+     "Final Ariane 5 flight"
+    ],
+    [
+     2024,
+     "Ariane 6 flies for the first time in July"
+    ],
+    [
+     2026,
+     "Larger Ariane 64 debuts in February; Caroline Arnoux becomes interim chief executive in December"
+    ]
+   ],
+   "staff": [
+    [
+     "Caroline Arnoux",
+     "Interim chief executive, Arianespace"
+    ],
+    [
+     "Christophe Bruneau",
+     "Chief executive, ArianeGroup (parent)"
+    ]
+   ],
+   "raised": {
+    "usd": 4670,
+    "conf": "reported",
+    "note": "About €4B of public money for Ariane 6 development. European governments also agreed up to €340M a year to support its operation."
+   },
+   "spent": {
+    "usd": 4670,
+    "kind": "Ariane 6 development",
+    "conf": "reported",
+    "note": "About €4B. Published figures range from €3.7B to €4B."
+   },
+   "funding": {
+    "government": 1,
+    "parent": 1,
+    "contracts": 1
+   },
+   "fundingText": "European Space Agency member states, owners Airbus and Safran, and launch customers such as Amazon.",
+   "milestones": {
+    "space": 1984,
+    "orbit": 1984,
+    "deep": 1985
+   },
+   "sources": [
+    {
+     "t": "Interim chief executive",
+     "u": "https://www.satellitetoday.com/people/2026/12/16/arianespace-ceo-cavailloles-makes-move-to-maiaspace/"
+    },
+    {
+     "t": "ArianeGroup chief executive",
+     "u": "https://www.ariane.group/en/news/arianegroups-board-of-directors-appoints-christophe-bruneau-as-chief-executive-officer-effective-april-1-2026/"
+    },
+    {
+     "t": "Ariane 6 costs",
+     "u": "https://spaceodysseyhub.com/programs/ariane-6"
+    }
+   ]
+  },
+  {
+   "id": "avio",
+   "ll": 159,
+   "name": "Avio",
+   "founded": 2003,
+   "hq": "Colleferro, Italy",
+   "type": "Public company (Milan: AVIO)",
+   "rockets": [
+    "Vega C"
+   ],
+   "kw": [
+    "avio",
+    "vega c",
+    "vega-c"
+   ],
+   "recordNote": "Counts only flights Avio operated itself. Arianespace operated earlier Vega flights; the Vega family stood at 27 successes and 3 failures on 22 December 2026.",
+   "countries": {
+    "IT": "Headquarters and factories",
+    "FR": "Launch site in French Guiana",
+    "US": "Avio USA solid rocket motor plant (planned)"
+   },
+   "summary": "Avio grew out of Fiat’s aviation business, with roots in the early 1900s. It builds the Vega rockets and the solid boosters for Ariane 6. It has begun launching Vega C itself instead of through Arianespace.",
+   "history": [
+    [
+     2003,
+     "Becomes independent from Fiat"
+    ],
+    [
+     2012,
+     "First Vega launch"
+    ],
+    [
+     2022,
+     "Vega C debuts in July and fails in December"
+    ],
+    [
+     2024,
+     "Vega C returns to flight in December"
+    ],
+    [
+     2025,
+     "Raises €400M from shareholders in November"
+    ],
+    [
+     2026,
+     "Private equity firm Advent invests a further €110M"
+    ]
+   ],
+   "staff": [
+    [
+     "Giulio Ranzo",
+     "Chief executive and general manager"
+    ],
+    [
+     "Roberto Carassai",
+     "Chief financial officer"
+    ]
+   ],
+   "raised": {
+    "usd": 595,
+    "conf": "reported",
+    "note": "€400M in November 2025 plus €110M from Advent in 2026. Earlier funding and European Space Agency development money are not included."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Vega development was paid for by the European Space Agency. Avio does not publish a total."
+   },
+   "funding": {
+    "public": 1,
+    "private": 1,
+    "government": 1,
+    "contracts": 1
+   },
+   "fundingText": "Stock market investors, Advent, the European Space Agency, and defense customers.",
+   "milestones": {
+    "space": 2012,
+    "orbit": 2012,
+    "deep": 2015
+   },
+   "sources": [
+    {
+     "t": "Half-year report 2026",
+     "u": "https://avio-data.teleborsa.it/2026/Avio-S.p.A.-Half-Year-Report-at-June-30,-2026-(ENG)_20260910_071011.pdf"
+    },
+    {
+     "t": "Q2 2026 call",
+     "u": "https://stockanalysis.com/quote/bit/AVIO/transcripts/602837-q2-2026/"
+    }
+   ]
+  },
+  {
+   "id": "firefly",
+   "ll": 265,
+   "name": "Firefly Aerospace",
+   "short": "Firefly",
+   "founded": 2017,
+   "hq": "Cedar Park, Texas",
+   "type": "Public company (Nasdaq: FLY)",
+   "rockets": [
+    "Alpha",
+    "Eclipse (in development)"
+   ],
+   "kw": [
+    "firefly aerospace",
+    "firefly alpha",
+    "blue ghost",
+    "firefly"
+   ],
+   "countries": {
+    "US": "Headquarters, factory, and launch site in California"
+   },
+   "summary": "Tom Markusic’s first company, Firefly Space Systems, ran out of money and its assets were relaunched as Firefly Aerospace. Alpha has had a mixed flight record, but the company’s Blue Ghost lander touched down safely on the Moon in 2025.",
+   "history": [
+    [
+     2014,
+     "Firefly Space Systems reveals its Alpha rocket"
+    ],
+    [
+     2017,
+     "Relaunched as Firefly Aerospace after bankruptcy"
+    ],
+    [
+     2021,
+     "First Alpha launch fails"
+    ],
+    [
+     2023,
+     "AE Industrial Partners is majority owner; Alpha flies a rapid-response mission for the Space Force"
+    ],
+    [
+     2025,
+     "Blue Ghost lands on the Moon in March; raises $868M in an August listing"
+    ],
+    [
+     2026,
+     "Alpha returns to flight successfully in March"
+    ]
+   ],
+   "staff": [
+    [
+     "Jason Kim",
+     "Chief executive"
+    ],
+    [
+     "Darren Ma",
+     "Chief financial officer"
+    ],
+    [
+     "Ray Allensworth",
+     "Vice president, spacecraft"
+    ]
+   ],
+   "raised": {
+    "usd": 2447,
+    "conf": "reported",
+    "note": "Paid-in capital at 30 September 2026. Includes the $868M listing and shares issued for acquisitions and staff."
+   },
+   "spent": {
+    "usd": 947,
+    "kind": "Net losses, 2023 to September 2026",
+    "conf": "derived",
+    "note": "Adds reported net losses of $135M (2023), $231M (2024), $298M (2025) and $283M (first nine months of 2026)."
+   },
+   "funding": {
+    "public": 1,
+    "private": 1,
+    "contracts": 1
+   },
+   "fundingText": "Stock market investors, AE Industrial Partners, Northrop Grumman, and NASA and US defense contracts.",
+   "milestones": {
+    "space": 2022,
+    "orbit": 2022
+   },
+   "milestoneNote": "Its Blue Ghost lander reached the Moon in 2025 on a SpaceX rocket.",
+   "sources": [
+    {
+     "t": "Q3 2026 results",
+     "u": "https://www.globenewswire.com/news-release/2026/11/10/3400229/0/en/firefly-aerospace-announces-third-quarter-2026-financial-results-with-record-backlog-of-1-7-billion.html"
+    },
+    {
+     "t": "Listing proceeds",
+     "u": "https://www.washingtontechnology.com/companies/2025/08/firefly-captures-868m-ipo-proceeds/407318"
+    },
+    {
+     "t": "Firefly on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Firefly_Aerospace"
+    }
+   ]
+  },
+  {
+   "id": "relativity",
+   "ll": 266,
+   "name": "Relativity Space",
+   "short": "Relativity",
+   "founded": 2015,
+   "hq": "Long Beach, California",
+   "type": "Private company",
+   "rockets": [
+    "Terran R (in development)"
+   ],
+   "kw": [
+    "relativity space",
+    "terran r"
+   ],
+   "countries": {
+    "US": "Headquarters, engine testing in Mississippi, launch site in Florida"
+   },
+   "summary": "Tim Ellis and Jordan Noone set out to 3D-print nearly an entire rocket. Their Terran 1 reached space once in 2023 but not orbit, and was dropped for the much larger Terran R. Former Google chief Eric Schmidt took control in 2025 after the company ran short of cash.",
+   "history": [
+    [
+     2015,
+     "Founded by Tim Ellis and Jordan Noone"
+    ],
+    [
+     2021,
+     "Raises $650M and announces Terran R"
+    ],
+    [
+     2023,
+     "Terran 1 flies in March but does not reach orbit"
+    ],
+    [
+     2025,
+     "Eric Schmidt takes control and becomes chief executive"
+    ],
+    [
+     2026,
+     "Terran R first flight targeted for late 2026 or after"
+    ]
+   ],
+   "staff": [
+    [
+     "Eric Schmidt",
+     "Chief executive and controlling investor"
+    ],
+    [
+     "Tim Ellis",
+     "Co-founder and board member"
+    ],
+    [
+     "Jordan Noone",
+     "Co-founder and adviser"
+    ]
+   ],
+   "raised": {
+    "usd": 2400,
+    "conf": "estimate",
+    "note": "Published totals disagree, from $1.35B to $3.5B. $2.4B is the most common figure and includes about $800M from Eric Schmidt."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Does not publish spending."
+   },
+   "funding": {
+    "founder": 1,
+    "private": 1,
+    "contracts": 1
+   },
+   "fundingText": "Eric Schmidt, Fidelity, Tiger Global, BlackRock and other private investors, and advance launch contracts.",
+   "milestones": {
+    "space": 2023
+   },
+   "sources": [
+    {
+     "t": "Ownership and valuation",
+     "u": "https://orbit2orbit.io/insights/relativity-space"
+    },
+    {
+     "t": "Conflicting totals",
+     "u": "https://menfem.com/companies/relativity-space"
+    },
+    {
+     "t": "Relativity on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Relativity_Space"
+    }
+   ]
+  },
+  {
+   "id": "stoke",
+   "ll": 1048,
+   "name": "Stoke Space",
+   "short": "Stoke",
+   "founded": 2019,
+   "hq": "Kent, Washington",
+   "type": "Private company",
+   "rockets": [
+    "Nova (in development)"
+   ],
+   "kw": [
+    "stoke space"
+   ],
+   "countries": {
+    "US": "Headquarters, test site in Washington, launch site in Florida"
+   },
+   "summary": "Two former Blue Origin engineers founded Stoke to build a rocket where both stages come back and fly again. It has raised $2.3B and has not launched to orbit yet.",
+   "history": [
+    [
+     2019,
+     "Founded by Andy Lapsa and Tom Feldman"
+    ],
+    [
+     2023,
+     "Flies a short hop with an upper-stage prototype"
+    ],
+    [
+     2025,
+     "Raises $510M"
+    ],
+    [
+     2026,
+     "Raises about $1B in September; first launch slips to early 2027"
+    ]
+   ],
+   "staff": [
+    [
+     "Andy Lapsa",
+     "Co-founder and chief executive"
+    ],
+    [
+     "Tom Feldman",
+     "Co-founder"
+    ]
+   ],
+   "raised": {
+    "usd": 2300,
+    "conf": "reported",
+    "note": "Total stated by the company in September 2026."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Does not publish spending."
+   },
+   "funding": {
+    "private": 1,
+    "contracts": 1
+   },
+   "fundingText": "Point72 Ventures, Spark Capital, Breakthrough Energy Ventures and other private investors, plus US government contracts.",
+   "milestones": {},
+   "sources": [
+    {
+     "t": "Via Satellite on the funding round",
+     "u": "https://www.satellitetoday.com/finance/2026/09/08/stoke-space-raises-1b-as-startup-approaches-first-launch/"
+    },
+    {
+     "t": "GeekWire",
+     "u": "https://www.geekwire.com/2026/stoke-space-billion-upsize-nova-rocket/"
+    }
+   ]
+  },
+  {
+   "id": "isar",
+   "ll": 1046,
+   "name": "Isar Aerospace",
+   "short": "Isar",
+   "founded": 2018,
+   "hq": "Near Munich, Germany",
+   "type": "Private company",
+   "rockets": [
+    "Spectrum"
+   ],
+   "kw": [
+    "isar aerospace",
+    "spectrum rocket"
+   ],
+   "countries": {
+    "DE": "Headquarters and factory",
+    "NO": "Launch site at Andøya",
+    "CA": "Launch agreement at Spaceport Nova Scotia"
+   },
+   "summary": "Three engineers founded Isar to give Europe its own privately built rocket. The first Spectrum fell into the sea in 2025. The second reached orbit in September 2026.",
+   "history": [
+    [
+     2018,
+     "Founded by Daniel Metzler, Josef Fleischmann and Markus Brandl"
+    ],
+    [
+     2025,
+     "First Spectrum launch fails soon after liftoff in March"
+    ],
+    [
+     2026,
+     "Raises €270M in June; Spectrum reaches orbit on 5 September"
+    ]
+   ],
+   "staff": [
+    [
+     "Daniel Metzler",
+     "Co-founder and chief executive"
+    ],
+    [
+     "Josef Fleischmann",
+     "Co-founder and chief technical officer"
+    ],
+    [
+     "Björn Dressler",
+     "Chief operating officer"
+    ]
+   ],
+   "raised": {
+    "usd": 1015,
+    "conf": "reported",
+    "note": "About €870M in equity and debt."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Does not publish spending."
+   },
+   "funding": {
+    "private": 1,
+    "government": 1,
+    "debt": 1
+   },
+   "fundingText": "HV Capital, Lakestar, UVC Partners, KfW Capital, the NATO Innovation Fund and others, plus European launcher support.",
+   "milestones": {
+    "space": 2026,
+    "orbit": 2026
+   },
+   "sources": [
+    {
+     "t": "Payload on reaching orbit",
+     "u": "https://payloadspace.com/isar-aerospace-reaches-orbit-on-second-attempt/"
+    },
+    {
+     "t": "Series D funding",
+     "u": "https://europeanspaceflight.com/isar-aerospace-announces-new-launch-date-alongside-series-d-funding/"
+    }
+   ]
+  },
+  {
+   "id": "mhi",
+   "ll": 98,
+   "name": "Mitsubishi Heavy Industries",
+   "short": "Mitsubishi Heavy",
+   "founded": 1884,
+   "hq": "Tokyo, Japan",
+   "type": "Public company (Tokyo: 7011)",
+   "rockets": [
+    "H3"
+   ],
+   "kw": [
+    "mitsubishi heavy",
+    "h3 rocket",
+    "h3-"
+   ],
+   "countries": {
+    "JP": "Headquarters, rocket factory, and launch site at Tanegashima"
+   },
+   "summary": "An industrial group with shipbuilding roots, Mitsubishi Heavy has built Japan’s large rockets since the 1970s. It took over H-IIA launches from the space agency JAXA in 2007 and developed the H3 with it.",
+   "history": [
+    [
+     1884,
+     "Founded as a shipbuilder"
+    ],
+    [
+     2001,
+     "First H-IIA launch"
+    ],
+    [
+     2007,
+     "Takes over H-IIA launch operations"
+    ],
+    [
+     2023,
+     "H3 fails on its first flight, then succeeds in 2024"
+    ],
+    [
+     2025,
+     "Last H-IIA flight in June; an H3 fails in December"
+    ],
+    [
+     2026,
+     "H3 returns to flight in June and launches the MMX Mars moon mission in October"
+    ]
+   ],
+   "staff": [
+    [
+     "Eisaku Ito",
+     "President and chief executive (since April 2025)"
+    ],
+    [
+     "Osamu Kitayama",
+     "H3 project manager"
+    ]
+   ],
+   "raised": {
+    "usd": null,
+    "conf": "none",
+    "note": "H3 was funded by the Japanese government through JAXA, and no rocket-only funding total is published."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Rocket spending is not reported separately from the group’s accounts."
+   },
+   "funding": {
+    "government": 1,
+    "parent": 1,
+    "public": 1,
+    "contracts": 1
+   },
+   "fundingText": "The Japanese government through JAXA, the wider Mitsubishi Heavy business, and launch customers.",
+   "milestones": {
+    "space": 2007,
+    "orbit": 2007,
+    "deep": 2007
+   },
+   "sources": [
+    {
+     "t": "H3 on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/H3_(rocket)"
+    },
+    {
+     "t": "H3 flight 9 report",
+     "u": "https://sj.jst.go.jp/news/202609/n0917-01p.html"
+    }
+   ]
+  },
+  {
+   "id": "landspace",
+   "ll": 259,
+   "name": "LandSpace",
+   "founded": 2015,
+   "hq": "Beijing, China",
+   "type": "Private company (listing under review)",
+   "rockets": [
+    "Zhuque-2E",
+    "Zhuque-3"
+   ],
+   "kw": [
+    "landspace",
+    "zhuque"
+   ],
+   "countries": {
+    "CN": "Headquarters, factories, and launch site at Jiuquan"
+   },
+   "summary": "Former banker Zhang Changwu founded LandSpace as one of China’s first private rocket companies. Its Zhuque-2 was the first methane-fueled rocket in the world to reach orbit. It is now working on landing and reusing Zhuque-3.",
+   "history": [
+    [
+     2015,
+     "Founded by Zhang Changwu"
+    ],
+    [
+     2018,
+     "Zhuque-1 fails in China’s first private orbital attempt"
+    ],
+    [
+     2023,
+     "Zhuque-2 becomes the first methane-fueled rocket to reach orbit"
+    ],
+    [
+     2025,
+     "Zhuque-3 debuts in December; applies to list in Shanghai"
+    ],
+    [
+     2026,
+     "Reported to have recovered a Zhuque-3 booster on land"
+    ]
+   ],
+   "staff": [
+    [
+     "Zhang Changwu",
+     "Founder, chairman and general manager"
+    ]
+   ],
+   "raised": {
+    "usd": 485,
+    "conf": "reported",
+    "note": "About 3.5B yuan by December 2024. A Shanghai listing to raise a further 7.5B yuan (about $1.1B) was under review."
+   },
+   "spent": {
+    "usd": 700,
+    "kind": "Accumulated losses",
+    "conf": "reported",
+    "note": "4.84B yuan of accumulated losses reported in June 2026."
+   },
+   "funding": {
+    "private": 1,
+    "government": 1
+   },
+   "fundingText": "Private investors and Chinese state-backed funds. A Shanghai stock market listing is pending.",
+   "milestones": {
+    "space": 2022,
+    "orbit": 2023,
+    "landing": 2026
+   },
+   "sources": [
+    {
+     "t": "Listing analysis",
+     "u": "https://chinabizinsider.com/landspaces-10-4b-ipo-bet-chasing-chinas-spacex-crown-amid-mounting-losses/"
+    },
+    {
+     "t": "Caixin on the listing",
+     "u": "https://www.caixinglobal.com/2026-01-24/landspace-pushes-ahead-with-11-billion-ipo-as-exchange-reviews-application-102407444.html"
+    },
+    {
+     "t": "Funding total",
+     "u": "https://www.china-in-space.com/p/landspace-eyes-ipo-on-shanghai-stock"
+    },
+    {
+     "t": "Booster recovery",
+     "u": "https://longbridge.com/en/news/309243678"
+    }
+   ]
+  },
+  {
+   "id": "galactic",
+   "ll": 1021,
+   "name": "Galactic Energy",
+   "founded": 2018,
+   "hq": "Beijing, China",
+   "type": "Private company",
+   "rockets": [
+    "Ceres-1",
+    "Ceres-2",
+    "Pallas-1 (in development)"
+   ],
+   "kw": [
+    "galactic energy",
+    "ceres-1",
+    "ceres-2",
+    "pallas-1"
+   ],
+   "countries": {
+    "CN": "Headquarters, factories, and land and sea launches"
+   },
+   "summary": "Galactic Energy focused on a small, simple solid-fuel rocket and flew it often. Ceres-1 has made it one of China’s most active private launchers. The larger Ceres-2 reached orbit on its second try in November 2026.",
+   "history": [
+    [
+     2018,
+     "Founded by Liu Baiqi and Xia Dongkun"
+    ],
+    [
+     2020,
+     "Ceres-1 reaches orbit on its first flight"
+    ],
+    [
+     2021,
+     "First Chinese private company to reach orbit twice"
+    ],
+    [
+     2023,
+     "First Ceres-1 failure in September"
+    ],
+    [
+     2026,
+     "Ceres-2 fails in January and reaches orbit in November"
+    ]
+   ],
+   "staff": [
+    [
+     "Liu Baiqi",
+     "Founder and chairman"
+    ],
+    [
+     "Xia Dongkun",
+     "Co-founder"
+    ]
+   ],
+   "raised": {
+    "usd": 740,
+    "conf": "estimate",
+    "note": "Investment databases list between $713M and $759M."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Does not publish spending."
+   },
+   "funding": {
+    "private": 1,
+    "government": 1
+   },
+   "fundingText": "Private investors and Chinese state-backed funds.",
+   "milestones": {
+    "space": 2020,
+    "orbit": 2020
+   },
+   "sources": [
+    {
+     "t": "Galactic Energy on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Galactic_Energy"
+    },
+    {
+     "t": "Funding record",
+     "u": "https://spacenexus.us/company-profiles/galactic-energy"
+    }
+   ]
+  },
+  {
+   "id": "casspace",
+   "ll": 1040,
+   "name": "CAS Space",
+   "founded": 2018,
+   "hq": "Guangzhou, China",
+   "type": "Private company (listing under review)",
+   "rockets": [
+    "Kinetica-1",
+    "Kinetica-2"
+   ],
+   "kw": [
+    "cas space",
+    "kinetica"
+   ],
+   "countries": {
+    "CN": "Headquarters, factories, and launch site at Jiuquan"
+   },
+   "summary": "CAS Space was spun out of the Chinese Academy of Sciences. Its prospectus says it carried about 63% of the payload launched by China’s private companies in 2025. It applied to list in Shanghai in 2026.",
+   "history": [
+    [
+     2018,
+     "Spun out of the Chinese Academy of Sciences"
+    ],
+    [
+     2022,
+     "Kinetica-1 reaches orbit on its first flight"
+    ],
+    [
+     2024,
+     "Kinetica-1 fails in December"
+    ],
+    [
+     2026,
+     "Kinetica-2 flies for the first time; applies to list in Shanghai"
+    ]
+   ],
+   "staff": [
+    [
+     "Yang Yiqiang",
+     "Founder"
+    ]
+   ],
+   "raised": {
+    "usd": null,
+    "conf": "none",
+    "note": "No confirmed total. It is seeking 4.18B yuan (about $607M) from a Shanghai listing."
+   },
+   "spent": {
+    "usd": 363,
+    "kind": "Accumulated losses",
+    "conf": "reported",
+    "note": "About 2.5B yuan, reported in April 2026."
+   },
+   "funding": {
+    "parent": 1,
+    "private": 1,
+    "government": 1
+   },
+   "fundingText": "The Chinese Academy of Sciences, state-backed funds and private investors. A Shanghai listing is pending.",
+   "milestones": {
+    "space": 2022,
+    "orbit": 2022
+   },
+   "sources": [
+    {
+     "t": "Caixin on the listing",
+     "u": "https://www.caixinglobal.com/2026-04-01/cas-space-seeks-ipo-as-chinas-reusable-rocket-race-heats-up-102429930.html"
+    },
+    {
+     "t": "Reuters on losses",
+     "u": "https://kfgo.com/?p=1285471"
+    }
+   ]
+  },
+  {
+   "id": "skyroot",
+   "ll": 1099,
+   "name": "Skyroot Aerospace",
+   "short": "Skyroot",
+   "founded": 2018,
+   "hq": "Hyderabad, India",
+   "type": "Private company",
+   "rockets": [
+    "Vikram-1"
+   ],
+   "kw": [
+    "skyroot",
+    "vikram-1"
+   ],
+   "countries": {
+    "IN": "Headquarters, factory, and launch site at Sriharikota"
+   },
+   "summary": "Two former engineers from India’s space agency founded Skyroot. It flew India’s first private rocket in 2022, then reached orbit with its first Vikram-1 in July 2026.",
+   "history": [
+    [
+     2018,
+     "Founded by Pawan Kumar Chandana and Naga Bharath Daka"
+    ],
+    [
+     2022,
+     "Vikram-S makes India’s first private spaceflight"
+    ],
+    [
+     2026,
+     "Raises $60M in May; Vikram-1 reaches orbit on its first flight on 18 July"
+    ]
+   ],
+   "staff": [
+    [
+     "Pawan Kumar Chandana",
+     "Co-founder and chief executive"
+    ],
+    [
+     "Naga Bharath Daka",
+     "Co-founder and chief operating officer"
+    ]
+   ],
+   "recordNote": "Counts orbital launches. The suborbital Vikram-S flight in 2022, also a success, is not in the count.",
+   "raised": {
+    "usd": 160,
+    "conf": "reported",
+    "note": "Total after the May 2026 round."
+   },
+   "spent": {
+    "usd": null,
+    "kind": null,
+    "conf": "none",
+    "note": "Does not publish spending."
+   },
+   "funding": {
+    "private": 1,
+    "debt": 1
+   },
+   "fundingText": "GIC, Sherpalo Ventures, Temasek and other private investors, plus debt from BlackRock-affiliated funds.",
+   "milestones": {
+    "space": 2022,
+    "orbit": 2026
+   },
+   "sources": [
+    {
+     "t": "Outlook Business",
+     "u": "https://www.outlookbusiness.com/corporate/skyroot-aerospace-reaches-unicorn-orbit-as-vikram-1-launch-countdown-begins"
+    },
+    {
+     "t": "Skyroot on Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+    }
+   ]
+  }
+ ]
+}

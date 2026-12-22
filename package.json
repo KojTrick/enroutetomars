@@ -1,0 +1,1 @@
+{ "name": "enroutetomars", "private": true, "type": "module", "scripts": { "update": "node scripts/update.mjs", "start": "python3 -m http.server 8000" } }

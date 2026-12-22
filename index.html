@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>enroutetomars: every rocket launch, every rocket company</title>
+<meta name="description" content="Live rocket launch schedule, space news, and a running record of what each rocket company has flown, raised and spent.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123a5c'/%3E%3Cpath d='M16 4c4 4 5 9 5 14l3 5h-5l-3 5-3-5H8l3-5c0-5 1-10 5-14z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#/launches">enroutetomars</a>
+    <nav aria-label="Main"><ul id="tabs">
+      <li><a href="#/launches">Launches</a></li>
+      <li><a href="#/company-news">Company news</a></li>
+      <li><a href="#/compare">Compare</a></li>
+      <li><a href="#/profiles">Profiles</a></li>
+      <li><a href="#/space-news">Space news</a></li>
+    </ul></nav>
+    <button id="theme" type="button" class="quiet">Dark</button>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="wrap foot">
+  <p>Launches and flight records: <a href="https://thespacedevs.com/llapi">Launch Library 2</a> by The Space Devs. News: <a href="https://www.spaceflightnewsapi.net">Spaceflight News API</a>. Company money, people and history are researched by hand; each profile lists its sources.</p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<noscript><p class="wrap">enroutetomars needs JavaScript to load live data.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

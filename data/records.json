@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-22T12:00:00Z",
+ "records": {
+  "spacex": {
+   "success": 744,
+   "failure": 15
+  },
+  "blueorigin": {
+   "success": 39,
+   "failure": 2
+  },
+  "rocketlab": {
+   "success": 99,
+   "failure": 4
+  },
+  "ula": {
+   "success": 174,
+   "failure": 2
+  },
+  "arianespace": {
+   "success": 314,
+   "failure": 15
+  },
+  "avio": {
+   "success": 2,
+   "failure": 0
+  },
+  "firefly": {
+   "success": 3,
+   "failure": 4
+  },
+  "relativity": {
+   "success": 0,
+   "failure": 1
+  },
+  "stoke": {
+   "success": 0,
+   "failure": 0
+  },
+  "isar": {
+   "success": 1,
+   "failure": 1
+  },
+  "mhi": {
+   "success": 57,
+   "failure": 2
+  },
+  "landspace": {
+   "success": 10,
+   "failure": 3
+  },
+  "galactic": {
+   "success": 24,
+   "failure": 3
+  },
+  "casspace": {
+   "success": 19,
+   "failure": 1
+  },
+  "skyroot": {
+   "success": 1,
+   "failure": 0
+  }
+ }
+}
