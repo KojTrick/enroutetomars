@@ -1,68 +1,125 @@
 {
- "updated": "2026-12-22T12:00:00Z",
+ "updated": "2026-12-22T13:14:30.469Z",
  "records": {
   "spacex": {
    "success": 743,
    "failure": 15,
    "pending": 133,
    "landings": 703,
-   "landingAttempts": 732
+   "landingAttempts": 732,
+   "streak": 243
   },
   "blueorigin": {
    "success": 39,
-   "failure": 2
+   "failure": 2,
+   "pending": 31,
+   "landings": 38,
+   "landingAttempts": 41,
+   "streak": 0
   },
   "rocketlab": {
    "success": 99,
-   "failure": 4
+   "failure": 4,
+   "pending": 55,
+   "landings": 7,
+   "landingAttempts": 9,
+   "streak": 62
   },
   "ula": {
-   "success": 174,
-   "failure": 2
+   "success": 175,
+   "failure": 1,
+   "pending": 70,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 0
   },
   "arianespace": {
    "success": 314,
-   "failure": 15
+   "failure": 15,
+   "pending": 50,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 17
   },
   "avio": {
    "success": 2,
-   "failure": 0
+   "failure": 0,
+   "pending": 23,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 2
   },
   "firefly": {
-   "success": 3,
-   "failure": 4
+   "success": 4,
+   "failure": 3,
+   "pending": 7,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 1
   },
   "relativity": {
    "success": 0,
-   "failure": 1
+   "failure": 1,
+   "pending": 4,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 0
   },
   "stoke": {
    "success": 0,
-   "failure": 0
+   "failure": 0,
+   "pending": 1,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 0
   },
   "isar": {
    "success": 1,
-   "failure": 1
+   "failure": 1,
+   "pending": 10,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 1
   },
   "mhi": {
    "success": 57,
-   "failure": 2
+   "failure": 2,
+   "pending": 14,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 3
   },
   "landspace": {
    "success": 10,
-   "failure": 3
+   "failure": 3,
+   "pending": 0,
+   "landings": 1,
+   "landingAttempts": 2,
+   "streak": 6
   },
   "galactic": {
    "success": 24,
-   "failure": 3
+   "failure": 3,
+   "pending": 0,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 3
   },
   "casspace": {
    "success": 19,
-   "failure": 1
+   "failure": 1,
+   "pending": 0,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 14
   },
   "skyroot": {
    "success": 1,
-   "failure": 0
+   "failure": 0,
+   "pending": 1,
+   "landings": 0,
+   "landingAttempts": 0,
+   "streak": 1
   }
  }
 }

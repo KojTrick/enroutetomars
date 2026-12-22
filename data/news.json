@@ -1,1 +1,1605 @@
-{"updated": null, "articles": []}
+{
+ "updated": "2026-12-22T13:14:30.469Z",
+ "articles": [
+  {
+   "id": 41534,
+   "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "site": "European Spaceflight",
+   "at": "2026-12-22T06:00:50Z",
+   "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite…"
+  },
+  {
+   "id": 41532,
+   "title": "International Space Station down to one coolant loop after failure",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-22T05:26:53Z",
+   "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.…"
+  },
+  {
+   "id": 41533,
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "site": "NASA",
+   "at": "2026-12-22T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41531,
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "site": "NASA",
+   "at": "2026-12-21T23:43:48Z",
+   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande”…"
+  },
+  {
+   "id": 41530,
+   "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+   "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-21T22:43:02Z",
+   "summary": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third…"
+  },
+  {
+   "id": 41529,
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "site": "NASA",
+   "at": "2026-12-21T22:06:50Z",
+   "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South…"
+  },
+  {
+   "id": 41528,
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "site": "NASA",
+   "at": "2026-12-21T21:27:20Z",
+   "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography…"
+  },
+  {
+   "id": 41527,
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "site": "NASA",
+   "at": "2026-12-21T21:05:16Z",
+   "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control."
+  },
+  {
+   "id": 41525,
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "site": "NASA",
+   "at": "2026-12-21T20:28:21Z",
+   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use."
+  },
+  {
+   "id": 41526,
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "site": "NASA",
+   "at": "2026-12-21T20:25:40Z",
+   "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the…"
+  },
+  {
+   "id": 41524,
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "site": "NASA",
+   "at": "2026-12-21T19:56:24Z",
+   "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super…"
+  },
+  {
+   "id": 41523,
+   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "site": "Arstechnica",
+   "at": "2026-12-21T19:11:18Z",
+   "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations."
+  },
+  {
+   "id": 41522,
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "site": "NASA",
+   "at": "2026-12-21T16:36:57Z",
+   "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use…"
+  },
+  {
+   "id": 41521,
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "site": "NASA",
+   "at": "2026-12-21T15:00:28Z",
+   "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature."
+  },
+  {
+   "id": 41520,
+   "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+   "site": "European Spaceflight",
+   "at": "2026-12-21T06:00:03Z",
+   "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule.…"
+  },
+  {
+   "id": 41519,
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "site": "NASA",
+   "at": "2026-12-21T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41518,
+   "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-20T23:40:59Z",
+   "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is…"
+  },
+  {
+   "id": 41517,
+   "title": "What’s Happening in Space Policy December 20-31, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-20T16:29:04Z",
+   "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is…"
+  },
+  {
+   "id": 41516,
+   "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-20T14:24:25Z",
+   "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for…"
+  },
+  {
+   "id": 41515,
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "site": "NASA",
+   "at": "2026-12-20T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41514,
+   "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-20T04:17:49Z",
+   "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…"
+  },
+  {
+   "id": 41513,
+   "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-19T06:01:22Z",
+   "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…"
+  },
+  {
+   "id": 41512,
+   "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+   "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
+   "site": "European Spaceflight",
+   "at": "2026-12-19T06:00:22Z",
+   "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity…"
+  },
+  {
+   "id": 41511,
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "site": "NASA",
+   "at": "2026-12-19T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41510,
+   "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+   "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-19T04:14:01Z",
+   "summary": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the…"
+  },
+  {
+   "id": 41509,
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "site": "NASA",
+   "at": "2026-12-19T03:21:02Z",
+   "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many…"
+  },
+  {
+   "id": 41508,
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "site": "NASA",
+   "at": "2026-12-18T23:22:21Z",
+   "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships…"
+  },
+  {
+   "id": 41507,
+   "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-18T22:46:37Z",
+   "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station…"
+  },
+  {
+   "id": 41506,
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "site": "NASA",
+   "at": "2026-12-18T20:21:49Z",
+   "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as…"
+  },
+  {
+   "id": 41505,
+   "title": "NASA Takes Quantum Communications to Skies",
+   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "site": "NASA",
+   "at": "2026-12-18T19:22:10Z",
+   "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a…"
+  },
+  {
+   "id": 41503,
+   "title": "Space Station Festivities",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "site": "NASA",
+   "at": "2026-12-18T17:10:13Z",
+   "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday…"
+  },
+  {
+   "id": 41504,
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "site": "NASA",
+   "at": "2026-12-18T16:56:28Z",
+   "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its…"
+  },
+  {
+   "id": 41502,
+   "title": "EIC: Earth Science Technology Office",
+   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+   "site": "NASA",
+   "at": "2026-12-18T16:00:00Z",
+   "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s…"
+  },
+  {
+   "id": 41500,
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "site": "NASA",
+   "at": "2026-12-18T15:42:24Z",
+   "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs…"
+  },
+  {
+   "id": 41492,
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "site": "NASA",
+   "at": "2026-12-18T15:27:54Z",
+   "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct…"
+  },
+  {
+   "id": 41493,
+   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "site": "NASA",
+   "at": "2026-12-18T15:26:35Z",
+   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced…"
+  },
+  {
+   "id": 41494,
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "site": "NASA",
+   "at": "2026-12-18T15:23:15Z",
+   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m…"
+  },
+  {
+   "id": 41495,
+   "title": "LEAP: Legged Exploration Across the Plume",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "site": "NASA",
+   "at": "2026-12-18T15:22:51Z",
+   "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies…"
+  },
+  {
+   "id": 41496,
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "site": "NASA",
+   "at": "2026-12-18T15:22:33Z",
+   "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording…"
+  },
+  {
+   "id": 41497,
+   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "site": "NASA",
+   "at": "2026-12-18T15:22:12Z",
+   "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life…"
+  },
+  {
+   "id": 41498,
+   "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "site": "NASA",
+   "at": "2026-12-18T15:21:17Z",
+   "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike…"
+  },
+  {
+   "id": 41499,
+   "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "site": "NASA",
+   "at": "2026-12-18T15:20:37Z",
+   "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large…"
+  },
+  {
+   "id": 41489,
+   "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+   "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+   "site": "NASA",
+   "at": "2026-12-18T15:19:55Z",
+   "summary": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy…"
+  },
+  {
+   "id": 41490,
+   "title": "Exploring Venus with Electrolysis (EVE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+   "site": "NASA",
+   "at": "2026-12-18T15:17:31Z",
+   "summary": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide…"
+  },
+  {
+   "id": 41491,
+   "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+   "site": "NASA",
+   "at": "2026-12-18T15:16:46Z",
+   "summary": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging…"
+  },
+  {
+   "id": 41501,
+   "title": "Evidence stacks up: Webb details some of first stars to form",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "site": "ESA",
+   "at": "2026-12-18T13:00:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41488,
+   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "site": "NASA",
+   "at": "2026-12-18T13:00:00Z",
+   "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier…"
+  },
+  {
+   "id": 41487,
+   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "site": "Arstechnica",
+   "at": "2026-12-18T12:00:01Z",
+   "summary": "\"Could there be a spot that could do that without putting the population at risk?\""
+  },
+  {
+   "id": 41486,
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "site": "NASA",
+   "at": "2026-12-18T06:12:30Z",
+   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose…"
+  },
+  {
+   "id": 41485,
+   "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+   "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+   "site": "European Spaceflight",
+   "at": "2026-12-18T06:00:27Z",
+   "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of…"
+  },
+  {
+   "id": 41484,
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "site": "NASA",
+   "at": "2026-12-18T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41483,
+   "title": "A Gold View of the Blue Planet",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "site": "NASA",
+   "at": "2026-12-18T05:01:00Z",
+   "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet."
+  },
+  {
+   "id": 41482,
+   "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-18T02:17:01Z",
+   "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship…"
+  },
+  {
+   "id": 41481,
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "site": "NASA",
+   "at": "2026-12-17T23:11:51Z",
+   "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s…"
+  },
+  {
+   "id": 41480,
+   "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+   "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-17T22:42:01Z",
+   "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36…"
+  },
+  {
+   "id": 41478,
+   "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-17T22:29:45Z",
+   "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…"
+  },
+  {
+   "id": 41479,
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "site": "NASA",
+   "at": "2026-12-17T22:05:52Z",
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of…"
+  },
+  {
+   "id": 41476,
+   "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-17T19:47:35Z",
+   "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…"
+  },
+  {
+   "id": 41475,
+   "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
+   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+   "site": "European Spaceflight",
+   "at": "2026-12-17T19:31:18Z",
+   "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its…"
+  },
+  {
+   "id": 41474,
+   "title": "Using space to fix the weather forecast with Rei Goffer",
+   "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+   "site": "SpaceNews",
+   "at": "2026-12-17T18:31:12Z",
+   "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io.…"
+  },
+  {
+   "id": 41473,
+   "title": "Northern Coalsack Nebula",
+   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "site": "NASA",
+   "at": "2026-12-17T17:13:58Z",
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from…"
+  },
+  {
+   "id": 41472,
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "site": "NASA",
+   "at": "2026-12-17T16:52:46Z",
+   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry,…"
+  },
+  {
+   "id": 41471,
+   "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+   "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+   "site": "SpaceNews",
+   "at": "2026-12-17T16:00:00Z",
+   "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic…"
+  },
+  {
+   "id": 41470,
+   "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+   "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+   "site": "SpaceNews",
+   "at": "2026-12-17T15:52:56Z",
+   "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters…"
+  },
+  {
+   "id": 41469,
+   "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "site": "European Spaceflight",
+   "at": "2026-12-17T05:50:01Z",
+   "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket…"
+  },
+  {
+   "id": 41467,
+   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "site": "NASA",
+   "at": "2026-12-17T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41468,
+   "title": "Terra’s Parting Shot",
+   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "site": "NASA",
+   "at": "2026-12-17T05:00:00Z",
+   "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere."
+  },
+  {
+   "id": 41465,
+   "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+   "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-16T23:45:12Z",
+   "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human…"
+  },
+  {
+   "id": 41464,
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "site": "NASA",
+   "at": "2026-12-16T23:03:19Z",
+   "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater…"
+  },
+  {
+   "id": 41463,
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "site": "NASA",
+   "at": "2026-12-16T21:08:26Z",
+   "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in…"
+  },
+  {
+   "id": 41461,
+   "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+   "site": "SpaceNews",
+   "at": "2026-12-16T19:02:39Z",
+   "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms,…"
+  },
+  {
+   "id": 41462,
+   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "site": "NASA",
+   "at": "2026-12-16T18:53:01Z",
+   "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s…"
+  },
+  {
+   "id": 41460,
+   "title": "OSIRIS-APEX Sees Earth from a Distance",
+   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "site": "NASA",
+   "at": "2026-12-16T16:45:01Z",
+   "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are…"
+  },
+  {
+   "id": 41459,
+   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "site": "NASA",
+   "at": "2026-12-16T16:00:54Z",
+   "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.…"
+  },
+  {
+   "id": 41458,
+   "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+   "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+   "site": "SpaceNews",
+   "at": "2026-12-16T15:00:00Z",
+   "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities,…"
+  },
+  {
+   "id": 41457,
+   "title": "Everyone's pivoting to military space—except this deep space startup",
+   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+   "site": "Arstechnica",
+   "at": "2026-12-16T14:43:16Z",
+   "summary": "Can one build a profitable space company whose primary purpose is space exploration?"
+  },
+  {
+   "id": 41455,
+   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+   "site": "NASA",
+   "at": "2026-12-16T13:16:11Z",
+   "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work”…"
+  },
+  {
+   "id": 41456,
+   "title": "NASA’s Hubble Catches an Exploding Star",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "site": "NASA",
+   "at": "2026-12-16T13:06:22Z",
+   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant."
+  },
+  {
+   "id": 41454,
+   "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "site": "European Spaceflight",
+   "at": "2026-12-16T06:00:24Z",
+   "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain.…"
+  },
+  {
+   "id": 41453,
+   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "site": "NASA",
+   "at": "2026-12-16T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41452,
+   "title": "Aqua Satellite Eyes Punjab Fires",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "site": "NASA",
+   "at": "2026-12-16T05:01:00Z",
+   "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India."
+  },
+  {
+   "id": 41451,
+   "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-16T00:57:43Z",
+   "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human…"
+  },
+  {
+   "id": 41450,
+   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-16T00:39:49Z",
+   "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg…"
+  },
+  {
+   "id": 41449,
+   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "site": "NASA",
+   "at": "2026-12-16T00:30:35Z",
+   "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on…"
+  },
+  {
+   "id": 41448,
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "site": "NASA",
+   "at": "2026-12-15T18:21:41Z",
+   "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony…"
+  },
+  {
+   "id": 41447,
+   "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
+   "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
+   "site": "European Spaceflight",
+   "at": "2026-12-15T18:06:07Z",
+   "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation…"
+  },
+  {
+   "id": 41446,
+   "title": "Great Egret at NASA Kennedy",
+   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+   "site": "NASA",
+   "at": "2026-12-15T16:32:13Z",
+   "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in…"
+  },
+  {
+   "id": 41466,
+   "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+   "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "site": "ESA",
+   "at": "2026-12-15T16:00:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41445,
+   "title": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
+   "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+   "site": "SpaceNews",
+   "at": "2026-12-15T15:36:14Z",
+   "summary": "There is no excerpt because this is a protected post."
+  },
+  {
+   "id": 41443,
+   "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "site": "Arstechnica",
+   "at": "2026-12-15T14:55:42Z",
+   "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX."
+  },
+  {
+   "id": 41444,
+   "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "site": "NASA",
+   "at": "2026-12-15T14:49:30Z",
+   "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the…"
+  },
+  {
+   "id": 41442,
+   "title": "Hubble Reveals the Darker Side of Star Formation",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "site": "NASA",
+   "at": "2026-12-15T13:25:33Z",
+   "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula."
+  },
+  {
+   "id": 41441,
+   "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+   "site": "European Spaceflight",
+   "at": "2026-12-15T06:00:49Z",
+   "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the…"
+  },
+  {
+   "id": 41440,
+   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "site": "NASA",
+   "at": "2026-12-15T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41439,
+   "title": "Many Shades of Lake Magadi",
+   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+   "site": "NASA",
+   "at": "2026-12-15T05:01:00Z",
+   "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds."
+  },
+  {
+   "id": 41438,
+   "title": "Kazakhstan Joins the Artemis Accords",
+   "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-14T23:41:13Z",
+   "summary": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the…"
+  },
+  {
+   "id": 41437,
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-14T22:58:33Z",
+   "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…"
+  },
+  {
+   "id": 41436,
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "site": "NASA",
+   "at": "2026-12-14T21:57:22Z",
+   "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an…"
+  },
+  {
+   "id": 41435,
+   "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "site": "Arstechnica",
+   "at": "2026-12-14T21:28:02Z",
+   "summary": "\"The booster is meant to land with tiny residuals.\""
+  },
+  {
+   "id": 41434,
+   "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+   "site": "Arstechnica",
+   "at": "2026-12-14T20:12:41Z",
+   "summary": "Only Vast Space has secured transportation for its mission to the ISS."
+  },
+  {
+   "id": 41433,
+   "title": "Cyclones Spinning in Opposite Directions",
+   "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "site": "NASA",
+   "at": "2026-12-14T19:08:48Z",
+   "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by…"
+  },
+  {
+   "id": 41432,
+   "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+   "site": "Arstechnica",
+   "at": "2026-12-14T14:59:03Z",
+   "summary": "\"We look forward to working with NASA.\""
+  },
+  {
+   "id": 41431,
+   "title": "NASA Data to Discovery Challenge",
+   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "site": "NASA",
+   "at": "2026-12-14T14:44:48Z",
+   "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new,…"
+  },
+  {
+   "id": 41430,
+   "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+   "site": "ESA",
+   "at": "2026-12-14T14:00:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41429,
+   "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
+   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
+   "site": "European Spaceflight",
+   "at": "2026-12-14T11:57:58Z",
+   "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface…"
+  },
+  {
+   "id": 41428,
+   "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+   "site": "European Spaceflight",
+   "at": "2026-12-14T06:00:26Z",
+   "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite…"
+  },
+  {
+   "id": 41426,
+   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+   "site": "NASA",
+   "at": "2026-12-14T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41427,
+   "title": "Record Heat in California’s Coastal Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "site": "NASA",
+   "at": "2026-12-14T05:01:00Z",
+   "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs."
+  },
+  {
+   "id": 41425,
+   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-14T03:15:41Z",
+   "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center…"
+  },
+  {
+   "id": 41424,
+   "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-14T01:15:02Z",
+   "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space…"
+  },
+  {
+   "id": 41423,
+   "title": "What’s Happening in Space Policy December 13-19, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-13T17:08:30Z",
+   "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in…"
+  },
+  {
+   "id": 41422,
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "site": "NASA",
+   "at": "2026-12-13T16:59:26Z",
+   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States…"
+  },
+  {
+   "id": 41421,
+   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-13T13:23:52Z",
+   "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with…"
+  },
+  {
+   "id": 41420,
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-13T12:59:40Z",
+   "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the…"
+  },
+  {
+   "id": 41419,
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "site": "NASA",
+   "at": "2026-12-13T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41418,
+   "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+   "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+   "site": "European Spaceflight",
+   "at": "2026-12-12T06:00:24Z",
+   "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of…"
+  },
+  {
+   "id": 41417,
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "site": "NASA",
+   "at": "2026-12-12T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41416,
+   "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-12T03:58:54Z",
+   "summary": "Tonight the Senate approved the House-passed Continuing Resolution (CR) to fund the government through March 19, 2027. The bill was held up most of the day by Sen.…"
+  },
+  {
+   "id": 41415,
+   "title": "What comes next for the Space Development Agency",
+   "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+   "site": "SpaceNews",
+   "at": "2026-12-12T01:10:18Z",
+   "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S.…"
+  },
+  {
+   "id": 41414,
+   "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+   "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
+   "site": "NASA",
+   "at": "2026-12-11T21:39:41Z",
+   "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than…"
+  },
+  {
+   "id": 41413,
+   "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+   "site": "Arstechnica",
+   "at": "2026-12-11T20:07:30Z",
+   "summary": "Voyager 1 is now more than one light-day from Earth."
+  },
+  {
+   "id": 41165,
+   "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "site": "European Spaceflight",
+   "at": "2026-12-11T06:00:47Z",
+   "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has…"
+  },
+  {
+   "id": 41163,
+   "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+   "site": "NASA",
+   "at": "2026-12-11T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41164,
+   "title": "Twin Cyclones, Opposite Spin",
+   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "site": "NASA",
+   "at": "2026-12-11T05:00:00Z",
+   "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images."
+  },
+  {
+   "id": 41162,
+   "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-11T02:11:23Z",
+   "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028."
+  },
+  {
+   "id": 41161,
+   "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+   "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-11T01:46:57Z",
+   "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…"
+  },
+  {
+   "id": 41160,
+   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "site": "NASA",
+   "at": "2026-12-10T22:55:00Z",
+   "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers…"
+  },
+  {
+   "id": 41159,
+   "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "site": "NASA",
+   "at": "2026-12-10T16:30:00Z",
+   "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far…"
+  },
+  {
+   "id": 41158,
+   "title": "Replica Spacesuit at Embassy of Italy",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "site": "NASA",
+   "at": "2026-12-10T16:12:40Z",
+   "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and…"
+  },
+  {
+   "id": 41142,
+   "title": "Space Force targets budget and procurement rules in next phase of reforms",
+   "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+   "site": "SpaceNews",
+   "at": "2026-12-10T15:36:06Z",
+   "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress."
+  },
+  {
+   "id": 41141,
+   "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+   "site": "European Spaceflight",
+   "at": "2026-12-10T15:25:45Z",
+   "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three…"
+  },
+  {
+   "id": 41140,
+   "title": "A new test for Space Force acquisition",
+   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+   "site": "SpaceNews",
+   "at": "2026-12-10T15:03:03Z",
+   "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to…"
+  },
+  {
+   "id": 41139,
+   "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "site": "Arstechnica",
+   "at": "2026-12-10T15:00:00Z",
+   "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\""
+  },
+  {
+   "id": 41138,
+   "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "site": "NASA",
+   "at": "2026-12-10T14:40:16Z",
+   "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached…"
+  },
+  {
+   "id": 41143,
+   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "site": "ESA",
+   "at": "2026-12-10T09:40:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41137,
+   "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+   "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+   "site": "European Spaceflight",
+   "at": "2026-12-10T06:00:28Z",
+   "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed…"
+  },
+  {
+   "id": 41135,
+   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "site": "NASA",
+   "at": "2026-12-10T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41136,
+   "title": "A Wet Turnaround for the Four Corners",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "site": "NASA",
+   "at": "2026-12-10T05:01:00Z",
+   "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
+  },
+  {
+   "id": 41134,
+   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-10T02:03:43Z",
+   "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is…"
+  },
+  {
+   "id": 41133,
+   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "site": "NASA",
+   "at": "2026-12-09T23:16:19Z",
+   "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a…"
+  },
+  {
+   "id": 41132,
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "site": "NASA",
+   "at": "2026-12-09T21:58:09Z",
+   "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space…"
+  },
+  {
+   "id": 41131,
+   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "site": "NASA",
+   "at": "2026-12-09T20:41:16Z",
+   "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge."
+  },
+  {
+   "id": 41129,
+   "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+   "site": "Arstechnica",
+   "at": "2026-12-09T19:50:20Z",
+   "summary": "Has the sleeping giant of the US space industry finally awoken?"
+  },
+  {
+   "id": 41128,
+   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "site": "NASA",
+   "at": "2026-12-09T19:47:42Z",
+   "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second…"
+  },
+  {
+   "id": 41130,
+   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "site": "NASA",
+   "at": "2026-12-09T19:46:11Z",
+   "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according…"
+  },
+  {
+   "id": 41126,
+   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "site": "NASA",
+   "at": "2026-12-09T19:26:45Z",
+   "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space…"
+  },
+  {
+   "id": 41127,
+   "title": "Senate Releases CR, NDAA, as Deadline Looms",
+   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-09T19:24:12Z",
+   "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on…"
+  },
+  {
+   "id": 41125,
+   "title": "A Colorful View from the International Space Station",
+   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+   "site": "NASA",
+   "at": "2026-12-09T18:50:48Z",
+   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as…"
+  },
+  {
+   "id": 41123,
+   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+   "site": "NASA",
+   "at": "2026-12-09T18:14:54Z",
+   "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025…"
+  },
+  {
+   "id": 41122,
+   "title": "Finding the gaps in space situational awareness",
+   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+   "site": "SpaceNews",
+   "at": "2026-12-09T18:01:26Z",
+   "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the…"
+  },
+  {
+   "id": 41118,
+   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "site": "NASA",
+   "at": "2026-12-09T17:33:54Z",
+   "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system.…"
+  },
+  {
+   "id": 41124,
+   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "site": "NASA",
+   "at": "2026-12-09T17:30:08Z",
+   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and…"
+  },
+  {
+   "id": 41119,
+   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "site": "NASA",
+   "at": "2026-12-09T17:30:08Z",
+   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and…"
+  },
+  {
+   "id": 41120,
+   "title": "NASA’s Europa Clipper Captures Crescent Earth",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "site": "NASA",
+   "at": "2026-12-09T17:29:13Z",
+   "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference…"
+  },
+  {
+   "id": 41121,
+   "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "site": "NASA",
+   "at": "2026-12-09T17:28:00Z",
+   "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used…"
+  },
+  {
+   "id": 41144,
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "site": "ESA",
+   "at": "2026-12-09T17:00:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41117,
+   "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "site": "NASA",
+   "at": "2026-12-09T15:37:07Z",
+   "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica."
+  },
+  {
+   "id": 41116,
+   "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-09T14:03:21Z",
+   "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station."
+  },
+  {
+   "id": 41115,
+   "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+   "site": "SpaceNews",
+   "at": "2026-12-09T14:00:00Z",
+   "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all…"
+  },
+  {
+   "id": 41114,
+   "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+   "site": "European Spaceflight",
+   "at": "2026-12-09T07:16:54Z",
+   "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial…"
+  },
+  {
+   "id": 41113,
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "site": "NASA",
+   "at": "2026-12-09T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41112,
+   "title": "Hunting for Hidden Fires in the Amazon",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "site": "NASA",
+   "at": "2026-12-09T05:01:00Z",
+   "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot."
+  },
+  {
+   "id": 41111,
+   "title": "House and Senate Committees Release New NASA Authorization Bill",
+   "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-09T04:31:48Z",
+   "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the…"
+  },
+  {
+   "id": 41110,
+   "title": "HASC Releases Final FY2027 NDAA",
+   "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-09T02:42:43Z",
+   "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other…"
+  },
+  {
+   "id": 41109,
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "site": "NASA",
+   "at": "2026-12-09T02:03:37Z",
+   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed…"
+  },
+  {
+   "id": 41108,
+   "title": "House Appropriators Introduce CR Through March 19, 2027",
+   "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-08T23:12:05Z",
+   "summary": "The bipartisan leadership of the House Appropriations Committee introduced a Continuing Resolution today to keep the government funded through March 19, 2027. The…"
+  },
+  {
+   "id": 41107,
+   "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+   "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-08T22:30:22Z",
+   "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…"
+  },
+  {
+   "id": 41105,
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "site": "NASA",
+   "at": "2026-12-08T22:09:10Z",
+   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on…"
+  },
+  {
+   "id": 41106,
+   "title": "December 2026 Satellite Puzzler",
+   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "site": "NASA",
+   "at": "2026-12-08T22:08:54Z",
+   "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting."
+  },
+  {
+   "id": 41104,
+   "title": "NASA Selects First Vendors for Space Weather Constellation",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "site": "NASA",
+   "at": "2026-12-08T21:00:31Z",
+   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two…"
+  },
+  {
+   "id": 41103,
+   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-08T19:55:38Z",
+   "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…"
+  },
+  {
+   "id": 41093,
+   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "site": "NASA",
+   "at": "2026-12-08T18:04:11Z",
+   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky…"
+  },
+  {
+   "id": 41094,
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "site": "NASA",
+   "at": "2026-12-08T18:00:51Z",
+   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of…"
+  },
+  {
+   "id": 41095,
+   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+   "site": "NASA",
+   "at": "2026-12-08T17:50:34Z",
+   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by…"
+  },
+  {
+   "id": 41096,
+   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+   "site": "NASA",
+   "at": "2026-12-08T17:49:50Z",
+   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the…"
+  },
+  {
+   "id": 41097,
+   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+   "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+   "site": "NASA",
+   "at": "2026-12-08T17:49:08Z",
+   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol,…"
+  },
+  {
+   "id": 41098,
+   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+   "site": "NASA",
+   "at": "2026-12-08T17:48:26Z",
+   "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance…"
+  },
+  {
+   "id": 41099,
+   "title": "Perseverance Captures a Record-Breaking Drive",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+   "site": "NASA",
+   "at": "2026-12-08T17:47:41Z",
+   "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The…"
+  },
+  {
+   "id": 41100,
+   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+   "site": "NASA",
+   "at": "2026-12-08T17:46:49Z",
+   "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target,…"
+  },
+  {
+   "id": 41101,
+   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+   "site": "NASA",
+   "at": "2026-12-08T17:46:07Z",
+   "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian…"
+  },
+  {
+   "id": 41102,
+   "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
+   "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
+   "site": "NASA",
+   "at": "2026-12-08T17:45:19Z",
+   "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The…"
+  },
+  {
+   "id": 41092,
+   "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "site": "NASA",
+   "at": "2026-12-08T17:39:48Z",
+   "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas…"
+  },
+  {
+   "id": 41091,
+   "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "site": "NASA",
+   "at": "2026-12-08T16:58:13Z",
+   "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity…"
+  },
+  {
+   "id": 41090,
+   "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+   "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+   "site": "SpaceNews",
+   "at": "2026-12-08T16:09:19Z",
+   "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators…"
+  },
+  {
+   "id": 41088,
+   "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+   "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+   "site": "European Spaceflight",
+   "at": "2026-12-08T15:31:30Z",
+   "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed…"
+  },
+  {
+   "id": 41087,
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "site": "NASA",
+   "at": "2026-12-08T08:16:43Z",
+   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41145,
+   "title": "First images from Roman space telescope unveiled",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "site": "ESA",
+   "at": "2026-12-08T08:00:00Z",
+   "summary": "From the ESA Blogs."
+  },
+  {
+   "id": 41089,
+   "title": "Flooding Along the Saint Johns River",
+   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+   "site": "NASA",
+   "at": "2026-12-08T05:00:00Z",
+   "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights."
+  },
+  {
+   "id": 41086,
+   "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-08T02:45:00Z",
+   "summary": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…"
+  },
+  {
+   "id": 41085,
+   "title": "NASA Rejoices in First Images from Roman Space Telescope",
+   "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-07T23:27:11Z",
+   "summary": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just…"
+  },
+  {
+   "id": 41084,
+   "title": "NASA’s Roman Space Telescope First Images Revealed",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "site": "NASA",
+   "at": "2026-12-07T23:12:16Z",
+   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in…"
+  },
+  {
+   "id": 41083,
+   "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-07T22:45:02Z",
+   "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its…"
+  },
+  {
+   "id": 41075,
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "site": "NASA",
+   "at": "2026-12-07T20:37:09Z",
+   "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that…"
+  },
+  {
+   "id": 41076,
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "site": "NASA",
+   "at": "2026-12-07T20:36:30Z",
+   "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing…"
+  },
+  {
+   "id": 41077,
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "site": "NASA",
+   "at": "2026-12-07T20:36:13Z",
+   "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic…"
+  },
+  {
+   "id": 41078,
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "site": "NASA",
+   "at": "2026-12-07T20:34:40Z",
+   "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away."
+  },
+  {
+   "id": 41079,
+   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "site": "NASA",
+   "at": "2026-12-07T20:32:40Z",
+   "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image."
+  },
+  {
+   "id": 41080,
+   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "site": "NASA",
+   "at": "2026-12-07T20:31:28Z",
+   "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly…"
+  },
+  {
+   "id": 41081,
+   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+   "site": "NASA",
+   "at": "2026-12-07T20:31:11Z",
+   "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for…"
+  },
+  {
+   "id": 41082,
+   "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "site": "NASA",
+   "at": "2026-12-07T20:30:27Z",
+   "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled…"
+  }
+ ]
+}
