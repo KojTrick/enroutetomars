@@ -6,5 +6,13 @@
  "starship-return",
  "starship-catch",
  "starship-from-iss",
- "falcon9-pad"
+ "falcon9-pad",
+ "falcon9-climb",
+ "falcon9-separation",
+ "falcon9-land",
+ "falcon9-droneship",
+ "falconheavy-pad",
+ "falconheavy-liftoff",
+ "falconheavy-night",
+ "falconheavy-landing"
 ]
