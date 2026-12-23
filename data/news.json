@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-23T01:28:12.191Z",
+ "updated": "2026-12-23T10:19:39.540Z",
  "articles": [
+  {
+   "id": 41549,
+   "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
+   "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
+   "site": "European Spaceflight",
+   "at": "2026-12-23T06:00:13Z",
+   "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first…"
+  },
+  {
+   "id": 41548,
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "site": "NASA",
+   "at": "2026-12-23T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
   {
    "id": 41547,
    "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
@@ -1584,22 +1600,6 @@
    "site": "European Spaceflight",
    "at": "2026-12-08T15:31:30Z",
    "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed…"
-  },
-  {
-   "id": 41087,
-   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-   "site": "NASA",
-   "at": "2026-12-08T08:16:43Z",
-   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
-  },
-  {
-   "id": 41145,
-   "title": "First images from Roman space telescope unveiled",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-   "site": "ESA",
-   "at": "2026-12-08T08:00:00Z",
-   "summary": "From the ESA Blogs."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:28:12.191Z",
+ "updated": "2026-12-23T10:19:39.540Z",
  "launches": [
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -24,11 +24,11 @@
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00Z",
+   "net": "2026-12-23T05:16:00Z",
    "precision": "MIN",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "Rocket Lab",
    "providerId": 147,
    "rocket": "Electron",

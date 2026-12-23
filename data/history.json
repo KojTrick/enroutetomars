@@ -63,5 +63,70 @@
     0
    ]
   }
+ },
+ {
+  "date": "2026-12-23",
+  "records": {
+   "spacex": [
+    744,
+    15
+   ],
+   "blueorigin": [
+    39,
+    2
+   ],
+   "rocketlab": [
+    100,
+    4
+   ],
+   "ula": [
+    175,
+    1
+   ],
+   "arianespace": [
+    314,
+    15
+   ],
+   "avio": [
+    2,
+    0
+   ],
+   "firefly": [
+    4,
+    3
+   ],
+   "relativity": [
+    0,
+    1
+   ],
+   "stoke": [
+    0,
+    0
+   ],
+   "isar": [
+    1,
+    1
+   ],
+   "mhi": [
+    57,
+    2
+   ],
+   "landspace": [
+    10,
+    3
+   ],
+   "galactic": [
+    24,
+    3
+   ],
+   "casspace": [
+    19,
+    1
+   ],
+   "skyroot": [
+    1,
+    0
+   ]
+  }
  }
 ]

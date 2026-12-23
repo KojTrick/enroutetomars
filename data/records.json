@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:28:12.191Z",
+ "updated": "2026-12-23T10:19:39.540Z",
  "records": {
   "spacex": {
    "success": 744,
@@ -18,12 +18,12 @@
    "streak": 0
   },
   "rocketlab": {
-   "success": 99,
+   "success": 100,
    "failure": 4,
-   "pending": 55,
+   "pending": 54,
    "landings": 7,
    "landingAttempts": 9,
-   "streak": 62
+   "streak": 63
   },
   "ula": {
    "success": 175,

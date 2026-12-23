@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:28:12.191Z",
+ "updated": "2026-12-23T10:19:39.540Z",
  "items": {
   "82949491-5117-4e7c-8d48-10304d2868ca": {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -72,11 +72,11 @@
   "599ba2df-7483-4b2f-a083-2b5ddc06e069": {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00Z",
+   "net": "2026-12-23T05:16:00Z",
    "precision": "MIN",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "Rocket Lab",
    "providerId": 147,
    "rocket": "Electron",
@@ -88,7 +88,7 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "country": "NZ",
    "countryName": "New Zealand",
-   "updatedAt": "2026-12-22T21:04:50Z",
+   "updatedAt": "2026-12-23T06:46:06Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -127,22 +127,98 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 103,
-    "successes": 99
+    "flights": 104,
+    "successes": 100
    },
    "boosters": [],
    "ships": [],
-   "timeline": [],
+   "timeline": [
+    {
+     "t": -120,
+     "name": "Startup",
+     "about": "The onboard computer takes control over the countdown and runs last checks"
+    },
+    {
+     "t": -2,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 57,
+     "name": "Supersonic",
+     "about": "Vehicle is supersonic"
+    },
+    {
+     "t": 68,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 149,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 152,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 156,
+     "name": "SES",
+     "about": "Start of the second engine"
+    },
+    {
+     "t": 230,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 389,
+     "name": "Battery Hotswap",
+     "about": "Electron Second stages switches to a new set of batteries and jettisons the depleted ones."
+    },
+    {
+     "t": 536,
+     "name": "SECO",
+     "about": "Cut-off of the second engine"
+    },
+    {
+     "t": 540,
+     "name": "Kick Stage Separation",
+     "about": "Separation of the kick stage from the previous stage"
+    },
+    {
+     "t": 2730,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 2857,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 2907,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    }
+   ],
    "videos": [
     {
      "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
      "title": "Rocket Lab Launch - LOX'd and Loaded",
      "by": "Rocket Lab",
      "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/XXhtGLsOodw/maxresdefault.jpg?v=6b2ae2c4",
+     "image": "https://i.ytimg.com/vi/XXhtGLsOodw/maxresdefault.jpg",
      "live": false,
-     "start": "2026-12-23T04:25:00Z",
-     "end": "",
+     "start": "2026-12-23T04:51:10Z",
+     "end": "2026-12-23T05:31:24Z",
      "lang": "en"
     }
    ],
@@ -154,6 +230,31 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-23T06:46:00Z",
+     "text": "Launch success.",
+     "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+    },
+    {
+     "at": "2026-12-23T06:36:00Z",
+     "text": "Spacecraft separation.",
+     "url": "https://x.com/RocketLab/status/2135625492443394103"
+    },
+    {
+     "at": "2026-12-23T05:16:00Z",
+     "text": "Liftoff.",
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+    },
+    {
+     "at": "2026-12-23T04:52:00Z",
+     "text": "Official Webcast by Rocket Lab has started",
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+    },
+    {
+     "at": "2026-12-23T04:07:00Z",
+     "text": "New T-0.",
+     "url": "https://x.com/RocketLab/status/2135587841392709729"
+    },
     {
      "at": "2026-12-22T20:34:00Z",
      "text": "New T-0.",
@@ -198,16 +299,6 @@
      "at": "2026-05-15T13:14:00Z",
      "text": "NET July 17.",
      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/"
-    },
-    {
-     "at": "2026-02-14T21:37:00Z",
-     "text": "NET June 25.",
-     "url": "https://etaspace.com/loxsat"
-    },
-    {
-     "at": "2025-10-08T03:33:00Z",
-     "text": "Added launch.",
-     "url": "https://natlawreview.com/press-releases/eta-spaces-loxsat-rolls-out-rocket-lab-launch-integration"
     }
    ]
   },
@@ -629,8 +720,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 103,
-    "successes": 99
+    "flights": 104,
+    "successes": 100
    },
    "boosters": [],
    "ships": [],
@@ -2014,8 +2105,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 103,
-    "successes": 99
+    "flights": 104,
+    "successes": 100
    },
    "boosters": [],
    "ships": [],
@@ -4305,8 +4396,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 103,
-    "successes": 99
+    "flights": 104,
+    "successes": 100
    },
    "boosters": [],
    "ships": [],
@@ -4535,8 +4626,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 103,
-    "successes": 99
+    "flights": 104,
+    "successes": 100
    },
    "boosters": [],
    "ships": [],
@@ -6442,90 +6533,6 @@
      "at": "2023-11-22T05:16:54Z",
      "text": "Added launch.",
      "url": "https://www.newswire.ca/news-releases/mda-selects-spacex-to-launch-chorus-constellation-808478207.html"
-    }
-   ]
-  },
-  "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef": {
-   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-03T03:22:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "providerId": 63,
-   "rocket": "Soyuz 2.1b",
-   "mission": "16 x Rassvet-3",
-   "missionType": "Communications",
-   "about": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-   "orbit": "Polar Orbit",
-   "pad": "43/4 (43R)",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-10T13:04:09Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
-    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
-    "credit": "Mil.ru",
-    "license": "CC BY 4.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
-   "yearCount": 9,
-   "worldYearCount": 284,
-   "customer": "",
-   "spec": {
-    "height": 46.3,
-    "diameter": 2.95,
-    "mass": 312,
-    "thrust": null,
-    "leo": 8200,
-    "gto": 3250,
-    "flights": 27,
-    "successes": 27
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-10T13:04:00Z",
-     "text": "Refined launch time based on actual orbit parameters.",
-     "url": "https://x.com/OrbitalFocus/status/2130580779352617469"
-    },
-    {
-     "at": "2026-12-03T09:43:00Z",
-     "text": "Launch success with satellites in contact.\r\nLaunch time is an approximation based on time of announcement, TBC.",
-     "url": "https://t.me/bureau_1440/197"
-    },
-    {
-     "at": "2026-12-02T20:17:00Z",
-     "text": "Added launch per NOTAMs; payload and launch vehicle identities uncertain.\r\nLaunch time is approximate.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66644.msg2846222#msg2846222"
     }
    ]
   },
@@ -10206,6 +10213,90 @@
      "at": "2026-08-20T21:15:00Z",
      "text": "Added launch.",
      "url": "https://www.portalsystems.space/news/portal-space-systems-signs-contract-with-spacex-for-falcon-9-launch"
+    }
+   ]
+  },
+  "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef": {
+   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+   "name": "Soyuz 2.1b | 16 x Rassvet-3",
+   "net": "2026-12-03T03:22:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+   "providerId": 63,
+   "rocket": "Soyuz 2.1b",
+   "mission": "16 x Rassvet-3",
+   "missionType": "Communications",
+   "about": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+   "orbit": "Polar Orbit",
+   "pad": "43/4 (43R)",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-10T13:04:09Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
+    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
+    "credit": "Mil.ru",
+    "license": "CC BY 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
+   "yearCount": 9,
+   "worldYearCount": 284,
+   "customer": "",
+   "spec": {
+    "height": 46.3,
+    "diameter": 2.95,
+    "mass": 312,
+    "thrust": null,
+    "leo": 8200,
+    "gto": 3250,
+    "flights": 27,
+    "successes": 27
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-10T13:04:00Z",
+     "text": "Refined launch time based on actual orbit parameters.",
+     "url": "https://x.com/OrbitalFocus/status/2130580779352617469"
+    },
+    {
+     "at": "2026-12-03T09:43:00Z",
+     "text": "Launch success with satellites in contact.\r\nLaunch time is an approximation based on time of announcement, TBC.",
+     "url": "https://t.me/bureau_1440/197"
+    },
+    {
+     "at": "2026-12-02T20:17:00Z",
+     "text": "Added launch per NOTAMs; payload and launch vehicle identities uncertain.\r\nLaunch time is approximate.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66644.msg2846222#msg2846222"
     }
    ]
   },
