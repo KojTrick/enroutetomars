@@ -14,5 +14,12 @@
  "falconheavy-pad",
  "falconheavy-liftoff",
  "falconheavy-night",
- "falconheavy-landing"
+ "falconheavy-landing",
+ "electron-liftoff",
+ "electron-climb",
+ "newglenn-liftoff",
+ "newglenn-trail",
+ "vulcan-rollout",
+ "vulcan-liftoff",
+ "vulcan-climb"
 ]

@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-22T20:53:10.942Z",
+ "updated": "2026-12-23T01:28:12.191Z",
  "articles": [
+  {
+   "id": 41547,
+   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-22T23:26:38Z",
+   "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster…"
+  },
+  {
+   "id": 41546,
+   "title": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
+   "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-22T23:20:54Z",
+   "summary": "NASA is getting ready for at least two and possibly three spacewalks to fix yesterday’s sudden failure of an external cooling loop on the International Space Station.…"
+  },
+  {
+   "id": 41545,
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "site": "Arstechnica",
+   "at": "2026-12-22T23:14:44Z",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system."
+  },
+  {
+   "id": 41544,
+   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-22T22:59:33Z",
+   "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…"
+  },
+  {
+   "id": 41543,
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "site": "NASA",
+   "at": "2026-12-22T22:28:49Z",
+   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the…"
+  },
+  {
+   "id": 41542,
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "site": "NASA",
+   "at": "2026-12-22T21:57:06Z",
+   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help…"
+  },
+  {
+   "id": 41541,
+   "title": "Starship Demonstrates Full Reusability on Flight 16",
+   "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-22T21:09:42Z",
+   "summary": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments…"
+  },
   {
    "id": 41540,
    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -1544,62 +1600,6 @@
    "site": "ESA",
    "at": "2026-12-08T08:00:00Z",
    "summary": "From the ESA Blogs."
-  },
-  {
-   "id": 41089,
-   "title": "Flooding Along the Saint Johns River",
-   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-   "site": "NASA",
-   "at": "2026-12-08T05:00:00Z",
-   "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights."
-  },
-  {
-   "id": 41086,
-   "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-   "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-   "site": "NASASpaceflight",
-   "at": "2026-12-08T02:45:00Z",
-   "summary": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…"
-  },
-  {
-   "id": 41085,
-   "title": "NASA Rejoices in First Images from Roman Space Telescope",
-   "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
-   "site": "SpacePolicyOnline.com",
-   "at": "2026-12-07T23:27:11Z",
-   "summary": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just…"
-  },
-  {
-   "id": 41084,
-   "title": "NASA’s Roman Space Telescope First Images Revealed",
-   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "site": "NASA",
-   "at": "2026-12-07T23:12:16Z",
-   "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in…"
-  },
-  {
-   "id": 41083,
-   "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-   "site": "Spaceflight Now",
-   "at": "2026-12-07T22:45:02Z",
-   "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its…"
-  },
-  {
-   "id": 41075,
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "site": "NASA",
-   "at": "2026-12-07T20:37:09Z",
-   "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that…"
-  },
-  {
-   "id": 41076,
-   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "site": "NASA",
-   "at": "2026-12-07T20:36:30Z",
-   "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing…"
   }
  ]
 }

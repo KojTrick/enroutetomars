@@ -1,423 +1,6 @@
 {
- "updated": "2026-12-22T20:53:10.942Z",
+ "updated": "2026-12-23T01:28:12.191Z",
  "items": {
-  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:13:57Z",
-   "precision": "SEC",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Starship V3",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "missionType": "Communications",
-   "about": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Orbital Launch Pad 2",
-   "site": "SpaceX Starbase, TX, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-12-22T19:51:54Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-    "name": "Starship 42 during catch attempt",
-    "credit": "SpaceX",
-    "license": ""
-   },
-   "padImage": null,
-   "rocketImage": null,
-   "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
-   "live": false,
-   "weather": 100,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990",
-   "yearCount": 140,
-   "worldYearCount": 301,
-   "customer": "SpaceX",
-   "spec": {
-    "height": 124.4,
-    "diameter": 9,
-    "mass": 5250,
-    "thrust": 80807,
-    "leo": 100000,
-    "gto": null,
-    "flights": 5,
-    "successes": 5
-   },
-   "boosters": [
-    {
-     "serial": "Booster 23",
-     "type": "Core",
-     "flight": 1,
-     "reused": false,
-     "about": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": true,
-      "about": "The Super Heavy Booster 23 has returned back to the launch site at Starbase.",
-      "place": "Orbital Launch Mount B",
-      "code": "OLM-B",
-      "type": "RTLS",
-      "typeName": "Return to Launch Site"
-     }
-    }
-   ],
-   "ships": [
-    {
-     "serial": "Ship 43",
-     "about": "Fifth V3 Starship to fly with various enhancements, to be used on the 16th Starship test flight, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
-     "destination": "Low Earth Orbit",
-     "reusableStage": true,
-     "image": {
-      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_20261213170435.jpg",
-      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_thumbnail_20261213170436.jpeg",
-      "name": "Starship Ship 43 Static Fire",
-      "credit": "SpaceX",
-      "license": ""
-     },
-     "landing": {
-      "attempt": true,
-      "success": true,
-      "about": "Ship 43 has returned to its launch site at Starbase.",
-      "place": "Orbital Launch Mount B",
-      "code": "OLM-B",
-      "type": "RTLS",
-      "typeName": "Return to Launch Site"
-     },
-     "crew": []
-    }
-   ],
-   "timeline": [
-    {
-     "t": -3000,
-     "name": "GO for Prop Load",
-     "about": "Launch director verifies go for propellant load"
-    },
-    {
-     "t": -2165,
-     "name": "Stage 2 LOX Load",
-     "about": "Start of liquid oxygen loading in the second stage"
-    },
-    {
-     "t": -2153,
-     "name": "Stage 1 LOX Load",
-     "about": "Start of liquid oxygen loading in the first stage"
-    },
-    {
-     "t": -2094,
-     "name": "Stage 2 LNG Load",
-     "about": "Start of liquid methane loading in the second stage"
-    },
-    {
-     "t": -2035,
-     "name": "Stage 1 LNG Load",
-     "about": "Start of liquid methane loading in the first stage"
-    },
-    {
-     "t": -1300,
-     "name": "Engine Chill",
-     "about": "Start of engine chilling"
-    },
-    {
-     "t": -170,
-     "name": "Stage 1 Propellant Load Complete",
-     "about": "End of propellant loading in the first stage"
-    },
-    {
-     "t": -130,
-     "name": "Stage 2 Propellant Load Complete",
-     "about": "End of propellant loading in the second stage"
-    },
-    {
-     "t": -30,
-     "name": "GO for Launch",
-     "about": "Launch director verifies go for launch"
-    },
-    {
-     "t": -17,
-     "name": "Flame Deflector Activation",
-     "about": "Activation of the flame deflector ahead of engine ignition"
-    },
-    {
-     "t": -3,
-     "name": "Ignition",
-     "about": "Start of the engine ignition sequence"
-    },
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 58,
-     "name": "Max-Q",
-     "about": "Maximum dynamic pressure"
-    },
-    {
-     "t": 138,
-     "name": "MECO",
-     "about": "Cut-off of the main engine"
-    },
-    {
-     "t": 140,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 145,
-     "name": "Booster Boostback Burn Startup",
-     "about": "Start of the booster boostback burn"
-    },
-    {
-     "t": 182,
-     "name": "Booster Boostback Burn Shutdown",
-     "about": "End of the booster boostback burn"
-    },
-    {
-     "t": 364,
-     "name": "Stage 1 Landing Burn",
-     "about": "Start of the first stage landing burn"
-    },
-    {
-     "t": 389,
-     "name": "Stage 1 Landing",
-     "about": "Landing of the first stage"
-    },
-    {
-     "t": 488,
-     "name": "SECO-1",
-     "about": "First cut-off of the second engine"
-    },
-    {
-     "t": 1556,
-     "name": "Orbital Insertion Burn Start",
-     "about": "The spacecraft ignites it's engines to insert itself into orbit"
-    },
-    {
-     "t": 1576,
-     "name": "Orbital Insertion Burn End",
-     "about": "The spacecraft cuts its engines after inserting itself into orbit"
-    },
-    {
-     "t": 2087,
-     "name": "Payload Deployment Sequence Start",
-     "about": "Start of the payload deployment sequence"
-    },
-    {
-     "t": 4510,
-     "name": "Payload Deployment Sequence End",
-     "about": "End of the payload deployment sequence."
-    },
-    {
-     "t": 5256,
-     "name": "Starship Return Check",
-     "about": "Check spacecraft health in case an early abort is needed"
-    },
-    {
-     "t": 25373,
-     "name": "Starship Return Check",
-     "about": "Check spacecraft health in case an early abort is needed"
-    },
-    {
-     "t": 74312,
-     "name": "Starship Return Check",
-     "about": "Check spacecraft health in case an early abort is needed"
-    },
-    {
-     "t": 77727,
-     "name": "Deorbit Burn Start",
-     "about": "Start of the ship's deorbit burn"
-    },
-    {
-     "t": 77737,
-     "name": "Deorbit Burn End",
-     "about": "End of the ship's deorbit burn"
-    },
-    {
-     "t": 79801,
-     "name": "Atmospheric Entry",
-     "about": "Start of the atmospheric re-entry"
-    },
-    {
-     "t": 80947,
-     "name": "Starship Transonic",
-     "about": "Starship passing through the transonic regime"
-    },
-    {
-     "t": 80987,
-     "name": "Starship Subsonic",
-     "about": "Starship reaches a subsonic velocity"
-    },
-    {
-     "t": 81111,
-     "name": "Starship Landing Burn",
-     "about": "Start of the Starship orbital stage landing burn"
-    },
-    {
-     "t": 81112,
-     "name": "Landing Flip",
-     "about": "Flip maneuver to set the orientation for landing"
-    },
-    {
-     "t": 81121,
-     "name": "Starship Landing",
-     "about": "Landing of the Starship orbital stage"
-    },
-    {
-     "t": 81128,
-     "name": "Starship Landing",
-     "about": "Landing of the Starship orbital stage"
-    },
-    {
-     "t": 81129,
-     "name": "Starship Catch",
-     "about": "Starship is caught by the tower"
-    }
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
-     "title": "SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 21, 2026",
-     "by": "SPACE AFFAIRS",
-     "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/sZ1Q-9AcoAs/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-21T20:22:40Z",
-     "end": "2026-12-22T08:15:54Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
-     "title": "Starship Flight 16",
-     "by": "X",
-     "kind": "Official Webcast",
-     "image": "https://pbs.twimg.com/media/HaAzfjiXwAAQkKL.jpg",
-     "live": true,
-     "start": "2026-12-21T20:27:03Z",
-     "end": "",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
-     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
-     "by": "Spaceflight Now",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/7A95TdC6PCg/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-21T19:01:13Z",
-     "end": "2026-12-21T22:39:48Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
-     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
-     "by": "NASASpaceflight",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/Mx-Z-yyhORk/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-21T16:59:59Z",
-     "end": "2026-12-22T00:33:33Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
-     "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
-     "by": "Everyday Astronaut",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/fMIxeBzASrA/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-21T19:01:05Z",
-     "end": "2026-12-21T23:28:21Z",
-     "lang": "en"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.spacex.com/launches/starship-flight-16",
-     "title": "SpaceX",
-     "by": "spacex.com"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-22T19:48:00Z",
-     "text": "Ship 43 has landed.",
-     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
-    },
-    {
-     "at": "2026-12-22T00:43:00Z",
-     "text": "Tweaked actual T-0 (see livestream at T+35:00).",
-     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
-    },
-    {
-     "at": "2026-12-21T22:31:00Z",
-     "text": "All Starlink satellites have been deployed.",
-     "url": "https://x.com/spacex/status/2135140756843069584"
-    },
-    {
-     "at": "2026-12-21T21:16:00Z",
-     "text": "Tweaked actual T-0.",
-     "url": "https://www.spacex.com/launches/starship-flight-16"
-    },
-    {
-     "at": "2026-12-21T21:14:00Z",
-     "text": "Liftoff.",
-     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
-    },
-    {
-     "at": "2026-12-21T20:23:00Z",
-     "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
-     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
-    },
-    {
-     "at": "2026-12-21T18:14:00Z",
-     "text": "Now targeting Dec 21 at 21:10 UTC",
-     "url": "https://www.spacex.com/launches/starship-flight-16"
-    },
-    {
-     "at": "2026-12-21T13:40:00Z",
-     "text": "Now targeting Dec 21 at 21:01 UTC",
-     "url": "https://www.spacex.com/launches/starship-flight-16"
-    },
-    {
-     "at": "2026-12-20T21:31:00Z",
-     "text": "Confirmed rescheduling for December 21.",
-     "url": "https://x.com/SpaceX/status/2134762953823904135"
-    },
-    {
-     "at": "2026-12-20T20:54:00Z",
-     "text": "Scrubbed for the day.",
-     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
-    },
-    {
-     "at": "2026-12-20T20:51:00Z",
-     "text": "Hold at T-20 minutes due to GSE issue.",
-     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
-    },
-    {
-     "at": "2026-12-20T20:24:00Z",
-     "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
-     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
-    },
-    {
-     "at": "2026-12-20T19:56:00Z",
-     "text": "Now targeting Dec 20 at 21:10 UTC",
-     "url": "https://www.spacex.com/launches/starship-flight-16"
-    },
-    {
-     "at": "2026-12-20T17:45:00Z",
-     "text": "Updated launch weather, 45% GO.",
-     "url": "https://x.com/SpaceX/status/2134709791477952657"
-    }
-   ]
-  },
   "82949491-5117-4e7c-8d48-10304d2868ca": {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -505,7 +88,7 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "country": "NZ",
    "countryName": "New Zealand",
-   "updatedAt": "2026-12-22T20:34:41Z",
+   "updatedAt": "2026-12-22T21:04:50Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -550,7 +133,19 @@
    "boosters": [],
    "ships": [],
    "timeline": [],
-   "videos": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
+     "title": "Rocket Lab Launch - LOX'd and Loaded",
+     "by": "Rocket Lab",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/XXhtGLsOodw/maxresdefault.jpg?v=6b2ae2c4",
+     "live": false,
+     "start": "2026-12-23T04:25:00Z",
+     "end": "",
+     "lang": "en"
+    }
+   ],
    "links": [
     {
      "url": "https://rocketlabcorp.com/missions/launches/loxsat/",
@@ -3314,6 +2909,502 @@
      "at": "2022-07-18T20:56:45Z",
      "text": "Mission delayed due to NASA's request for additional lander tests",
      "url": "https://www.nasa.gov/feature/nasa-replans-clps-delivery-of-viper-to-2024-to-reduce-risk"
+    }
+   ]
+  },
+  "e59ff9a4-f72f-4841-8546-3c94346ecdba": {
+   "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+   "name": "SSLV | AayulSAT-1A & others",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Indian Space Research Organization",
+   "providerId": 31,
+   "rocket": "SSLV",
+   "mission": "AayulSAT-1A & others",
+   "missionType": "Technology",
+   "about": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "site": "Satish Dhawan Space Centre, India",
+   "country": "IN",
+   "countryName": "India",
+   "updatedAt": "2026-12-11T07:04:00Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sslv_image_20220912001724.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193926.jpeg",
+    "name": "[AUTO] SSLV - image",
+    "credit": "",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/first_launch_pa_image_20240311093432.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/first_launch_pa_image_thumbnail_20240311093432.jpeg",
+    "name": "First Launch Pad",
+    "credit": "Indian Space Research Organisation",
+    "license": "Government Open Data License - India (GODL)"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sslv_image_20220912001724.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193926.jpeg",
+    "name": "[AUTO] SSLV - image",
+    "credit": "",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=13.733,80.235",
+   "yearCount": 1,
+   "worldYearCount": 14,
+   "customer": "",
+   "spec": {
+    "height": 34,
+    "diameter": 2,
+    "mass": 120,
+    "thrust": null,
+    "leo": 500,
+    "gto": null,
+    "flights": 3,
+    "successes": 2
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-11T07:03:00Z",
+     "text": "NET early January (see also https://www.reddit.com/r/ISRO/comments/1ye5h34/another_ps3_static_fire_test_is_planned_in_two/).",
+     "url": "https://www.youtube.com/watch?v=HS0pYAnBOYs"
+    },
+    {
+     "at": "2026-09-26T14:16:00Z",
+     "text": "Added launch.",
+     "url": "https://www.youtube.com/watch?v=cNAwt05uuK8"
+    }
+   ]
+  },
+  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:13:57Z",
+   "precision": "SEC",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Starship V3",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "missionType": "Communications",
+   "about": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Orbital Launch Pad 2",
+   "site": "SpaceX Starbase, TX, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-22T19:51:54Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+    "name": "Starship 42 during catch attempt",
+    "credit": "SpaceX",
+    "license": ""
+   },
+   "padImage": null,
+   "rocketImage": null,
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
+   "live": false,
+   "weather": 100,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=25.996770,-97.157990",
+   "yearCount": 140,
+   "worldYearCount": 301,
+   "customer": "SpaceX",
+   "spec": {
+    "height": 124.4,
+    "diameter": 9,
+    "mass": 5250,
+    "thrust": 80807,
+    "leo": 100000,
+    "gto": null,
+    "flights": 5,
+    "successes": 5
+   },
+   "boosters": [
+    {
+     "serial": "Booster 23",
+     "type": "Core",
+     "flight": 1,
+     "reused": false,
+     "about": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. Used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit. Became the 1st Block 3 Super Heavy booster to successfully return to its launch site, in the first ever successful orbital launch with full hardware recovery.",
+     "previous": "",
+     "landing": {
+      "attempt": true,
+      "success": true,
+      "about": "The Super Heavy Booster 23 has returned back to the launch site at Starbase.",
+      "place": "Orbital Launch Mount B",
+      "code": "OLM-B",
+      "type": "RTLS",
+      "typeName": "Return to Launch Site"
+     }
+    }
+   ],
+   "ships": [
+    {
+     "serial": "Ship 43",
+     "about": "Fifth V3 Starship to fly with various enhancements, used on the 16th Starship test flight, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit. It became the 2nd Starship spacecraft to successfully return back to its launch site, in the first ever successful orbital launch with full hardware recovery.",
+     "destination": "Low Earth Orbit",
+     "reusableStage": true,
+     "image": {
+      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_20261213170435.jpg",
+      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_ship_4_image_thumbnail_20261213170436.jpeg",
+      "name": "Starship Ship 43 Static Fire",
+      "credit": "SpaceX",
+      "license": ""
+     },
+     "landing": {
+      "attempt": true,
+      "success": true,
+      "about": "Ship 43 has returned to its launch site at Starbase.",
+      "place": "Orbital Launch Mount B",
+      "code": "OLM-B",
+      "type": "RTLS",
+      "typeName": "Return to Launch Site"
+     },
+     "crew": []
+    }
+   ],
+   "timeline": [
+    {
+     "t": -3000,
+     "name": "GO for Prop Load",
+     "about": "Launch director verifies go for propellant load"
+    },
+    {
+     "t": -2165,
+     "name": "Stage 2 LOX Load",
+     "about": "Start of liquid oxygen loading in the second stage"
+    },
+    {
+     "t": -2153,
+     "name": "Stage 1 LOX Load",
+     "about": "Start of liquid oxygen loading in the first stage"
+    },
+    {
+     "t": -2094,
+     "name": "Stage 2 LNG Load",
+     "about": "Start of liquid methane loading in the second stage"
+    },
+    {
+     "t": -2035,
+     "name": "Stage 1 LNG Load",
+     "about": "Start of liquid methane loading in the first stage"
+    },
+    {
+     "t": -1300,
+     "name": "Engine Chill",
+     "about": "Start of engine chilling"
+    },
+    {
+     "t": -170,
+     "name": "Stage 1 Propellant Load Complete",
+     "about": "End of propellant loading in the first stage"
+    },
+    {
+     "t": -130,
+     "name": "Stage 2 Propellant Load Complete",
+     "about": "End of propellant loading in the second stage"
+    },
+    {
+     "t": -30,
+     "name": "GO for Launch",
+     "about": "Launch director verifies go for launch"
+    },
+    {
+     "t": -17,
+     "name": "Flame Deflector Activation",
+     "about": "Activation of the flame deflector ahead of engine ignition"
+    },
+    {
+     "t": -3,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 58,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 138,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 140,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 145,
+     "name": "Booster Boostback Burn Startup",
+     "about": "Start of the booster boostback burn"
+    },
+    {
+     "t": 182,
+     "name": "Booster Boostback Burn Shutdown",
+     "about": "End of the booster boostback burn"
+    },
+    {
+     "t": 364,
+     "name": "Stage 1 Landing Burn",
+     "about": "Start of the first stage landing burn"
+    },
+    {
+     "t": 389,
+     "name": "Stage 1 Landing",
+     "about": "Landing of the first stage"
+    },
+    {
+     "t": 488,
+     "name": "SECO-1",
+     "about": "First cut-off of the second engine"
+    },
+    {
+     "t": 1556,
+     "name": "Orbital Insertion Burn Start",
+     "about": "The spacecraft ignites it's engines to insert itself into orbit"
+    },
+    {
+     "t": 1576,
+     "name": "Orbital Insertion Burn End",
+     "about": "The spacecraft cuts its engines after inserting itself into orbit"
+    },
+    {
+     "t": 2087,
+     "name": "Payload Deployment Sequence Start",
+     "about": "Start of the payload deployment sequence"
+    },
+    {
+     "t": 4510,
+     "name": "Payload Deployment Sequence End",
+     "about": "End of the payload deployment sequence."
+    },
+    {
+     "t": 5256,
+     "name": "Starship Return Check",
+     "about": "Check spacecraft health in case an early abort is needed"
+    },
+    {
+     "t": 25373,
+     "name": "Starship Return Check",
+     "about": "Check spacecraft health in case an early abort is needed"
+    },
+    {
+     "t": 74312,
+     "name": "Starship Return Check",
+     "about": "Check spacecraft health in case an early abort is needed"
+    },
+    {
+     "t": 77727,
+     "name": "Deorbit Burn Start",
+     "about": "Start of the ship's deorbit burn"
+    },
+    {
+     "t": 77737,
+     "name": "Deorbit Burn End",
+     "about": "End of the ship's deorbit burn"
+    },
+    {
+     "t": 79801,
+     "name": "Atmospheric Entry",
+     "about": "Start of the atmospheric re-entry"
+    },
+    {
+     "t": 80947,
+     "name": "Starship Transonic",
+     "about": "Starship passing through the transonic regime"
+    },
+    {
+     "t": 80987,
+     "name": "Starship Subsonic",
+     "about": "Starship reaches a subsonic velocity"
+    },
+    {
+     "t": 81111,
+     "name": "Starship Landing Burn",
+     "about": "Start of the Starship orbital stage landing burn"
+    },
+    {
+     "t": 81112,
+     "name": "Landing Flip",
+     "about": "Flip maneuver to set the orientation for landing"
+    },
+    {
+     "t": 81121,
+     "name": "Starship Landing",
+     "about": "Landing of the Starship orbital stage"
+    },
+    {
+     "t": 81128,
+     "name": "Starship Landing",
+     "about": "Landing of the Starship orbital stage"
+    },
+    {
+     "t": 81129,
+     "name": "Starship Catch",
+     "about": "Starship is caught by the tower"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
+     "title": "SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 21, 2026",
+     "by": "SPACE AFFAIRS",
+     "kind": "Unofficial Re-stream",
+     "image": "https://i.ytimg.com/vi/sZ1Q-9AcoAs/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T20:22:40Z",
+     "end": "2026-12-22T08:15:54Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
+     "title": "Starship Flight 16",
+     "by": "X",
+     "kind": "Official Webcast",
+     "image": "https://pbs.twimg.com/media/HaAzfjiXwAAQkKL.jpg",
+     "live": true,
+     "start": "2026-12-21T20:27:03Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
+     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
+     "by": "Spaceflight Now",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/7A95TdC6PCg/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T19:01:13Z",
+     "end": "2026-12-21T22:39:48Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
+     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+     "by": "NASASpaceflight",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/Mx-Z-yyhORk/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T16:59:59Z",
+     "end": "2026-12-22T00:33:33Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+     "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
+     "by": "Everyday Astronaut",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/fMIxeBzASrA/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-21T19:01:05Z",
+     "end": "2026-12-21T23:28:21Z",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/starship-flight-16",
+     "title": "SpaceX",
+     "by": "spacex.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-22T19:48:00Z",
+     "text": "Ship 43 has landed.",
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+    },
+    {
+     "at": "2026-12-22T00:43:00Z",
+     "text": "Tweaked actual T-0 (see livestream at T+35:00).",
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+    },
+    {
+     "at": "2026-12-21T22:31:00Z",
+     "text": "All Starlink satellites have been deployed.",
+     "url": "https://x.com/spacex/status/2135140756843069584"
+    },
+    {
+     "at": "2026-12-21T21:16:00Z",
+     "text": "Tweaked actual T-0.",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "at": "2026-12-21T21:14:00Z",
+     "text": "Liftoff.",
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+    },
+    {
+     "at": "2026-12-21T20:23:00Z",
+     "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
+    },
+    {
+     "at": "2026-12-21T18:14:00Z",
+     "text": "Now targeting Dec 21 at 21:10 UTC",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "at": "2026-12-21T13:40:00Z",
+     "text": "Now targeting Dec 21 at 21:01 UTC",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "at": "2026-12-20T21:31:00Z",
+     "text": "Confirmed rescheduling for December 21.",
+     "url": "https://x.com/SpaceX/status/2134762953823904135"
+    },
+    {
+     "at": "2026-12-20T20:54:00Z",
+     "text": "Scrubbed for the day.",
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+    },
+    {
+     "at": "2026-12-20T20:51:00Z",
+     "text": "Hold at T-20 minutes due to GSE issue.",
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+    },
+    {
+     "at": "2026-12-20T20:24:00Z",
+     "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
+    },
+    {
+     "at": "2026-12-20T19:56:00Z",
+     "text": "Now targeting Dec 20 at 21:10 UTC",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+     "at": "2026-12-20T17:45:00Z",
+     "text": "Updated launch weather, 45% GO.",
+     "url": "https://x.com/SpaceX/status/2134709791477952657"
     }
    ]
   },
@@ -6435,100 +6526,6 @@
      "at": "2026-12-02T20:17:00Z",
      "text": "Added launch per NOTAMs; payload and launch vehicle identities uncertain.\r\nLaunch time is approximate.",
      "url": "https://forum.nasaspaceflight.com/index.php?topic=66644.msg2846222#msg2846222"
-    }
-   ]
-  },
-  "e2523821-9760-4cb4-ad1f-7ce2e30419bd": {
-   "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-   "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
-   "net": "2026-12-02T11:56:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "ExPace",
-   "providerId": 194,
-   "rocket": "Kuaizhou 11",
-   "mission": "DEAR-6 & DEAR-11",
-   "missionType": "Technology",
-   "about": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Launch Area 95A",
-   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "country": "CN",
-   "countryName": "China",
-   "updatedAt": "2026-12-03T01:05:12Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-    "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
-    "credit": "中国航天科工",
-    "license": ""
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-1252025_image_20230703100031.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192423.jpeg",
-    "name": "Ceres-1 liftoff from LA-95A (Jilin-1 High Resolution 03D-08, 51 to 54)",
-    "credit": "Galactic Energy",
-    "license": ""
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-    "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
-    "credit": "中国航天科工",
-    "license": ""
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=40.969117,100.343333",
-   "yearCount": 4,
-   "worldYearCount": 283,
-   "customer": "",
-   "spec": {
-    "height": null,
-    "diameter": 2.2,
-    "mass": 78,
-    "thrust": null,
-    "leo": 1000,
-    "gto": null,
-    "flights": 8,
-    "successes": 7
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-02T15:19:00Z",
-     "text": "Launch success.",
-     "url": "https://m.weibo.cn/detail/5371785763619331"
-    },
-    {
-     "at": "2026-11-27T05:58:00Z",
-     "text": "NET December 2 per new NOTAMs.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2845187#msg2845187"
-    },
-    {
-     "at": "2026-11-24T10:47:00Z",
-     "text": "Rescheduled for NET December 1 per new NOTAMs, TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2844385#msg2844385"
-    },
-    {
-     "at": "2026-11-12T15:54:00Z",
-     "text": "Delayed to November TBD with cancellation of NOTAMs.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=60516.msg2840513#msg2840513"
-    },
-    {
-     "at": "2026-11-09T16:25:00Z",
-     "text": "Added launch per NOTAMs; Payload and launch vehicle identities extremely uncertain; possible launch with AZSPACE DEAR series experiments-hoisting spacecraft.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2839716#msg2839716"
     }
    ]
   },
@@ -10209,6 +10206,100 @@
      "at": "2026-08-20T21:15:00Z",
      "text": "Added launch.",
      "url": "https://www.portalsystems.space/news/portal-space-systems-signs-contract-with-spacex-for-falcon-9-launch"
+    }
+   ]
+  },
+  "e2523821-9760-4cb4-ad1f-7ce2e30419bd": {
+   "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+   "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+   "net": "2026-12-02T11:56:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "ExPace",
+   "providerId": 194,
+   "rocket": "Kuaizhou 11",
+   "mission": "DEAR-6 & DEAR-11",
+   "missionType": "Technology",
+   "about": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Launch Area 95A",
+   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "country": "CN",
+   "countryName": "China",
+   "updatedAt": "2026-12-03T01:05:12Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+    "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
+    "credit": "中国航天科工",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-1252025_image_20230703100031.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192423.jpeg",
+    "name": "Ceres-1 liftoff from LA-95A (Jilin-1 High Resolution 03D-08, 51 to 54)",
+    "credit": "Galactic Energy",
+    "license": ""
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+    "name": "Kuaizhou 11 liftoff (Xingyun VDES)",
+    "credit": "中国航天科工",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=40.969117,100.343333",
+   "yearCount": 4,
+   "worldYearCount": 283,
+   "customer": "",
+   "spec": {
+    "height": null,
+    "diameter": 2.2,
+    "mass": 78,
+    "thrust": null,
+    "leo": 1000,
+    "gto": null,
+    "flights": 8,
+    "successes": 7
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-02T15:19:00Z",
+     "text": "Launch success.",
+     "url": "https://m.weibo.cn/detail/5371785763619331"
+    },
+    {
+     "at": "2026-11-27T05:58:00Z",
+     "text": "NET December 2 per new NOTAMs.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2845187#msg2845187"
+    },
+    {
+     "at": "2026-11-24T10:47:00Z",
+     "text": "Rescheduled for NET December 1 per new NOTAMs, TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2844385#msg2844385"
+    },
+    {
+     "at": "2026-11-12T15:54:00Z",
+     "text": "Delayed to November TBD with cancellation of NOTAMs.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=60516.msg2840513#msg2840513"
+    },
+    {
+     "at": "2026-11-09T16:25:00Z",
+     "text": "Added launch per NOTAMs; Payload and launch vehicle identities extremely uncertain; possible launch with AZSPACE DEAR series experiments-hoisting spacecraft.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2839716#msg2839716"
     }
    ]
   }

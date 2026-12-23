@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-22T20:53:10.942Z",
+ "updated": "2026-12-23T01:28:12.191Z",
  "year": 2026,
  "complete": true,
  "launches": [
+  {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-22T21:00:00Z",
+   "outcome": "pending",
+   "provider": "Russian Space Forces",
+   "providerId": 193,
+   "country": "RU",
+   "countryName": "Russia",
+   "site": "Plesetsk Cosmodrome, Russian Federation"
+  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
