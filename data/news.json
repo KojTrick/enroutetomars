@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-23T10:19:39.540Z",
+ "updated": "2026-12-23T19:05:47.375Z",
  "articles": [
+  {
+   "id": 41553,
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "site": "NASA",
+   "at": "2026-12-23T17:00:09Z",
+   "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s…"
+  },
+  {
+   "id": 41552,
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "site": "NASA",
+   "at": "2026-12-23T16:02:41Z",
+   "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.…"
+  },
+  {
+   "id": 41551,
+   "title": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "site": "NASA",
+   "at": "2026-12-23T15:53:02Z",
+   "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International…"
+  },
+  {
+   "id": 41550,
+   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "site": "Arstechnica",
+   "at": "2026-12-23T15:34:47Z",
+   "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
+  },
   {
    "id": 41549,
    "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
@@ -1568,38 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T17:45:19Z",
    "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The…"
-  },
-  {
-   "id": 41092,
-   "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
-   "site": "NASA",
-   "at": "2026-12-08T17:39:48Z",
-   "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas…"
-  },
-  {
-   "id": 41091,
-   "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
-   "site": "NASA",
-   "at": "2026-12-08T16:58:13Z",
-   "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity…"
-  },
-  {
-   "id": 41090,
-   "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-   "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-   "site": "SpaceNews",
-   "at": "2026-12-08T16:09:19Z",
-   "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators…"
-  },
-  {
-   "id": 41088,
-   "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
-   "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
-   "site": "European Spaceflight",
-   "at": "2026-12-08T15:31:30Z",
-   "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed…"
   }
  ]
 }
