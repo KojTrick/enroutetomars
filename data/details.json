@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-24T10:35:11.719Z",
+ "updated": "2026-12-24T18:52:32.231Z",
  "items": {
   "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "name": "Long March 2C | Unknown Payload",
-   "net": "2026-12-24T14:25:00Z",
-   "precision": "HR",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "China Aerospace Science and Technology Corporation",
    "providerId": 88,
    "rocket": "Long March 2C",
-   "mission": "Unknown Payload",
-   "missionType": "Unknown",
-   "about": "Details TBD.",
-   "orbit": "Unknown",
+   "mission": "Yaogan 51-01 to 03",
+   "missionType": "Government/Top Secret",
+   "about": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+   "orbit": "Low Earth Orbit",
    "pad": "Launch Complex 3 (LC-3/LA-1)",
    "site": "Xichang Satellite Launch Center, People's Republic of China",
    "country": "CN",
    "countryName": "China",
-   "updatedAt": "2026-12-17T19:06:47Z",
+   "updatedAt": "2026-12-24T15:15:11Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
@@ -50,7 +50,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.247059,102.029008",
    "yearCount": 66,
-   "worldYearCount": 305,
+   "worldYearCount": 303,
    "customer": "",
    "spec": {
     "height": 42,
@@ -59,8 +59,8 @@
     "thrust": null,
     "leo": 3850,
     "gto": null,
-    "flights": 67,
-    "successes": 66
+    "flights": 68,
+    "successes": 67
    },
    "boosters": [],
    "ships": [],
@@ -68,6 +68,16 @@
    "videos": [],
    "links": [],
    "updates": [
+    {
+     "at": "2026-12-24T15:15:00Z",
+     "text": "Launch success.",
+     "url": "https://m.weibo.cn/detail/5379788161941679"
+    },
+    {
+     "at": "2026-12-24T14:30:00Z",
+     "text": "Liftoff.",
+     "url": "https://www.youtube.com/watch?v=tsIXhcsCmoY"
+    },
     {
      "at": "2026-12-17T19:06:00Z",
      "text": "Added launch per NOTAMs; Payload and launch vehicle identities uncertain, probably with Yaogan 51 series of reconnaissance satellites.",
@@ -124,7 +134,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059",
    "yearCount": 67,
-   "worldYearCount": 307,
+   "worldYearCount": 304,
    "customer": "",
    "spec": {
     "height": 44.1,
@@ -197,7 +207,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 26,
-   "worldYearCount": 306,
+   "worldYearCount": 305,
    "customer": "",
    "spec": {
     "height": 18,
@@ -595,10 +605,136 @@
     }
    ]
   },
+  "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "precision": "SEC",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "Avio S.p.A",
+   "providerId": 159,
+   "rocket": "Vega-C",
+   "mission": "IRIDE 1",
+   "missionType": "Earth Science",
+   "about": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana",
+   "updatedAt": "2026-12-23T15:41:27Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
+    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_20240310185520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_thumbnail_20240310185520.jpeg",
+    "name": "Ensemble de lancement Vega",
+    "credit": "Camille Gévaudan",
+    "license": "CC BY-SA 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
+    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=5.236,-52.775",
+   "yearCount": 3,
+   "worldYearCount": 309,
+   "customer": "European Space Agency, Italian Space Agency",
+   "spec": {
+    "height": 34.8,
+    "diameter": 3,
+    "mass": 210,
+    "thrust": 2974,
+    "leo": 3300,
+    "gto": null,
+    "flights": 8,
+    "successes": 7
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+     "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
+     "by": "European Space Agency, ESA",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg?v=6b2274a6",
+     "live": false,
+     "start": "2026-12-28T09:25:00Z",
+     "end": "",
+     "lang": "en"
+    }
+   ],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-23T15:39:00Z",
+     "text": "Rescheduled for December 28.",
+     "url": "https://x.com/Avio_Group/status/2135755208957579693"
+    },
+    {
+     "at": "2026-12-22T15:45:00Z",
+     "text": "Reverted to NET December pending launch of Ariane 6/Metop-SG B1.",
+     "url": "https://x.com/Avio_Group/status/2135307713806839980"
+    },
+    {
+     "at": "2026-12-21T19:53:00Z",
+     "text": "Delayed to NET December 26 per new NOTAMs; TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497"
+    },
+    {
+     "at": "2026-12-15T13:39:00Z",
+     "text": "Tweaked T-0.",
+     "url": "https://x.com/Avio_Group/status/2132770413524504596"
+    },
+    {
+     "at": "2026-12-15T10:07:00Z",
+     "text": "Setting GO",
+     "url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
+    },
+    {
+     "at": "2026-12-14T06:59:00Z",
+     "text": "Added tentative launch time per NOTAMs.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724"
+    },
+    {
+     "at": "2026-12-09T18:13:00Z",
+     "text": "NET December 23 per air space closure notices.",
+     "url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702"
+    },
+    {
+     "at": "2026-11-16T12:44:00Z",
+     "text": "Targeting December 2026",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
+    },
+    {
+     "at": "2023-03-14T17:31:28Z",
+     "text": "Adding launch NET Q4 2025",
+     "url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/"
+    }
+   ]
+  },
   "0825dab9-0f0f-4855-818e-3e88038d5799": {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00Z",
+   "net": "2026-12-30T01:20:00Z",
    "precision": "MIN",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
@@ -614,7 +750,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-19T23:48:02Z",
+   "updatedAt": "2026-12-24T18:00:10Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -775,6 +911,17 @@
    ],
    "videos": [
     {
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+     "title": "SpaceX USSF-494",
+     "by": "The Space Devs",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2d296e",
+     "live": false,
+     "start": "2026-12-28T01:36:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
      "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
      "title": "GO! - SpaceX - Falcon 9 - USSF-494 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
      "by": "SPACE AFFAIRS",
@@ -788,7 +935,7 @@
     {
      "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
      "title": "USSF-494 Mission",
-     "by": "X",
+     "by": "SpaceX",
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
      "live": false,
@@ -806,6 +953,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-24T18:00:00Z",
+     "text": "Now targeting Dec 30 at 01:20 UTC",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
+    {
      "at": "2026-12-18T21:50:00Z",
      "text": "GO for launch.",
      "url": "https://www.spacex.com/launches/ussf494"
@@ -817,136 +969,83 @@
     }
    ]
   },
-  "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-28T09:44:25Z",
-   "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
+  "82949491-5117-4e7c-8d48-10304d2868ca": {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
    "outcome": "pending",
-   "provider": "Avio S.p.A",
-   "providerId": 159,
-   "rocket": "Vega-C",
-   "mission": "IRIDE 1",
-   "missionType": "Earth Science",
-   "about": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "country": "GF",
-   "countryName": "French Guiana",
-   "updatedAt": "2026-12-23T15:41:27Z",
+   "provider": "Russian Space Forces",
+   "providerId": 193,
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "missionType": "Government/Top Secret",
+   "about": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "orbit": "Elliptical Orbit",
+   "pad": "Unknown Pad",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-23T14:23:28Z",
    "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
-    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
    },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_20240310185520.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_thumbnail_20240310185520.jpeg",
-    "name": "Ensemble de lancement Vega",
-    "credit": "Camille Gévaudan",
-    "license": "CC BY-SA 4.0"
-   },
+   "padImage": null,
    "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
-    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
    },
    "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
+   "patch": "",
    "live": false,
    "weather": null,
    "weatherNote": "",
    "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=5.236,-52.775",
-   "yearCount": 3,
-   "worldYearCount": 309,
-   "customer": "European Space Agency, Italian Space Agency",
+   "mapUrl": "https://www.google.com/maps?q=62.925556,40.577778",
+   "yearCount": 9,
+   "worldYearCount": 311,
+   "customer": "",
    "spec": {
-    "height": 34.8,
-    "diameter": 3,
-    "mass": 210,
-    "thrust": 2974,
-    "leo": 3300,
-    "gto": null,
-    "flights": 8,
-    "successes": 7
+    "height": 46.3,
+    "diameter": 2.95,
+    "mass": 312,
+    "thrust": 4150,
+    "leo": 8200,
+    "gto": 3250,
+    "flights": 26,
+    "successes": 24
    },
    "boosters": [],
    "ships": [],
    "timeline": [],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-     "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
-     "by": "European Space Agency, ESA",
-     "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg?v=6b2274a6",
-     "live": false,
-     "start": "2026-12-28T09:25:00Z",
-     "end": "",
-     "lang": "en"
-    }
-   ],
+   "videos": [],
    "links": [],
    "updates": [
     {
-     "at": "2026-12-23T15:39:00Z",
-     "text": "Rescheduled for December 28.",
-     "url": "https://x.com/Avio_Group/status/2135755208957579693"
+     "at": "2026-12-23T14:23:00Z",
+     "text": "Reverted back to NET December due to lack of updates.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
     },
     {
-     "at": "2026-12-22T15:45:00Z",
-     "text": "Reverted to NET December pending launch of Ariane 6/Metop-SG B1.",
-     "url": "https://x.com/Avio_Group/status/2135307713806839980"
-    },
-    {
-     "at": "2026-12-21T19:53:00Z",
-     "text": "Delayed to NET December 26 per new NOTAMs; TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497"
-    },
-    {
-     "at": "2026-12-15T13:39:00Z",
-     "text": "Tweaked T-0.",
-     "url": "https://x.com/Avio_Group/status/2132770413524504596"
-    },
-    {
-     "at": "2026-12-15T10:07:00Z",
-     "text": "Setting GO",
-     "url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
-    },
-    {
-     "at": "2026-12-14T06:59:00Z",
-     "text": "Added tentative launch time per NOTAMs.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724"
-    },
-    {
-     "at": "2026-12-09T18:13:00Z",
-     "text": "NET December 23 per air space closure notices.",
-     "url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702"
-    },
-    {
-     "at": "2026-11-16T12:44:00Z",
-     "text": "Targeting December 2026",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
-    },
-    {
-     "at": "2023-03-14T17:31:28Z",
-     "text": "Adding launch NET Q4 2025",
-     "url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/"
+     "at": "2026-12-22T16:20:00Z",
+     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
     }
    ]
   },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "precision": "MIN",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
@@ -962,7 +1061,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-20T17:22:33Z",
+   "updatedAt": "2026-12-24T18:02:26Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -991,8 +1090,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 143,
-   "worldYearCount": 311,
+   "yearCount": 1,
+   "worldYearCount": 1,
    "customer": "SpaceX",
    "spec": {
     "height": 70,
@@ -1143,6 +1242,17 @@
    ],
    "videos": [
     {
+     "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY",
+     "title": "SpaceX Starlink Group 15-19",
+     "by": "The Space Devs",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/MZD8P9Wz-BY/hqdefault.jpg?v=6b2d49d6",
+     "live": false,
+     "start": "2026-12-30T18:11:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
      "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
      "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
      "by": "SPACE AFFAIRS",
@@ -1156,11 +1266,11 @@
     {
      "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
      "title": "Starlink Mission",
-     "by": "X",
+     "by": "SpaceX",
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZCfb_uXcAEpH29.jpg",
      "live": false,
-     "start": "2026-12-21T20:20:00Z",
+     "start": "2026-12-30T18:11:00Z",
      "end": "",
      "lang": "en"
     }
@@ -1173,6 +1283,11 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-24T17:58:00Z",
+     "text": "Now targeting Jan 02 at 17:38 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-19"
+    },
     {
      "at": "2026-12-20T17:19:00Z",
      "text": "Tweaked launch window for December 30 per new launch stream starting time.",
@@ -1202,79 +1317,6 @@
      "at": "2026-12-08T20:17:00Z",
      "text": "Added launch.",
      "url": "https://www.spacex.com/launches/sl-15-19"
-    }
-   ]
-  },
-  "82949491-5117-4e7c-8d48-10304d2868ca": {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "Russian Space Forces",
-   "providerId": 193,
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "missionType": "Government/Top Secret",
-   "about": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "orbit": "Elliptical Orbit",
-   "pad": "Unknown Pad",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-23T14:23:28Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "padImage": null,
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.925556,40.577778",
-   "yearCount": 9,
-   "worldYearCount": 313,
-   "customer": "",
-   "spec": {
-    "height": 46.3,
-    "diameter": 2.95,
-    "mass": 312,
-    "thrust": 4150,
-    "leo": 8200,
-    "gto": 3250,
-    "flights": 26,
-    "successes": 24
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-23T14:23:00Z",
-     "text": "Reverted back to NET December due to lack of updates.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
-    },
-    {
-     "at": "2026-12-22T16:20:00Z",
-     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
     }
    ]
   },
@@ -1581,7 +1623,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.58341025,-80.58303644",
    "yearCount": 1,
-   "worldYearCount": 3,
+   "worldYearCount": 4,
    "customer": "",
    "spec": {
     "height": 58,
@@ -1723,7 +1765,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 1,
-   "worldYearCount": 4,
+   "worldYearCount": 5,
    "customer": "",
    "spec": {
     "height": 18,
@@ -1796,7 +1838,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 1,
-   "worldYearCount": 5,
+   "worldYearCount": 6,
    "customer": "National Aeronautics and Space Administration",
    "spec": {
     "height": 18,
@@ -1885,7 +1927,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 1,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "European Organisation for the Exploitation of Meteorological Satellites",
    "spec": {
     "height": 63,
@@ -2135,7 +2177,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
    "yearCount": 8,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -2214,7 +2256,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
    "yearCount": 8,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -2408,7 +2450,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.458,-80.528",
    "yearCount": 8,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "Space Development Agency",
    "spec": {
     "height": 70,
@@ -2492,7 +2534,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
    "yearCount": 8,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "Space Development Agency",
    "spec": {
     "height": 70,
@@ -2924,7 +2966,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=37.9386111,-75.4594162",
    "yearCount": 1,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 18.9,
@@ -6641,90 +6683,6 @@
     }
    ]
   },
-  "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef": {
-   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-03T03:22:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "providerId": 63,
-   "rocket": "Soyuz 2.1b",
-   "mission": "16 x Rassvet-3",
-   "missionType": "Communications",
-   "about": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-   "orbit": "Polar Orbit",
-   "pad": "43/4 (43R)",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-10T13:04:09Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
-    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
-    "credit": "Mil.ru",
-    "license": "CC BY 4.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
-   "yearCount": 9,
-   "worldYearCount": 284,
-   "customer": "",
-   "spec": {
-    "height": 46.3,
-    "diameter": 2.95,
-    "mass": 312,
-    "thrust": null,
-    "leo": 8200,
-    "gto": 3250,
-    "flights": 27,
-    "successes": 27
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-10T13:04:00Z",
-     "text": "Refined launch time based on actual orbit parameters.",
-     "url": "https://x.com/OrbitalFocus/status/2130580779352617469"
-    },
-    {
-     "at": "2026-12-03T09:43:00Z",
-     "text": "Launch success with satellites in contact.\r\nLaunch time is an approximation based on time of announcement, TBC.",
-     "url": "https://t.me/bureau_1440/197"
-    },
-    {
-     "at": "2026-12-02T20:17:00Z",
-     "text": "Added launch per NOTAMs; payload and launch vehicle identities uncertain.\r\nLaunch time is approximate.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66644.msg2846222#msg2846222"
-    }
-   ]
-  },
   "b0d27def-0a88-44c3-a947-1fd5b8503e2c": {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "name": "Falcon 9 Block 5 | USSF-380",
@@ -7017,7 +6975,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-23T14:50:41Z",
+   "updatedAt": "2026-12-24T14:36:30Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
@@ -10402,6 +10360,90 @@
      "at": "2026-08-20T21:15:00Z",
      "text": "Added launch.",
      "url": "https://www.portalsystems.space/news/portal-space-systems-signs-contract-with-spacex-for-falcon-9-launch"
+    }
+   ]
+  },
+  "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef": {
+   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+   "name": "Soyuz 2.1b | 16 x Rassvet-3",
+   "net": "2026-12-03T03:22:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+   "providerId": 63,
+   "rocket": "Soyuz 2.1b",
+   "mission": "16 x Rassvet-3",
+   "missionType": "Communications",
+   "about": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+   "orbit": "Polar Orbit",
+   "pad": "43/4 (43R)",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-10T13:04:09Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
+    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
+    "credit": "Mil.ru",
+    "license": "CC BY 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
+   "yearCount": 9,
+   "worldYearCount": 284,
+   "customer": "",
+   "spec": {
+    "height": 46.3,
+    "diameter": 2.95,
+    "mass": 312,
+    "thrust": null,
+    "leo": 8200,
+    "gto": 3250,
+    "flights": 27,
+    "successes": 27
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-10T13:04:00Z",
+     "text": "Refined launch time based on actual orbit parameters.",
+     "url": "https://x.com/OrbitalFocus/status/2130580779352617469"
+    },
+    {
+     "at": "2026-12-03T09:43:00Z",
+     "text": "Launch success with satellites in contact.\r\nLaunch time is an approximation based on time of announcement, TBC.",
+     "url": "https://t.me/bureau_1440/197"
+    },
+    {
+     "at": "2026-12-02T20:17:00Z",
+     "text": "Added launch per NOTAMs; payload and launch vehicle identities uncertain.\r\nLaunch time is approximate.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66644.msg2846222#msg2846222"
     }
    ]
   },

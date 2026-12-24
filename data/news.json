@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24T10:35:11.719Z",
+ "updated": "2026-12-24T18:52:32.231Z",
  "articles": [
+  {
+   "id": 41562,
+   "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-24T13:35:32Z",
+   "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia…"
+  },
+  {
+   "id": 41561,
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "site": "NASA",
+   "at": "2026-12-24T10:00:00Z",
+   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field."
+  },
   {
    "id": 41560,
    "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
@@ -1584,22 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T18:04:11Z",
    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky…"
-  },
-  {
-   "id": 41094,
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "site": "NASA",
-   "at": "2026-12-08T18:00:51Z",
-   "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of…"
-  },
-  {
-   "id": 41095,
-   "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "site": "NASA",
-   "at": "2026-12-08T17:50:34Z",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by…"
   }
  ]
 }

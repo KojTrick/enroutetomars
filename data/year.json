@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-24T10:35:11.719Z",
+ "updated": "2026-12-24T18:52:32.231Z",
  "year": 2026,
  "complete": true,
  "launches": [
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00Z",
+   "outcome": "success",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "providerId": 88,
+   "country": "CN",
+   "countryName": "China",
+   "site": "Xichang Satellite Launch Center, People's Republic of China"
+  },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
