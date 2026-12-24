@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T01:32:07.738Z",
+ "updated": "2026-12-24T10:35:11.719Z",
  "articles": [
+  {
+   "id": 41560,
+   "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
+   "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
+   "site": "European Spaceflight",
+   "at": "2026-12-24T06:00:24Z",
+   "summary": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket…"
+  },
+  {
+   "id": 41559,
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "site": "NASA",
+   "at": "2026-12-24T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41558,
+   "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+   "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-24T01:34:58Z",
+   "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from…"
+  },
   {
    "id": 41557,
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -1576,30 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T17:50:34Z",
    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by…"
-  },
-  {
-   "id": 41096,
-   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-   "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-   "site": "NASA",
-   "at": "2026-12-08T17:49:50Z",
-   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the…"
-  },
-  {
-   "id": 41097,
-   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-   "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-   "site": "NASA",
-   "at": "2026-12-08T17:49:08Z",
-   "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol,…"
-  },
-  {
-   "id": 41098,
-   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-   "site": "NASA",
-   "at": "2026-12-08T17:48:26Z",
-   "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance…"
   }
  ]
 }

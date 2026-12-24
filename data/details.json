@@ -1,239 +1,6 @@
 {
- "updated": "2026-12-24T01:32:07.738Z",
+ "updated": "2026-12-24T10:35:11.719Z",
  "items": {
-  "599ba2df-7483-4b2f-a083-2b5ddc06e069": {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T05:16:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Rocket Lab",
-   "providerId": 147,
-   "rocket": "Electron",
-   "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "missionType": "Technology",
-   "about": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Rocket Lab Launch Complex 1B",
-   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "country": "NZ",
-   "countryName": "New Zealand",
-   "updatedAt": "2026-12-23T23:38:57Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "name": "[AUTO] Electron - image",
-    "credit": "",
-    "license": ""
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron25202_image_20231125062347.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192519.jpeg",
-    "name": "Electron on LC-1B (CAPSTONE)",
-    "credit": "Rocket Lab",
-    "license": "Rocket Lab Image Use Policy"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "name": "[AUTO] Electron - image",
-    "credit": "",
-    "license": ""
-   },
-   "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/lox2527d2520_mission_patch_20261219223146.png",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=-39.262833,177.864469",
-   "yearCount": 25,
-   "worldYearCount": 302,
-   "customer": "National Aeronautics and Space Administration",
-   "spec": {
-    "height": 18,
-    "diameter": 1.2,
-    "mass": 13,
-    "thrust": 162,
-    "leo": 300,
-    "gto": null,
-    "flights": 104,
-    "successes": 100
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [
-    {
-     "t": -120,
-     "name": "Startup",
-     "about": "The onboard computer takes control over the countdown and runs last checks"
-    },
-    {
-     "t": -2,
-     "name": "Ignition",
-     "about": "Start of the engine ignition sequence"
-    },
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 57,
-     "name": "Supersonic",
-     "about": "Vehicle is supersonic"
-    },
-    {
-     "t": 68,
-     "name": "Max-Q",
-     "about": "Maximum dynamic pressure"
-    },
-    {
-     "t": 149,
-     "name": "MECO",
-     "about": "Cut-off of the main engine"
-    },
-    {
-     "t": 152,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 156,
-     "name": "SES",
-     "about": "Start of the second engine"
-    },
-    {
-     "t": 230,
-     "name": "Fairing Separation",
-     "about": "Separation of the payload fairing"
-    },
-    {
-     "t": 389,
-     "name": "Battery Hotswap",
-     "about": "Electron Second stages switches to a new set of batteries and jettisons the depleted ones."
-    },
-    {
-     "t": 536,
-     "name": "SECO",
-     "about": "Cut-off of the second engine"
-    },
-    {
-     "t": 540,
-     "name": "Kick Stage Separation",
-     "about": "Separation of the kick stage from the previous stage"
-    },
-    {
-     "t": 2730,
-     "name": "Kick Stage Ignition",
-     "about": "Start of the kick stage engine"
-    },
-    {
-     "t": 2857,
-     "name": "Kick Stage Cut-off",
-     "about": "Cut-off of the kick stage engine"
-    },
-    {
-     "t": 2907,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    }
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
-     "title": "Rocket Lab Launch - LOX'd and Loaded",
-     "by": "Rocket Lab",
-     "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/XXhtGLsOodw/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-23T04:51:10Z",
-     "end": "2026-12-23T05:31:24Z",
-     "lang": "en"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://rocketlabcorp.com/missions/launches/loxsat/",
-     "title": "LOX'd & Loaded",
-     "by": "rocketlabcorp.com"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T06:46:00Z",
-     "text": "Launch success.",
-     "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
-    },
-    {
-     "at": "2026-12-23T06:36:00Z",
-     "text": "Spacecraft separation.",
-     "url": "https://x.com/RocketLab/status/2135625492443394103"
-    },
-    {
-     "at": "2026-12-23T05:16:00Z",
-     "text": "Liftoff.",
-     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
-    },
-    {
-     "at": "2026-12-23T04:52:00Z",
-     "text": "Official Webcast by Rocket Lab has started",
-     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
-    },
-    {
-     "at": "2026-12-23T04:07:00Z",
-     "text": "New T-0.",
-     "url": "https://x.com/RocketLab/status/2135587841392709729"
-    },
-    {
-     "at": "2026-12-22T20:34:00Z",
-     "text": "New T-0.",
-     "url": "https://x.com/RocketLab/status/2135472121287745999"
-    },
-    {
-     "at": "2026-12-22T20:05:00Z",
-     "text": "Updated launch pad.",
-     "url": "https://rocketlabcorp.com/launch/launch-safety/"
-    },
-    {
-     "at": "2026-12-21T01:24:00Z",
-     "text": "Delayed to December 23 due to weather.",
-     "url": "https://x.com/RocketLab/status/2134821994340508050"
-    },
-    {
-     "at": "2026-12-19T22:32:00Z",
-     "text": "GO for launch on December 22.",
-     "url": "https://x.com/RocketLab/status/2134414872100426033"
-    },
-    {
-     "at": "2026-12-18T21:41:00Z",
-     "text": "Reverted back to NET December pending Launch Readiness Review.",
-     "url": "https://x.com/eta_space/status/2134031227783122959"
-    },
-    {
-     "at": "2026-12-18T01:51:00Z",
-     "text": "Delayed to NET December 22.",
-     "url": "https://rocketlabcorp.com/launch/launch-safety/"
-    },
-    {
-     "at": "2026-12-18T00:51:00Z",
-     "text": "GO for launch.",
-     "url": "https://x.com/eta_space/status/2133702931283366258"
-    },
-    {
-     "at": "2026-12-16T00:55:00Z",
-     "text": "NET December 21, TBC.",
-     "url": "https://rocketlabcorp.com/launch/launch-safety/"
-    },
-    {
-     "at": "2026-05-15T13:14:00Z",
-     "text": "NET July 17.",
-     "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/"
-    }
-   ]
-  },
   "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "name": "Long March 2C | Unknown Payload",
@@ -305,285 +72,6 @@
      "at": "2026-12-17T19:06:00Z",
      "text": "Added launch per NOTAMs; Payload and launch vehicle identities uncertain, probably with Yaogan 51 series of reconnaissance satellites.",
      "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2849502#msg2849502"
-    }
-   ]
-  },
-  "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-24T19:47:00Z",
-   "precision": "MIN",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-21",
-   "missionType": "Communications",
-   "about": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-12-24T00:17:43Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "name": "Starlink night fairing",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
-    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 141,
-   "worldYearCount": 304,
-   "customer": "SpaceX",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 658,
-    "successes": 657
-   },
-   "boosters": [
-    {
-     "serial": "B1095",
-     "type": "Core",
-     "flight": 10,
-     "reused": true,
-     "about": "Falcon 9 booster debuting on Starlink Group 12-15.",
-     "previous": "2026-12-07T15:50:00Z",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
-      "place": "Of Course I Still Love You",
-      "code": "OCISLY",
-      "type": "ASDS",
-      "typeName": "Autonomous Spaceport Drone Ship"
-     }
-    }
-   ],
-   "ships": [],
-   "timeline": [
-    {
-     "t": -2280,
-     "name": "GO for Prop Load",
-     "about": "Launch director verifies go for propellant load"
-    },
-    {
-     "t": -2100,
-     "name": "Prop Load",
-     "about": "Start of propelland loading"
-    },
-    {
-     "t": -2100,
-     "name": "Stage 1 LOX Load",
-     "about": "Start of liquid oxygen loading in the first stage"
-    },
-    {
-     "t": -960,
-     "name": "Stage 2 LOX Load",
-     "about": "Start of liquid oxygen loading in the second stage"
-    },
-    {
-     "t": -420,
-     "name": "Engine Chill",
-     "about": "Start of engine chilling"
-    },
-    {
-     "t": -60,
-     "name": "Startup",
-     "about": "The onboard computer takes control over the countdown and runs last checks"
-    },
-    {
-     "t": -60,
-     "name": "Tank Press",
-     "about": "Fuel tanks are pressurized to flight levels"
-    },
-    {
-     "t": -45,
-     "name": "GO for Launch",
-     "about": "Launch director verifies go for launch"
-    },
-    {
-     "t": -3,
-     "name": "Ignition",
-     "about": "Start of the engine ignition sequence"
-    },
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 68,
-     "name": "Max-Q",
-     "about": "Maximum dynamic pressure"
-    },
-    {
-     "t": 146,
-     "name": "MECO",
-     "about": "Cut-off of the main engine"
-    },
-    {
-     "t": 149,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 156,
-     "name": "SES-1",
-     "about": "First start of the second engine"
-    },
-    {
-     "t": 178,
-     "name": "Fairing Separation",
-     "about": "Separation of the payload fairing"
-    },
-    {
-     "t": 361,
-     "name": "Entry Burn Startup",
-     "about": "Start of the atmospheric entry burn"
-    },
-    {
-     "t": 384,
-     "name": "Entry Burn Shutdown",
-     "about": "End of the atmospheric entry burn"
-    },
-    {
-     "t": 478,
-     "name": "Stage 1 Landing Burn",
-     "about": "Start of the first stage landing burn"
-    },
-    {
-     "t": 501,
-     "name": "Stage 1 Landing",
-     "about": "Landing of the first stage"
-    },
-    {
-     "t": 519,
-     "name": "SECO-1",
-     "about": "First cut-off of the second engine"
-    },
-    {
-     "t": 3183,
-     "name": "SES-2",
-     "about": "Second start of the second engine"
-    },
-    {
-     "t": 3185,
-     "name": "SECO-2",
-     "about": "Second cut-off of the second engine"
-    },
-    {
-     "t": 3715,
-     "name": "Starlink Deployment",
-     "about": "Deployment of the Starlink stack from the rocket"
-    }
-   ],
-   "videos": [],
-   "links": [
-    {
-     "url": "https://www.spacex.com/launches/sl-15-21",
-     "title": "SpaceX",
-     "by": "spacex.com"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-24T00:15:00Z",
-     "text": "Now targeting Dec 24 at 19:47 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-23T23:09:00Z",
-     "text": "Hold due to aircraft in range.",
-     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
-    },
-    {
-     "at": "2026-12-23T22:02:00Z",
-     "text": "Now targeting Dec 23 at 23:08 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-23T16:56:00Z",
-     "text": "Now targeting Dec 23 at 22:49 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-20T16:54:00Z",
-     "text": "Now targeting Dec 23 at 20:02 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-20T02:00:00Z",
-     "text": "Now targeting Dec 20 at 20:59 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-20T01:55:00Z",
-     "text": "Now targeting Dec 20 at 20:59 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-18T01:09:00Z",
-     "text": "Now targeting Dec 20 at 20:45 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-10T14:59:00Z",
-     "text": "Now targeting Dec 19 at 16:35 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-07T20:19:00Z",
-     "text": "GO for launch on December 18.",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-11-02T00:36:00Z",
-     "text": "Delayed to November TBD.",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-10-28T19:26:00Z",
-     "text": "Now targeting Nov 06 at 02:21 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-10-27T19:38:00Z",
-     "text": "Now targeting Nov 05 at 02:35 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-10-22T16:38:00Z",
-     "text": "Now targeting Nov 05 at 05:14 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
   },
@@ -746,6 +234,285 @@
      "at": "2026-02-26T21:48:00Z",
      "text": "Added launch.",
      "url": "https://investors.rocketlabcorp.com/static-files/be9441ad-c07f-49c2-ad50-531fd77180ee"
+    }
+   ]
+  },
+  "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-26T19:18:00Z",
+   "precision": "MIN",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Starlink Group 15-21",
+   "missionType": "Communications",
+   "about": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-24T03:42:30Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "name": "Starlink night fairing",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
+    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
+   "yearCount": 141,
+   "worldYearCount": 306,
+   "customer": "SpaceX",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 658,
+    "successes": 657
+   },
+   "boosters": [
+    {
+     "serial": "B1095",
+     "type": "Core",
+     "flight": 10,
+     "reused": true,
+     "about": "Falcon 9 booster debuting on Starlink Group 12-15.",
+     "previous": "2026-12-07T15:50:00Z",
+     "landing": {
+      "attempt": true,
+      "success": null,
+      "about": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+      "place": "Of Course I Still Love You",
+      "code": "OCISLY",
+      "type": "ASDS",
+      "typeName": "Autonomous Spaceport Drone Ship"
+     }
+    }
+   ],
+   "ships": [],
+   "timeline": [
+    {
+     "t": -2280,
+     "name": "GO for Prop Load",
+     "about": "Launch director verifies go for propellant load"
+    },
+    {
+     "t": -2100,
+     "name": "Prop Load",
+     "about": "Start of propelland loading"
+    },
+    {
+     "t": -2100,
+     "name": "Stage 1 LOX Load",
+     "about": "Start of liquid oxygen loading in the first stage"
+    },
+    {
+     "t": -960,
+     "name": "Stage 2 LOX Load",
+     "about": "Start of liquid oxygen loading in the second stage"
+    },
+    {
+     "t": -420,
+     "name": "Engine Chill",
+     "about": "Start of engine chilling"
+    },
+    {
+     "t": -60,
+     "name": "Startup",
+     "about": "The onboard computer takes control over the countdown and runs last checks"
+    },
+    {
+     "t": -60,
+     "name": "Tank Press",
+     "about": "Fuel tanks are pressurized to flight levels"
+    },
+    {
+     "t": -45,
+     "name": "GO for Launch",
+     "about": "Launch director verifies go for launch"
+    },
+    {
+     "t": -3,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 68,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 146,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 149,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 156,
+     "name": "SES-1",
+     "about": "First start of the second engine"
+    },
+    {
+     "t": 178,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 361,
+     "name": "Entry Burn Startup",
+     "about": "Start of the atmospheric entry burn"
+    },
+    {
+     "t": 384,
+     "name": "Entry Burn Shutdown",
+     "about": "End of the atmospheric entry burn"
+    },
+    {
+     "t": 478,
+     "name": "Stage 1 Landing Burn",
+     "about": "Start of the first stage landing burn"
+    },
+    {
+     "t": 501,
+     "name": "Stage 1 Landing",
+     "about": "Landing of the first stage"
+    },
+    {
+     "t": 519,
+     "name": "SECO-1",
+     "about": "First cut-off of the second engine"
+    },
+    {
+     "t": 3183,
+     "name": "SES-2",
+     "about": "Second start of the second engine"
+    },
+    {
+     "t": 3185,
+     "name": "SECO-2",
+     "about": "Second cut-off of the second engine"
+    },
+    {
+     "t": 3715,
+     "name": "Starlink Deployment",
+     "about": "Deployment of the Starlink stack from the rocket"
+    }
+   ],
+   "videos": [],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/sl-15-21",
+     "title": "SpaceX",
+     "by": "spacex.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T03:37:00Z",
+     "text": "Now targeting Dec 26 at 19:18 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-24T00:15:00Z",
+     "text": "Now targeting Dec 24 at 19:47 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-23T23:09:00Z",
+     "text": "Hold due to aircraft in range.",
+     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+    },
+    {
+     "at": "2026-12-23T22:02:00Z",
+     "text": "Now targeting Dec 23 at 23:08 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-23T16:56:00Z",
+     "text": "Now targeting Dec 23 at 22:49 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-20T16:54:00Z",
+     "text": "Now targeting Dec 23 at 20:02 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-20T02:00:00Z",
+     "text": "Now targeting Dec 20 at 20:59 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-20T01:55:00Z",
+     "text": "Now targeting Dec 20 at 20:59 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-18T01:09:00Z",
+     "text": "Now targeting Dec 20 at 20:45 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-10T14:59:00Z",
+     "text": "Now targeting Dec 19 at 16:35 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-07T20:19:00Z",
+     "text": "GO for launch on December 18.",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-11-02T00:36:00Z",
+     "text": "Delayed to November TBD.",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-10-28T19:26:00Z",
+     "text": "Now targeting Nov 06 at 02:21 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-10-27T19:38:00Z",
+     "text": "Now targeting Nov 05 at 02:35 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
   },
@@ -3111,6 +2878,312 @@
      "at": "2026-12-06T23:14:00Z",
      "text": "Added launch.",
      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"
+    }
+   ]
+  },
+  "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd": {
+   "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
+   "name": "Astra Rocket 4 | Maiden Flight",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Q1",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Astra Space",
+   "providerId": 285,
+   "rocket": "Astra Rocket 4",
+   "mission": "Maiden Flight",
+   "missionType": "Test Flight",
+   "about": "First flight of Astra Space's second generation small satellite launch vehicle.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Unknown Pad",
+   "site": "Wallops Flight Facility, Virginia, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-09-16T12:51:16Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_20250918165934.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_thumbnail_20250918165934.jpeg",
+    "name": "Astra Rocket 4",
+    "credit": "Astra Space",
+    "license": ""
+   },
+   "padImage": null,
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_20250918165934.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_thumbnail_20250918165934.jpeg",
+    "name": "Astra Rocket 4",
+    "credit": "Astra Space",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=37.9386111,-75.4594162",
+   "yearCount": 1,
+   "worldYearCount": 15,
+   "customer": "",
+   "spec": {
+    "height": 18.9,
+    "diameter": 1.8,
+    "mass": 30,
+    "thrust": 310,
+    "leo": 750,
+    "gto": null,
+    "flights": 0,
+    "successes": 0
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-09-16T12:51:00Z",
+     "text": "NET early Q1.",
+     "url": "https://x.com/jeff_foust/status/2100123979558056068"
+    },
+    {
+     "at": "2025-09-18T17:07:00Z",
+     "text": "Adding launch NET mid-2026",
+     "url": "https://spacenews.com/astra-plans-mid-2026-first-launch-of-rocket-4/"
+    }
+   ]
+  },
+  "599ba2df-7483-4b2f-a083-2b5ddc06e069": {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+   "net": "2026-12-23T05:16:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Rocket Lab",
+   "providerId": 147,
+   "rocket": "Electron",
+   "mission": "LOX'd & Loaded (LOXSAT 1)",
+   "missionType": "Technology",
+   "about": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Rocket Lab Launch Complex 1B",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "country": "NZ",
+   "countryName": "New Zealand",
+   "updatedAt": "2026-12-23T23:38:57Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "name": "[AUTO] Electron - image",
+    "credit": "",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron25202_image_20231125062347.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192519.jpeg",
+    "name": "Electron on LC-1B (CAPSTONE)",
+    "credit": "Rocket Lab",
+    "license": "Rocket Lab Image Use Policy"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "name": "[AUTO] Electron - image",
+    "credit": "",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/lox2527d2520_mission_patch_20261219223146.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=-39.262833,177.864469",
+   "yearCount": 25,
+   "worldYearCount": 302,
+   "customer": "National Aeronautics and Space Administration",
+   "spec": {
+    "height": 18,
+    "diameter": 1.2,
+    "mass": 13,
+    "thrust": 162,
+    "leo": 300,
+    "gto": null,
+    "flights": 104,
+    "successes": 100
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [
+    {
+     "t": -120,
+     "name": "Startup",
+     "about": "The onboard computer takes control over the countdown and runs last checks"
+    },
+    {
+     "t": -2,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 57,
+     "name": "Supersonic",
+     "about": "Vehicle is supersonic"
+    },
+    {
+     "t": 68,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 149,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 152,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 156,
+     "name": "SES",
+     "about": "Start of the second engine"
+    },
+    {
+     "t": 230,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 389,
+     "name": "Battery Hotswap",
+     "about": "Electron Second stages switches to a new set of batteries and jettisons the depleted ones."
+    },
+    {
+     "t": 536,
+     "name": "SECO",
+     "about": "Cut-off of the second engine"
+    },
+    {
+     "t": 540,
+     "name": "Kick Stage Separation",
+     "about": "Separation of the kick stage from the previous stage"
+    },
+    {
+     "t": 2730,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 2857,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 2907,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
+     "title": "Rocket Lab Launch - LOX'd and Loaded",
+     "by": "Rocket Lab",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/XXhtGLsOodw/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-23T04:51:10Z",
+     "end": "2026-12-23T05:31:24Z",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://rocketlabcorp.com/missions/launches/loxsat/",
+     "title": "LOX'd & Loaded",
+     "by": "rocketlabcorp.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-23T06:46:00Z",
+     "text": "Launch success.",
+     "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+    },
+    {
+     "at": "2026-12-23T06:36:00Z",
+     "text": "Spacecraft separation.",
+     "url": "https://x.com/RocketLab/status/2135625492443394103"
+    },
+    {
+     "at": "2026-12-23T05:16:00Z",
+     "text": "Liftoff.",
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+    },
+    {
+     "at": "2026-12-23T04:52:00Z",
+     "text": "Official Webcast by Rocket Lab has started",
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+    },
+    {
+     "at": "2026-12-23T04:07:00Z",
+     "text": "New T-0.",
+     "url": "https://x.com/RocketLab/status/2135587841392709729"
+    },
+    {
+     "at": "2026-12-22T20:34:00Z",
+     "text": "New T-0.",
+     "url": "https://x.com/RocketLab/status/2135472121287745999"
+    },
+    {
+     "at": "2026-12-22T20:05:00Z",
+     "text": "Updated launch pad.",
+     "url": "https://rocketlabcorp.com/launch/launch-safety/"
+    },
+    {
+     "at": "2026-12-21T01:24:00Z",
+     "text": "Delayed to December 23 due to weather.",
+     "url": "https://x.com/RocketLab/status/2134821994340508050"
+    },
+    {
+     "at": "2026-12-19T22:32:00Z",
+     "text": "GO for launch on December 22.",
+     "url": "https://x.com/RocketLab/status/2134414872100426033"
+    },
+    {
+     "at": "2026-12-18T21:41:00Z",
+     "text": "Reverted back to NET December pending Launch Readiness Review.",
+     "url": "https://x.com/eta_space/status/2134031227783122959"
+    },
+    {
+     "at": "2026-12-18T01:51:00Z",
+     "text": "Delayed to NET December 22.",
+     "url": "https://rocketlabcorp.com/launch/launch-safety/"
+    },
+    {
+     "at": "2026-12-18T00:51:00Z",
+     "text": "GO for launch.",
+     "url": "https://x.com/eta_space/status/2133702931283366258"
+    },
+    {
+     "at": "2026-12-16T00:55:00Z",
+     "text": "NET December 21, TBC.",
+     "url": "https://rocketlabcorp.com/launch/launch-safety/"
+    },
+    {
+     "at": "2026-05-15T13:14:00Z",
+     "text": "NET July 17.",
+     "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/"
     }
    ]
   },
