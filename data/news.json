@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-23T19:05:47.375Z",
+ "updated": "2026-12-24T01:32:07.738Z",
  "articles": [
+  {
+   "id": 41557,
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "site": "NASA",
+   "at": "2026-12-23T22:42:08Z",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing…"
+  },
+  {
+   "id": 41556,
+   "title": "Humanity now has its first Fully Recoverable Rocket",
+   "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-23T22:36:15Z",
+   "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class…"
+  },
+  {
+   "id": 41555,
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "site": "Arstechnica",
+   "at": "2026-12-23T21:00:50Z",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+  },
+  {
+   "id": 41554,
+   "title": "Starship Achieves Primary Goal with First Fully Recovered Flight",
+   "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
+   "site": "Space Scout",
+   "at": "2026-12-23T19:01:10Z",
+   "summary": "Starship is on track to operate routinely as a platform for Starlink missions in 2027."
+  },
   {
    "id": 41553,
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1568,38 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T17:48:26Z",
    "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance…"
-  },
-  {
-   "id": 41099,
-   "title": "Perseverance Captures a Record-Breaking Drive",
-   "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-   "site": "NASA",
-   "at": "2026-12-08T17:47:41Z",
-   "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The…"
-  },
-  {
-   "id": 41100,
-   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
-   "site": "NASA",
-   "at": "2026-12-08T17:46:49Z",
-   "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target,…"
-  },
-  {
-   "id": 41101,
-   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
-   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
-   "site": "NASA",
-   "at": "2026-12-08T17:46:07Z",
-   "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian…"
-  },
-  {
-   "id": 41102,
-   "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-   "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
-   "site": "NASA",
-   "at": "2026-12-08T17:45:19Z",
-   "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The…"
   }
  ]
 }

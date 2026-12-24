@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:05:47.375Z",
+ "updated": "2026-12-24T01:32:07.738Z",
  "launches": [
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -22,26 +22,6 @@
    "countryName": "New Zealand"
   },
   {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T22:49:25Z",
-   "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-21",
-   "missionType": "Communications",
-   "about": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "country": "US",
-   "countryName": "United States of America"
-  },
-  {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "name": "Long March 2C | Unknown Payload",
    "net": "2026-12-24T14:25:00Z",
@@ -62,24 +42,24 @@
    "countryName": "China"
   },
   {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T05:15:00Z",
-   "precision": "HR",
-   "status": "To Be Confirmed",
-   "statusAbbrev": "TBC",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-24T19:47:00Z",
+   "precision": "MIN",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
    "outcome": "pending",
-   "provider": "Rocket Lab",
-   "providerId": 147,
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
-   "missionType": "Earth Science",
-   "about": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Starlink Group 15-21",
+   "missionType": "Communications",
+   "about": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "orbit": "Low Earth Orbit",
-   "pad": "Unknown Pad",
-   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "country": "NZ",
-   "countryName": "New Zealand"
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America"
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -100,6 +80,26 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "country": "CN",
    "countryName": "China"
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T12:45:00Z",
+   "precision": "HR",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "Rocket Lab",
+   "providerId": 147,
+   "rocket": "Electron",
+   "mission": "BlackSky Gen-3 7",
+   "missionType": "Earth Science",
+   "about": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Unknown Pad",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "country": "NZ",
+   "countryName": "New Zealand"
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
