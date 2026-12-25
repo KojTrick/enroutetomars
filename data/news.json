@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T18:52:32.231Z",
+ "updated": "2026-12-25T01:25:13.718Z",
  "articles": [
+  {
+   "id": 41563,
+   "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-24T20:30:53Z",
+   "summary": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration…"
+  },
   {
    "id": 41562,
    "title": "Emergency spacewalk begins to replace failed space station coolant pump",
@@ -1592,14 +1600,6 @@
    "site": "NASASpaceflight",
    "at": "2026-12-08T19:55:38Z",
    "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…"
-  },
-  {
-   "id": 41093,
-   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "site": "NASA",
-   "at": "2026-12-08T18:04:11Z",
-   "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky…"
   }
  ]
 }
