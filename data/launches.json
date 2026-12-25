@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-25T10:44:07.448Z",
+ "updated": "2026-12-25T18:47:58.885Z",
  "launches": [
-  {
-   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "name": "Long March 2C | Yaogan 51-01 to 03",
-   "net": "2026-12-24T14:27:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "providerId": 88,
-   "rocket": "Long March 2C",
-   "mission": "Yaogan 51-01 to 03",
-   "missionType": "Government/Top Secret",
-   "about": "3 Chinese military “remote sensing” satellite of unknown purposes.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Launch Complex 3 (LC-3/LA-1)",
-   "site": "Xichang Satellite Launch Center, People's Republic of China",
-   "country": "CN",
-   "countryName": "China"
-  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Unknown Payload",
@@ -2000,6 +1980,26 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America"
+  },
+  {
+   "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
+   "name": "Vega-C | PLATiNO 2",
+   "net": "2027-11-30T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Avio S.p.A",
+   "providerId": 159,
+   "rocket": "Vega-C",
+   "mission": "PLATiNO-2",
+   "missionType": "Earth Science",
+   "about": "PLATiNO-2 is an Earth observation satellite developed for the Italian Space Agency (ASI), making use of the PLATiNO minisatellite platform - a versatile and modular small satellite system - to support a variety of space missions for Earth observation, telecommunications, and scientific research. The platform offers a scalable and cost-effective solution for payload integration in support of diverse mission requiremen",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana"
   }
  ]
 }
