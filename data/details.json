@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:25:13.718Z",
+ "updated": "2026-12-25T10:44:07.448Z",
  "items": {
   "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -183,7 +183,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-24T03:42:30Z",
+   "updatedAt": "2026-12-25T06:50:18Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -213,7 +213,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
    "yearCount": 141,
-   "worldYearCount": 306,
+   "worldYearCount": 305,
    "customer": "SpaceX",
    "spec": {
     "height": 70,
@@ -362,7 +362,30 @@
      "about": "Deployment of the Starlink stack from the rocket"
     }
    ],
-   "videos": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
+     "title": "SpaceX Starlink Group 15-21",
+     "by": "The Space Devs",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2e1201",
+     "live": false,
+     "start": "2026-12-26T19:08:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
+     "title": "Starlink Mission",
+     "by": "SpaceX",
+     "kind": "Official Webcast",
+     "image": "https://pbs.twimg.com/media/HaXUmkEWoAAYvfv.jpg",
+     "live": false,
+     "start": "2026-12-26T19:08:00Z",
+     "end": "",
+     "lang": "en"
+    }
+   ],
    "links": [
     {
      "url": "https://www.spacex.com/launches/sl-15-21",
@@ -755,7 +778,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-24T18:00:10Z",
+   "updatedAt": "2026-12-25T06:57:23Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -799,16 +822,16 @@
    },
    "boosters": [
     {
-     "serial": "B1082",
+     "serial": "B1097",
      "type": "Core",
-     "flight": 28,
+     "flight": 16,
      "reused": true,
-     "about": "Falcon 9 Block 5 booster.",
-     "previous": "2026-11-30T04:22:05Z",
+     "about": "Falcon 9 booster.",
+     "previous": "2026-12-11T14:00:00Z",
      "landing": {
       "attempt": true,
       "success": null,
-      "about": "The Falcon 9 first stage B1082 will land on ASDS OCISLY after its 28th flight.",
+      "about": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
       "place": "Of Course I Still Love You",
       "code": "OCISLY",
       "type": "ASDS",
@@ -944,7 +967,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
      "live": false,
-     "start": "2026-12-28T01:36:00Z",
+     "start": "2026-12-30T01:08:00Z",
      "end": "",
      "lang": "en"
     }
@@ -1066,7 +1089,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-24T18:02:26Z",
+   "updatedAt": "2026-12-25T06:57:23Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -1110,16 +1133,16 @@
    },
    "boosters": [
     {
-     "serial": "B1097",
+     "serial": "B1082",
      "type": "Core",
-     "flight": 16,
+     "flight": 28,
      "reused": true,
-     "about": "Falcon 9 booster.",
-     "previous": "2026-12-11T14:00:00Z",
+     "about": "Falcon 9 Block 5 booster.",
+     "previous": "2026-11-30T04:22:05Z",
      "landing": {
       "attempt": true,
       "success": null,
-      "about": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
+      "about": "The Falcon 9 first stage B1082 will land on ASDS OCISLY after its 28th flight.",
       "place": "Of Course I Still Love You",
       "code": "OCISLY",
       "type": "ASDS",
@@ -1275,7 +1298,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZCfb_uXcAEpH29.jpg",
      "live": false,
-     "start": "2026-12-30T18:11:00Z",
+     "start": "2027-01-02T17:28:00Z",
      "end": "",
      "lang": "en"
     }

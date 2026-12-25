@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T01:25:13.718Z",
+ "updated": "2026-12-25T10:44:07.448Z",
  "articles": [
+  {
+   "id": 41564,
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "site": "NASA",
+   "at": "2026-12-25T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
   {
    "id": 41563,
    "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
@@ -1592,14 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T21:00:31Z",
    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two…"
-  },
-  {
-   "id": 41103,
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "site": "NASASpaceflight",
-   "at": "2026-12-08T19:55:38Z",
-   "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…"
   }
  ]
 }
