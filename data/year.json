@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:43:20.608Z",
+ "updated": "2026-12-26T21:58:49.695Z",
  "year": 2026,
  "complete": true,
  "launches": [
@@ -16,8 +16,8 @@
   },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-26T05:30:00Z",
+   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+   "net": "2026-12-26T03:30:00Z",
    "outcome": "success",
    "provider": "Russian Space Forces",
    "providerId": 193,
@@ -181,7 +181,7 @@
   },
   {
    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "name": "Angara 1.2 | Kosmos 2622-2625?",
    "net": "2026-12-11T10:50:00Z",
    "outcome": "success",
    "provider": "Russian Space Forces",

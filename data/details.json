@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-26T17:43:20.608Z",
+ "updated": "2026-12-26T21:58:49.695Z",
  "items": {
   "82949491-5117-4e7c-8d48-10304d2868ca": {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-26T05:30:00Z",
-   "precision": "HR",
+   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+   "net": "2026-12-26T03:30:00Z",
+   "precision": "MIN",
    "status": "Launch Successful",
    "statusAbbrev": "Success",
    "outcome": "success",
    "provider": "Russian Space Forces",
    "providerId": 193,
    "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
    "missionType": "Government/Top Secret",
-   "about": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "about": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
    "orbit": "Elliptical Orbit",
    "pad": "43/4 (43R)",
    "site": "Plesetsk Cosmodrome, Russian Federation",
    "country": "RU",
    "countryName": "Russia",
-   "updatedAt": "2026-12-26T11:26:51Z",
+   "updatedAt": "2026-12-26T21:09:07Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
@@ -69,6 +69,11 @@
    "links": [],
    "updates": [
     {
+     "at": "2026-12-26T21:09:00Z",
+     "text": "Adjusted actual T-0 based on observed satellite orbit.",
+     "url": "https://x.com/planet4589/status/2136929890049916989"
+    },
+    {
      "at": "2026-12-26T11:26:00Z",
      "text": "Launch success.\r\nLaunch time is an approximation based on news report timing, TBC.",
      "url": "https://t.me/roscosmos_gk/21295"
@@ -104,7 +109,7 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "country": "CN",
    "countryName": "China",
-   "updatedAt": "2026-12-26T12:31:36Z",
+   "updatedAt": "2026-12-26T18:49:09Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
@@ -172,7 +177,7 @@
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:07:45Z",
+   "net": "2026-12-26T22:28:02Z",
    "precision": "SEC",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
@@ -188,7 +193,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T16:06:28Z",
+   "updatedAt": "2026-12-26T21:40:31Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -373,9 +378,20 @@
      "title": "SpaceX Starlink Group 15-21",
      "by": "The Space Devs",
      "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2fe5ce",
+     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b3033d8",
      "live": false,
-     "start": "2026-12-26T19:57:00Z",
+     "start": "2026-12-26T22:21:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YQo5e6UHRyY",
+     "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
+     "by": "Spaceflight Now",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/YQo5e6UHRyY/maxresdefault.jpg?v=6b2d76f2",
+     "live": false,
+     "start": "2026-12-26T21:58:00Z",
      "end": "",
      "lang": "en"
     },
@@ -386,7 +402,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HaXUmkEWoAAYvfv.jpg",
      "live": false,
-     "start": "2026-12-26T19:57:00Z",
+     "start": "2026-12-26T22:21:00Z",
      "end": "",
      "lang": "en"
     }
@@ -399,6 +415,21 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-26T21:35:00Z",
+     "text": "Now targeting Dec 26 at 22:28 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-26T20:16:00Z",
+     "text": "Now targeting Dec 26 at 22:13 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
+    {
+     "at": "2026-12-26T19:09:00Z",
+     "text": "Now targeting Dec 26 at 21:14 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
     {
      "at": "2026-12-26T14:09:00Z",
      "text": "Now targeting Dec 26 at 20:07 UTC",
@@ -452,21 +483,6 @@
     {
      "at": "2026-12-18T01:09:00Z",
      "text": "Now targeting Dec 20 at 20:45 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-10T14:59:00Z",
-     "text": "Now targeting Dec 19 at 16:35 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-07T20:19:00Z",
-     "text": "GO for launch on December 18.",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-11-02T00:36:00Z",
-     "text": "Delayed to November TBD.",
      "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
@@ -783,7 +799,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-25T06:57:23Z",
+   "updatedAt": "2026-12-26T19:46:15Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -955,17 +971,6 @@
      "lang": "en"
     },
     {
-     "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
-     "title": "GO! - SpaceX - Falcon 9 - USSF-494 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-     "by": "SPACE AFFAIRS",
-     "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/V8VS5QP2HAQ/maxresdefault.jpg?v=6b269c85",
-     "live": false,
-     "start": "2026-12-28T01:35:00Z",
-     "end": "",
-     "lang": "en"
-    },
-    {
      "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
      "title": "USSF-494 Mission",
      "by": "SpaceX",
@@ -1021,7 +1026,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-25T06:57:23Z",
+   "updatedAt": "2026-12-26T19:46:00Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -1209,17 +1214,6 @@
      "image": "https://i.ytimg.com/vi/MZD8P9Wz-BY/hqdefault.jpg?v=6b2d49d6",
      "live": false,
      "start": "2026-12-30T18:11:00Z",
-     "end": "",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
-     "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-     "by": "SPACE AFFAIRS",
-     "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/sS0NXLyR0k4/maxresdefault.jpg?v=6b193712",
-     "live": false,
-     "start": "2026-12-21T20:17:00Z",
      "end": "",
      "lang": "en"
     },
@@ -5532,7 +5526,7 @@
   },
   "a2987e9d-6996-4d39-a386-4de61b3f122d": {
    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "name": "Angara 1.2 | Kosmos 2622-2625?",
    "net": "2026-12-11T10:50:00Z",
    "precision": "MIN",
    "status": "Launch Successful",
@@ -5541,15 +5535,15 @@
    "provider": "Russian Space Forces",
    "providerId": 193,
    "rocket": "Angara 1.2",
-   "mission": "Kosmos (Unknown Payload)",
+   "mission": "Kosmos 2622-2625?",
    "missionType": "Government/Top Secret",
-   "about": "Classified satellite(s) for the Russian military.",
+   "about": "Note: Payload identities and Kosmos designation uncertain.\r\n\r\n4 classified satellites for the Russian military, presumably for optical reconnaissance purposes.",
    "orbit": "Sun-Synchronous Orbit",
    "pad": "35/1",
    "site": "Plesetsk Cosmodrome, Russian Federation",
    "country": "RU",
    "countryName": "Russia",
-   "updatedAt": "2026-12-12T17:55:02Z",
+   "updatedAt": "2026-12-26T21:07:25Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
