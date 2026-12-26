@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T10:13:41.046Z",
+ "updated": "2026-12-26T17:43:20.608Z",
  "articles": [
+  {
+   "id": 41566,
+   "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-26T16:07:23Z",
+   "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add…"
+  },
   {
    "id": 41565,
    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -1592,14 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T22:09:10Z",
    "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on…"
-  },
-  {
-   "id": 41106,
-   "title": "December 2026 Satellite Puzzler",
-   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-   "site": "NASA",
-   "at": "2026-12-08T22:08:54Z",
-   "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting."
   }
  ]
 }

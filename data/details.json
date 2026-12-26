@@ -1,26 +1,110 @@
 {
- "updated": "2026-12-26T10:13:41.046Z",
+ "updated": "2026-12-26T17:43:20.608Z",
  "items": {
+  "82949491-5117-4e7c-8d48-10304d2868ca": {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-26T05:30:00Z",
+   "precision": "HR",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Russian Space Forces",
+   "providerId": 193,
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "missionType": "Government/Top Secret",
+   "about": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "orbit": "Elliptical Orbit",
+   "pad": "43/4 (43R)",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-26T11:26:51Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
+    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
+    "credit": "Mil.ru",
+    "license": "CC BY 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
+   "yearCount": 9,
+   "worldYearCount": 304,
+   "customer": "",
+   "spec": {
+    "height": 46.3,
+    "diameter": 2.95,
+    "mass": 312,
+    "thrust": 4150,
+    "leo": 8200,
+    "gto": 3250,
+    "flights": 27,
+    "successes": 25
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-26T11:26:00Z",
+     "text": "Launch success.\r\nLaunch time is an approximation based on news report timing, TBC.",
+     "url": "https://t.me/roscosmos_gk/21295"
+    },
+    {
+     "at": "2026-12-23T14:23:00Z",
+     "text": "Reverted back to NET December due to lack of updates.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
+    },
+    {
+     "at": "2026-12-22T16:20:00Z",
+     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
+    }
+   ]
+  },
   "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "name": "Long March 4B | Unknown Payload",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
    "net": "2026-12-26T11:40:00Z",
-   "precision": "HR",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "China Aerospace Science and Technology Corporation",
    "providerId": 88,
    "rocket": "Long March 4B",
-   "mission": "Unknown Payload",
-   "missionType": "Unknown",
-   "about": "Details TBD.",
-   "orbit": "Unknown",
+   "mission": "Yaogan 56-04 to 09",
+   "missionType": "Government/Top Secret",
+   "about": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "orbit": "Low Earth Orbit",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "country": "CN",
    "countryName": "China",
-   "updatedAt": "2026-12-19T10:26:05Z",
+   "updatedAt": "2026-12-26T12:31:36Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
@@ -50,7 +134,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059",
    "yearCount": 67,
-   "worldYearCount": 304,
+   "worldYearCount": 305,
    "customer": "",
    "spec": {
     "height": 44.1,
@@ -59,8 +143,8 @@
     "thrust": 2961,
     "leo": 4200,
     "gto": 1500,
-    "flights": 61,
-    "successes": 60
+    "flights": 62,
+    "successes": 61
    },
    "boosters": [],
    "ships": [],
@@ -68,6 +152,11 @@
    "videos": [],
    "links": [],
    "updates": [
+    {
+     "at": "2026-12-26T12:31:00Z",
+     "text": "Launch success.",
+     "url": "https://m.weibo.cn/detail/5380469713804269"
+    },
     {
      "at": "2026-12-19T10:26:00Z",
      "text": "Refined launch window per new NOTAMs.",
@@ -83,7 +172,7 @@
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:00:00Z",
+   "net": "2026-12-26T20:07:45Z",
    "precision": "SEC",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
@@ -99,7 +188,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-25T20:56:31Z",
+   "updatedAt": "2026-12-26T16:06:28Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -129,7 +218,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
    "yearCount": 141,
-   "worldYearCount": 305,
+   "worldYearCount": 306,
    "customer": "SpaceX",
    "spec": {
     "height": 70,
@@ -284,9 +373,9 @@
      "title": "SpaceX Starlink Group 15-21",
      "by": "The Space Devs",
      "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2ed826",
+     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2fe5ce",
      "live": false,
-     "start": "2026-12-26T19:08:00Z",
+     "start": "2026-12-26T19:57:00Z",
      "end": "",
      "lang": "en"
     },
@@ -297,7 +386,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HaXUmkEWoAAYvfv.jpg",
      "live": false,
-     "start": "2026-12-26T19:08:00Z",
+     "start": "2026-12-26T19:57:00Z",
      "end": "",
      "lang": "en"
     }
@@ -310,6 +399,11 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-26T14:09:00Z",
+     "text": "Now targeting Dec 26 at 20:07 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
     {
      "at": "2026-12-25T20:46:00Z",
      "text": "Now targeting Dec 26 at 20:00 UTC",
@@ -374,11 +468,6 @@
      "at": "2026-11-02T00:36:00Z",
      "text": "Delayed to November TBD.",
      "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-10-28T19:26:00Z",
-     "text": "Now targeting Nov 06 at 02:21 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
   },
@@ -431,7 +520,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=36.631333,121.198361",
    "yearCount": 5,
-   "worldYearCount": 306,
+   "worldYearCount": 307,
    "customer": "",
    "spec": {
     "height": 32,
@@ -504,7 +593,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 26,
-   "worldYearCount": 307,
+   "worldYearCount": 308,
    "customer": "",
    "spec": {
     "height": 18,
@@ -598,7 +687,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.236,-52.775",
    "yearCount": 3,
-   "worldYearCount": 308,
+   "worldYearCount": 309,
    "customer": "European Space Agency, Italian Space Agency",
    "spec": {
     "height": 34.8,
@@ -724,7 +813,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
    "yearCount": 142,
-   "worldYearCount": 309,
+   "worldYearCount": 310,
    "customer": "United States Space Force",
    "spec": {
     "height": 70,
@@ -910,79 +999,6 @@
      "at": "2026-12-18T14:12:00Z",
      "text": "Added launch.",
      "url": "https://forum.nasaspaceflight.com/index.php?topic=66737.msg2849770#msg2849770"
-    }
-   ]
-  },
-  "82949491-5117-4e7c-8d48-10304d2868ca": {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "Russian Space Forces",
-   "providerId": 193,
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "missionType": "Government/Top Secret",
-   "about": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "orbit": "Elliptical Orbit",
-   "pad": "Unknown Pad",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-23T14:23:28Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "padImage": null,
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.925556,40.577778",
-   "yearCount": 9,
-   "worldYearCount": 310,
-   "customer": "",
-   "spec": {
-    "height": 46.3,
-    "diameter": 2.95,
-    "mass": 312,
-    "thrust": 4150,
-    "leo": 8200,
-    "gto": 3250,
-    "flights": 26,
-    "successes": 24
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-23T14:23:00Z",
-     "text": "Reverted back to NET December due to lack of updates.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
-    },
-    {
-     "at": "2026-12-22T16:20:00Z",
-     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
     }
    ]
   },
@@ -1769,7 +1785,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 1,
-   "worldYearCount": 17,
+   "worldYearCount": 16,
    "customer": "European Organisation for the Exploitation of Meteorological Satellites",
    "spec": {
     "height": 63,
@@ -2018,8 +2034,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 9,
-   "worldYearCount": 17,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -2097,8 +2113,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 9,
-   "worldYearCount": 17,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -2125,127 +2141,6 @@
      "at": "2026-06-05T09:39:00Z",
      "text": "Adding launch",
      "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/"
-    }
-   ]
-  },
-  "de3d5d91-f115-4a86-b923-203a91a08735": {
-   "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Axiom Space Mission 5",
-   "missionType": "Tourism",
-   "about": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-01-30T23:49:40Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192522.jpeg",
-    "name": "Crew Dragon at sunrise",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg",
-    "name": "F9 liftoff from SLC-40 (SES-24)",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 9,
-   "worldYearCount": 17,
-   "customer": "",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 658,
-    "successes": 657
-   },
-   "boosters": [
-    {
-     "serial": "Unknown F9",
-     "type": "Core",
-     "flight": null,
-     "reused": false,
-     "about": "Booster serial number unknown.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The Falcon 9 first stage will land back at the launch site after this flight.",
-      "place": "Landing Zone 40",
-      "code": "LZ-40",
-      "type": "RTLS",
-      "typeName": "Return to Launch Site"
-     }
-    }
-   ],
-   "ships": [
-    {
-     "serial": "Crew Dragon",
-     "about": "The specific spacecraft for this launch is currently unknown.",
-     "destination": "International Space Station",
-     "reusableStage": false,
-     "image": {
-      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg",
-      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305191923.jpeg",
-      "name": "Crew Dragon docking",
-      "credit": "NASA",
-      "license": "NASA Image and Media Guidelines"
-     },
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The Crew Dragon capsule will splash down in the Pacific Ocean.",
-      "place": "Pacific Ocean",
-      "code": "PAC",
-      "type": "PCL",
-      "typeName": "Parachute Landing"
-     },
-     "crew": []
-    }
-   ],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-01-30T23:49:00Z",
-     "text": "NET January 2027.",
-     "url": "https://www.nasa.gov/news-release/nasa-selects-axiom-space-for-fifth-private-mission-to-space-station/"
-    },
-    {
-     "at": "2023-09-20T07:26:58Z",
-     "text": "Adding launch NET late 2024",
-     "url": "https://europeanspaceflight.com/hungarian-astronaut-to-visit-iss-aboard-axiom-5-mission/"
     }
    ]
   },
@@ -2297,8 +2192,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 9,
-   "worldYearCount": 17,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "National Reconnaissance Office",
    "spec": {
     "height": 70,
@@ -2356,344 +2251,6 @@
     }
    ]
   },
-  "542a51bb-2351-48b9-98c5-9db130fb4c29": {
-   "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "SDA Tranche 2 Transport Layer C",
-   "missionType": "Government/Top Secret",
-   "about": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "orbit": "Polar Orbit",
-   "pad": "Unknown Pad",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-02-24T17:09:27Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "padImage": null,
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.458,-80.528",
-   "yearCount": 9,
-   "worldYearCount": 17,
-   "customer": "Space Development Agency",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 658,
-    "successes": 657
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-02-24T17:09:00Z",
-     "text": "NET January 2027.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=43418.msg2763127#msg2763127"
-    },
-    {
-     "at": "2025-04-10T05:36:00Z",
-     "text": "NET October 2026.",
-     "url": "https://sam.gov/opp/c15644ffce7e41b281972be4c4edb44b/view"
-    },
-    {
-     "at": "2023-10-31T20:10:06Z",
-     "text": "Adding launch",
-     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/"
-    }
-   ]
-  },
-  "5276b922-e440-466b-9b19-5851a2d67e75": {
-   "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "SDA Tranche 2 Transport Layer F",
-   "missionType": "Government/Top Secret",
-   "about": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "orbit": "Polar Orbit",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2025-04-10T05:43:50Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
-    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 9,
-   "worldYearCount": 17,
-   "customer": "Space Development Agency",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 658,
-    "successes": 657
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2025-04-10T05:43:00Z",
-     "text": "Added launch. (Launch contract is at https://www.ssc.spaceforce.mil/Portals/3/UPDATED%20COPY%20-%20SSC%20Awards%20NSSL%20Phase%203%20Lane%201%20TO.pdf)",
-     "url": "https://sam.gov/opp/c15644ffce7e41b281972be4c4edb44b/view"
-    }
-   ]
-  },
-  "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67": {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "M",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon Heavy",
-   "mission": "Griffin Mission One",
-   "missionType": "Lunar Exploration",
-   "about": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "orbit": "Lunar Orbit",
-   "pad": "Launch Complex 39A",
-   "site": "Kennedy Space Center, FL, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-12-07T06:01:51Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
-    "name": "[AUTO] Falcon Heavy - image",
-    "credit": "",
-    "license": ""
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/fh_liftoff_from_image_20240626200232.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/fh_liftoff_from_image_thumbnail_20240626200233.jpeg",
-    "name": "FH liftoff from LC-39A (GOES-U)",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
-    "name": "[AUTO] Falcon Heavy - image",
-    "credit": "",
-    "license": ""
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 9,
-   "worldYearCount": 17,
-   "customer": "Voyager Technologies",
-   "spec": {
-    "height": 70,
-    "diameter": 12.2,
-    "mass": 1400,
-    "thrust": 22819,
-    "leo": 63800,
-    "gto": 26700,
-    "flights": 14,
-    "successes": 14
-   },
-   "boosters": [
-    {
-     "serial": "Unknown FH",
-     "type": "Core",
-     "flight": null,
-     "reused": false,
-     "about": "Booster serial number unknown.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The center core will attempt to land on an ASDS after launch.",
-      "place": "Unknown",
-      "code": "N/A",
-      "type": "ASDS",
-      "typeName": "Autonomous Spaceport Drone Ship"
-     }
-    },
-    {
-     "serial": "Unknown FH",
-     "type": "Strap-On Booster",
-     "flight": null,
-     "reused": false,
-     "about": "Booster serial number unknown.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "the sidebooster will attempt to land at the launch site after launch.",
-      "place": "Unknown",
-      "code": "N/A",
-      "type": "RTLS",
-      "typeName": "Return to Launch Site"
-     }
-    },
-    {
-     "serial": "Unknown FH",
-     "type": "Strap-On Booster",
-     "flight": null,
-     "reused": false,
-     "about": "Booster serial number unknown.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "the sidebooster will attempt to land at the launch site after launch.",
-      "place": "Unknown",
-      "code": "N/A",
-      "type": "RTLS",
-      "typeName": "Return to Launch Site"
-     }
-    }
-   ],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-07T06:01:00Z",
-     "text": "Delayed to NET late January.",
-     "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
-    },
-    {
-     "at": "2026-11-09T18:22:00Z",
-     "text": "NET January 6.",
-     "url": "https://x.com/spaceflightnow/status/2119205220496605350"
-    },
-    {
-     "at": "2026-11-01T01:12:00Z",
-     "text": "Delayed to NET January.",
-     "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
-    },
-    {
-     "at": "2026-10-01T14:26:00Z",
-     "text": "NET December.",
-     "url": "https://www.youtube.com/watch?v=7ZiUbT1-djA"
-    },
-    {
-     "at": "2026-06-02T15:03:00Z",
-     "text": "NET November.",
-     "url": "https://x.com/voyagertech_/status/2061766038807588975"
-    },
-    {
-     "at": "2026-04-06T13:00:00Z",
-     "text": "NET H2 2026.",
-     "url": "https://triblive.com/business/astrobotics-latest-lunar-lander-on-track-for-2026-launch/"
-    },
-    {
-     "at": "2025-10-24T14:16:00Z",
-     "text": "NET July 2026",
-     "url": "https://www.astrobotic.com/griffin-1-mission-update/"
-    },
-    {
-     "at": "2025-10-17T01:24:00Z",
-     "text": "NET 2026.",
-     "url": "https://arstechnica.com/space/2025/09/lull-in-falcon-heavy-missions-opens-window-for-spacex-to-build-new-landing-pads/"
-    },
-    {
-     "at": "2025-02-06T06:00:00Z",
-     "text": "NET December.",
-     "url": "https://www.astrolab.space/flip-rover/"
-    },
-    {
-     "at": "2024-11-16T17:41:00Z",
-     "text": "NET November 2025.",
-     "url": "https://licensing.fcc.gov/cgi-bin/ws.exe/prod/ib/forms/reports/swr031b.hts?q_set=V_SITE_ANTENNA_FREQ.file_numberC/File+Number/%3D/SATLOA2024111400258&prepare=&column=V_SITE_ANTENNA_FREQ.file_numberC/F"
-    },
-    {
-     "at": "2024-07-18T06:53:53Z",
-     "text": "VIPER cancelled, but launch of the lander still scheduled for fall 2025",
-     "url": "https://www.nasa.gov/news-release/nasa-ends-viper-project-continues-moon-exploration/"
-    },
-    {
-     "at": "2024-05-24T02:12:00Z",
-     "text": "NET 2025.",
-     "url": "https://twitter.com/w_robinsonsmith/status/1793699585745191066"
-    },
-    {
-     "at": "2022-07-18T20:56:45Z",
-     "text": "Mission delayed due to NASA's request for additional lander tests",
-     "url": "https://www.nasa.gov/feature/nasa-replans-clps-delivery-of-viper-to-2024-to-reduce-risk"
-    }
-   ]
-  },
   "e59ff9a4-f72f-4841-8546-3c94346ecdba": {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
    "name": "SSLV | AayulSAT-1A & others",
@@ -2743,7 +2300,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=13.733,80.235",
    "yearCount": 1,
-   "worldYearCount": 17,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 34,
@@ -2815,8 +2372,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 9,
-   "worldYearCount": 17,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "SpaceX",
    "spec": {
     "height": 124.4,
@@ -2915,7 +2472,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=37.9386111,-75.4594162",
    "yearCount": 1,
-   "worldYearCount": 17,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 18.9,
@@ -2988,7 +2545,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=31.2509794,131.0821319",
    "yearCount": 1,
-   "worldYearCount": 18,
+   "worldYearCount": 17,
    "customer": "",
    "spec": {
     "height": 24.4,
@@ -3030,6 +2587,346 @@
      "at": "2024-07-13T03:23:18Z",
      "text": "NET February 2025.",
      "url": "https://vnexpress.net/ve-tinh-lotusat-1-cua-viet-nam-se-phong-len-quy-dao-thang-2-2025-4769403.html"
+    }
+   ]
+  },
+  "d1a3807e-f304-467c-a095-e08b86924347": {
+   "id": "d1a3807e-f304-467c-a095-e08b86924347",
+   "name": "Firefly Alpha Block 2 | QuickSounder",
+   "net": "2027-02-15T00:00:00Z",
+   "precision": "DAY",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Firefly Aerospace",
+   "providerId": 265,
+   "rocket": "Firefly Alpha Block 2",
+   "mission": "QuickSounder",
+   "missionType": "Earth Science",
+   "about": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit.",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Space Launch Complex 2W",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-09-11T21:29:13Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_20240605174156.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_thumbnail_20240605174157.jpeg",
+    "name": "Firefly Alpha liftoff (FLTA004)",
+    "credit": "Firefly Aerospace / Jack Beyer",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7920-1_image_20240922115616.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/delta_ii_7920-1_image_thumbnail_20240922115616.jpeg",
+    "name": "Delta II 7920-10 liftoff from SLC-2W (NROL-21)",
+    "credit": "USAF/Michael Stonecypher",
+    "license": "Department of Defense Image Use Policy"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_20240605174156.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_thumbnail_20240605174157.jpeg",
+    "name": "Firefly Alpha liftoff (FLTA004)",
+    "credit": "Firefly Aerospace / Jack Beyer",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=34.7556,-120.6224",
+   "yearCount": 1,
+   "worldYearCount": 18,
+   "customer": "National Oceanic and Atmospheric Administration",
+   "spec": {
+    "height": 31.6,
+    "diameter": 1.82,
+    "mass": 54,
+    "thrust": 736,
+    "leo": 1030,
+    "gto": null,
+    "flights": 0,
+    "successes": 0
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-09-11T21:29:00Z",
+     "text": "NET 15 February 2027.",
+     "url": "https://ntrs.nasa.gov/api/citations/20260007660/downloads/QA%20ATMS%20Calibration%20Data%20Book.pdf"
+    },
+    {
+     "at": "2025-10-23T13:40:00Z",
+     "text": "NET Q3 2026.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=61555.msg2727212#msg2727212"
+    },
+    {
+     "at": "2024-09-23T23:44:00Z",
+     "text": "Added launch.",
+     "url": "https://www.nasa.gov/news-release/nasa-selects-launch-provider-for-new-noaa-environmental-satellite/"
+    }
+   ]
+  },
+  "2cbdca30-7ede-47c3-bc09-61edc815dfb8": {
+   "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00Z",
+   "precision": "MIN",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "Mitsubishi Heavy Industries",
+   "providerId": 98,
+   "rocket": "H3-22",
+   "mission": "JSDF SDA satellite",
+   "missionType": "Government/Top Secret",
+   "about": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+   "orbit": "Geostationary Transfer Orbit",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "site": "Tanegashima Space Center, Japan",
+   "country": "JP",
+   "countryName": "Japan",
+   "updatedAt": "2026-12-22T02:04:28Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg",
+    "name": "H3-22 liftoff (VEP-4)",
+    "credit": "JAXA",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h-iib_304_lifto_image_20240325125154.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h-iib_304_lifto_image_thumbnail_20240325125154.jpeg",
+    "name": "H-IIB 304 liftoff from LP-2 (HTV-3)",
+    "credit": "JAXA",
+    "license": "JAXA Image Usage Policy"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg",
+    "name": "H3-22 liftoff (VEP-4)",
+    "credit": "JAXA",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=30.400938,130.97564",
+   "yearCount": 2,
+   "worldYearCount": 19,
+   "customer": "",
+   "spec": {
+    "height": 63,
+    "diameter": 5.27,
+    "mass": null,
+    "thrust": 7542,
+    "leo": null,
+    "gto": 5400,
+    "flights": 7,
+    "successes": 5
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-22T02:04:00Z",
+     "text": "GO for launch.",
+     "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"
+    },
+    {
+     "at": "2026-12-22T00:44:00Z",
+     "text": "Updated launch date.",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95431"
+    },
+    {
+     "at": "2026-12-21T22:37:00Z",
+     "text": "NET February.",
+     "url": "https://x.com/nhk_news/status/2135110573327372385"
+    },
+    {
+     "at": "2026-12-07T17:38:00Z",
+     "text": "NET Q1.",
+     "url": "https://www8.cao.go.jp/space/comittee/dai125/siryou1-3.pdf"
+    },
+    {
+     "at": "2026-09-20T00:35:00Z",
+     "text": "Added launch.",
+     "url": "https://www8.cao.go.jp/space/plan/plan2/kaitei_fy07/kaitei_fy0712.pdf"
+    }
+   ]
+  },
+  "0b85fcca-5252-48d7-9ccb-c10b1da9d183": {
+   "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+   "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Arianespace",
+   "providerId": 115,
+   "rocket": "Ariane 62",
+   "mission": "Galileo L15 (FOC FM28 & FM31)",
+   "missionType": "Navigation",
+   "about": "Payload consists of two satellites for Europe's Galileo navigation system.",
+   "orbit": "Medium Earth Orbit",
+   "pad": "Ariane Launch Area 4",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana",
+   "updatedAt": "2026-11-19T12:17:41Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "name": "Ariane 62 liftoff (Maiden Flight)",
+    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_20240310184036.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_thumbnail_20240310184037.jpeg",
+    "name": "ELA-4",
+    "credit": "ESA/CNES/Arianespace/Optique Vidéo du CSG - P. PIRON",
+    "license": "ESA Standard Licence"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "name": "Ariane 62 liftoff (Maiden Flight)",
+    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
+   "yearCount": 2,
+   "worldYearCount": 25,
+   "customer": "European Space Agency",
+   "spec": {
+    "height": 63,
+    "diameter": 5.4,
+    "mass": 530,
+    "thrust": 10370,
+    "leo": 10900,
+    "gto": 5100,
+    "flights": 6,
+    "successes": 6
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-11-19T12:17:00Z",
+     "text": "NET February.",
+     "url": "https://www.latribune.fr/article/defense-aerospatiale/spatial/55054710692498/ariane-6-arianespace-prevoit-de-lancer-six-fois-en-2026"
+    },
+    {
+     "at": "2025-12-10T18:28:00Z",
+     "text": "NET late 2026. (37:20 mark)",
+     "url": "https://www.youtube.com/watch?v=48GrRjD2vnY"
+    },
+    {
+     "at": "2022-01-08T08:50:01Z",
+     "text": "Adding the launch",
+     "url": "https://www.arianespace.com/press-release/arianespace-to-launch-eight-new-galileo-satellites/"
+    }
+   ]
+  },
+  "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2": {
+   "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
+   "name": "Falcon 9 Block 5 | SICRAL 3A",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "SICRAL 3A",
+   "missionType": "Communications",
+   "about": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirements.",
+   "orbit": "Geostationary Transfer Orbit",
+   "pad": "Unknown Pad",
+   "site": "Cape Canaveral SFS, FL, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-03-16T21:04:19Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "padImage": null,
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=28.458,-80.528",
+   "yearCount": 8,
+   "worldYearCount": 21,
+   "customer": "",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 658,
+    "successes": 657
+   },
+   "boosters": [
+    {
+     "serial": "Unknown F9",
+     "type": "Core",
+     "flight": null,
+     "reused": false,
+     "about": "Booster serial number unknown.",
+     "previous": "",
+     "landing": null
+    }
+   ],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-03-16T21:04:00Z",
+     "text": "Added launch.",
+     "url": "https://www.spaceintelreport.com/italian-defense-ministry-to-launch-two-sicral-3-military-satellites-on-spacex-falcon-9-rockets-in-2027/"
     }
    ]
   },
@@ -5769,8 +5666,8 @@
     "thrust": 2961,
     "leo": 4200,
     "gto": 1500,
-    "flights": 61,
-    "successes": 60
+    "flights": 62,
+    "successes": 61
    },
    "boosters": [],
    "ships": [],
@@ -5848,8 +5745,8 @@
     "thrust": 2961,
     "leo": 4200,
     "gto": 1500,
-    "flights": 61,
-    "successes": 60
+    "flights": 62,
+    "successes": 61
    },
    "boosters": [],
    "ships": [],
@@ -7096,7 +6993,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-25T14:36:31Z",
+   "updatedAt": "2026-12-26T14:32:24Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
