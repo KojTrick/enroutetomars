@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:47:58.885Z",
+ "updated": "2026-12-26T01:16:48.146Z",
  "items": {
   "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -83,8 +83,8 @@
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T19:18:00Z",
-   "precision": "MIN",
+   "net": "2026-12-26T20:00:00Z",
+   "precision": "SEC",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
    "outcome": "pending",
@@ -99,7 +99,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-25T06:50:18Z",
+   "updatedAt": "2026-12-25T20:56:31Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -284,7 +284,7 @@
      "title": "SpaceX Starlink Group 15-21",
      "by": "The Space Devs",
      "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2e1201",
+     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2ed826",
      "live": false,
      "start": "2026-12-26T19:08:00Z",
      "end": "",
@@ -310,6 +310,11 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-25T20:46:00Z",
+     "text": "Now targeting Dec 26 at 20:00 UTC",
+     "url": "https://www.spacex.com/launches/sl-15-21"
+    },
     {
      "at": "2026-12-24T03:37:00Z",
      "text": "Now targeting Dec 26 at 19:18 UTC",
@@ -373,11 +378,6 @@
     {
      "at": "2026-10-28T19:26:00Z",
      "text": "Now targeting Nov 06 at 02:21 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-10-27T19:38:00Z",
-     "text": "Now targeting Nov 05 at 02:35 UTC",
      "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
