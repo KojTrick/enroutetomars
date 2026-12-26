@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:16:48.146Z",
+ "updated": "2026-12-26T10:13:41.046Z",
  "year": 2026,
  "complete": true,
  "launches": [
@@ -750,6 +750,17 @@
    "country": "CN",
    "countryName": "China",
    "site": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "id": "f7478a55-a68d-4cf3-90e6-b5aa889eb141",
+   "name": "Minotaur I Lite | Mk 21-2B RV",
+   "net": "2026-10-09T07:43:00Z",
+   "outcome": "success",
+   "provider": "Northrop Grumman Space Systems",
+   "providerId": 257,
+   "country": "US",
+   "countryName": "United States of America",
+   "site": "Vandenberg SFB, CA, USA"
   },
   {
    "id": "e0741415-6c63-4236-9736-24a6c04485bc",

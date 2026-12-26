@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T01:16:48.146Z",
+ "updated": "2026-12-26T10:13:41.046Z",
  "articles": [
+  {
+   "id": 41565,
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "site": "NASA",
+   "at": "2026-12-26T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
   {
    "id": 41564,
    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -1592,14 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-08T22:08:54Z",
    "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting."
-  },
-  {
-   "id": 41104,
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "site": "NASA",
-   "at": "2026-12-08T21:00:31Z",
-   "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two…"
   }
  ]
 }
