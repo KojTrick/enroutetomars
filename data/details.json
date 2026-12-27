@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:30:46.079Z",
+ "updated": "2026-12-27T19:51:22.876Z",
  "items": {
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -417,24 +417,24 @@
   },
   "5aa3575e-f3ff-48ec-969f-e7e4c669f866": {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:45:00Z",
-   "precision": "HR",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net": "2026-12-27T13:56:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "Rocket Lab",
    "providerId": 147,
    "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
+   "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
    "missionType": "Earth Science",
-   "about": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "about": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
    "orbit": "Low Earth Orbit",
-   "pad": "Unknown Pad",
+   "pad": "Rocket Lab Launch Complex 1A",
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "country": "NZ",
    "countryName": "New Zealand",
-   "updatedAt": "2026-12-27T11:33:36Z",
+   "updatedAt": "2026-12-27T15:29:28Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -442,7 +442,13 @@
     "credit": "",
     "license": ""
    },
-   "padImage": null,
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron25202_image_20201120015105.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192700.jpeg",
+    "name": "Electron on LC-1A (Return to Sender)",
+    "credit": "Rocket Lab",
+    "license": "Rocket Lab Image Use Policy"
+   },
    "rocketImage": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -451,15 +457,15 @@
     "license": ""
    },
    "infographic": "",
-   "patch": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/the2520fast25_mission_patch_20261227152924.png",
    "live": false,
    "weather": null,
    "weatherNote": "",
    "failReason": "",
-   "mapUrl": "",
+   "mapUrl": "https://www.google.com/maps?q=-39.262833,177.864469",
    "yearCount": 26,
    "worldYearCount": 308,
-   "customer": "",
+   "customer": "BlackSky",
    "spec": {
     "height": 18,
     "diameter": 1.2,
@@ -467,8 +473,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 104,
-    "successes": 100
+    "flights": 105,
+    "successes": 101
    },
    "boosters": [],
    "ships": [],
@@ -476,6 +482,16 @@
    "videos": [],
    "links": [],
    "updates": [
+    {
+     "at": "2026-12-27T15:27:00Z",
+     "text": "Launch success.",
+     "url": "https://x.com/RocketLab/status/2137203489872994586"
+    },
+    {
+     "at": "2026-12-27T14:02:00Z",
+     "text": "Liftoff.",
+     "url": "https://www.youtube.com/watch?v=6S_DvDL4Vn4"
+    },
     {
      "at": "2026-12-27T11:33:00Z",
      "text": "New T-0.",
@@ -527,7 +543,7 @@
    "site": "Guiana Space Centre, French Guiana",
    "country": "GF",
    "countryName": "French Guiana",
-   "updatedAt": "2026-12-27T01:16:21Z",
+   "updatedAt": "2026-12-27T14:56:15Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
@@ -571,7 +587,78 @@
    },
    "boosters": [],
    "ships": [],
-   "timeline": [],
+   "timeline": [
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 144,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 269,
+     "name": "Stage 3 Separation",
+     "about": "Separation of the third stage from the second"
+    },
+    {
+     "t": 281,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 432,
+     "name": "Kick Stage Separation",
+     "about": "Separation of the kick stage from the previous stage"
+    },
+    {
+     "t": 2106,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 3970,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 4167,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 4374,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 4443,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6070,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6177,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6445,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 9826,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    }
+   ],
    "videos": [
     {
      "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
@@ -596,7 +683,13 @@
      "lang": "en"
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "url": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
+     "title": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
+     "by": ""
+    }
+   ],
    "updates": [
     {
      "at": "2026-12-23T15:39:00Z",
@@ -1564,8 +1657,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 104,
-    "successes": 100
+    "flights": 105,
+    "successes": 101
    },
    "boosters": [],
    "ships": [],
@@ -1644,7 +1737,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 1,
-   "worldYearCount": 16,
+   "worldYearCount": 13,
    "customer": "European Organisation for the Exploitation of Meteorological Satellites",
    "spec": {
     "height": 63,
@@ -1893,8 +1986,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 8,
-   "worldYearCount": 16,
+   "yearCount": 5,
+   "worldYearCount": 13,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -1972,8 +2065,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 8,
-   "worldYearCount": 16,
+   "yearCount": 5,
+   "worldYearCount": 13,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -2051,8 +2144,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 8,
-   "worldYearCount": 16,
+   "yearCount": 5,
+   "worldYearCount": 13,
    "customer": "National Reconnaissance Office",
    "spec": {
     "height": 70,
@@ -2159,7 +2252,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=13.733,80.235",
    "yearCount": 1,
-   "worldYearCount": 16,
+   "worldYearCount": 13,
    "customer": "",
    "spec": {
     "height": 34,
@@ -2231,8 +2324,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 8,
-   "worldYearCount": 16,
+   "yearCount": 5,
+   "worldYearCount": 13,
    "customer": "SpaceX",
    "spec": {
     "height": 124.4,
@@ -2331,7 +2424,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=37.9386111,-75.4594162",
    "yearCount": 1,
-   "worldYearCount": 16,
+   "worldYearCount": 13,
    "customer": "",
    "spec": {
     "height": 18.9,
@@ -2404,7 +2497,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=31.2509794,131.0821319",
    "yearCount": 1,
-   "worldYearCount": 17,
+   "worldYearCount": 14,
    "customer": "",
    "spec": {
     "height": 24.4,
@@ -2498,7 +2591,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.7556,-120.6224",
    "yearCount": 1,
-   "worldYearCount": 18,
+   "worldYearCount": 15,
    "customer": "National Oceanic and Atmospheric Administration",
    "spec": {
     "height": 31.6,
@@ -2582,7 +2675,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=30.400938,130.97564",
    "yearCount": 2,
-   "worldYearCount": 19,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 63,
@@ -2676,7 +2769,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 2,
-   "worldYearCount": 25,
+   "worldYearCount": 21,
    "customer": "European Space Agency",
    "spec": {
     "height": 63,
@@ -3379,8 +3472,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 104,
-    "successes": 100
+    "flights": 105,
+    "successes": 101
    },
    "boosters": [],
    "ships": [],
@@ -4868,8 +4961,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 104,
-    "successes": 100
+    "flights": 105,
+    "successes": 101
    },
    "boosters": [],
    "ships": [],
@@ -5098,8 +5191,8 @@
     "thrust": 162,
     "leo": 300,
     "gto": null,
-    "flights": 104,
-    "successes": 100
+    "flights": 105,
+    "successes": 101
    },
    "boosters": [],
    "ships": [],
@@ -7142,7 +7235,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T14:32:24Z",
+   "updatedAt": "2026-12-27T14:36:32Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
