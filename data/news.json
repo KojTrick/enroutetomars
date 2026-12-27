@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T21:58:49.695Z",
+ "updated": "2026-12-27T05:56:01.191Z",
  "articles": [
+  {
+   "id": 41567,
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "site": "NASA",
+   "at": "2026-12-27T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
   {
    "id": 41566,
    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
@@ -1592,14 +1600,6 @@
    "site": "NASASpaceflight",
    "at": "2026-12-08T22:30:22Z",
    "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…"
-  },
-  {
-   "id": 41105,
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "site": "NASA",
-   "at": "2026-12-08T22:09:10Z",
-   "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on…"
   }
  ]
 }

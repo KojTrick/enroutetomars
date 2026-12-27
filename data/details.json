@@ -1,95 +1,6 @@
 {
- "updated": "2026-12-26T21:58:49.695Z",
+ "updated": "2026-12-27T05:56:01.191Z",
  "items": {
-  "82949491-5117-4e7c-8d48-10304d2868ca": {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-   "net": "2026-12-26T03:30:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Russian Space Forces",
-   "providerId": 193,
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
-   "missionType": "Government/Top Secret",
-   "about": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "orbit": "Elliptical Orbit",
-   "pad": "43/4 (43R)",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-26T21:09:07Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
-    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
-    "credit": "Mil.ru",
-    "license": "CC BY 4.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "name": "Soyuz 2.1b on the pad",
-    "credit": "Roscosmos",
-    "license": "Roscosmos Image Use Policy"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
-   "yearCount": 9,
-   "worldYearCount": 304,
-   "customer": "",
-   "spec": {
-    "height": 46.3,
-    "diameter": 2.95,
-    "mass": 312,
-    "thrust": 4150,
-    "leo": 8200,
-    "gto": 3250,
-    "flights": 27,
-    "successes": 25
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-26T21:09:00Z",
-     "text": "Adjusted actual T-0 based on observed satellite orbit.",
-     "url": "https://x.com/planet4589/status/2136929890049916989"
-    },
-    {
-     "at": "2026-12-26T11:26:00Z",
-     "text": "Launch success.\r\nLaunch time is an approximation based on news report timing, TBC.",
-     "url": "https://t.me/roscosmos_gk/21295"
-    },
-    {
-     "at": "2026-12-23T14:23:00Z",
-     "text": "Reverted back to NET December due to lack of updates.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
-    },
-    {
-     "at": "2026-12-22T16:20:00Z",
-     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
-    }
-   ]
-  },
   "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Yaogan 56-04 to 09",
@@ -179,9 +90,9 @@
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-26T22:28:02Z",
    "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "SpaceX",
    "providerId": 121,
    "rocket": "Falcon 9 Block 5",
@@ -193,7 +104,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T21:40:31Z",
+   "updatedAt": "2026-12-26T23:58:59Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -232,8 +143,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -245,8 +156,8 @@
      "previous": "2026-12-07T15:50:00Z",
      "landing": {
       "attempt": true,
-      "success": null,
-      "about": "The Falcon 9 first stage B1095 will land on ASDS OCISLY after its 10th flight.",
+      "success": true,
+      "about": "The Falcon 9 first stage B1095 has landed on ASDS OCISLY after its 10th flight.",
       "place": "Of Course I Still Love You",
       "code": "OCISLY",
       "type": "ASDS",
@@ -377,11 +288,11 @@
      "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
      "title": "SpaceX Starlink Group 15-21",
      "by": "The Space Devs",
-     "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b3033d8",
+     "kind": "Unofficial Re-stream",
+     "image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg",
      "live": false,
-     "start": "2026-12-26T22:21:00Z",
-     "end": "",
+     "start": "2026-12-26T22:20:28Z",
+     "end": "2026-12-26T22:37:58Z",
      "lang": "en"
     },
     {
@@ -389,10 +300,10 @@
      "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
      "by": "Spaceflight Now",
      "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/YQo5e6UHRyY/maxresdefault.jpg?v=6b2d76f2",
+     "image": "https://i.ytimg.com/vi/YQo5e6UHRyY/maxresdefault.jpg",
      "live": false,
-     "start": "2026-12-26T21:58:00Z",
-     "end": "",
+     "start": "2026-12-26T21:57:32Z",
+     "end": "2026-12-26T22:46:04Z",
      "lang": "en"
     },
     {
@@ -402,8 +313,8 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HaXUmkEWoAAYvfv.jpg",
      "live": false,
-     "start": "2026-12-26T22:21:00Z",
-     "end": "",
+     "start": "2026-12-26T22:20:12Z",
+     "end": "2026-12-26T22:37:44Z",
      "lang": "en"
     }
    ],
@@ -415,6 +326,21 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-26T23:32:00Z",
+     "text": "Launch success.",
+     "url": "https://x.com/SpaceX/status/2136968018433642959"
+    },
+    {
+     "at": "2026-12-26T22:28:00Z",
+     "text": "Liftoff!",
+     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+    },
+    {
+     "at": "2026-12-26T22:22:00Z",
+     "text": "Official Webcast by The Space Devs has started",
+     "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
+    },
     {
      "at": "2026-12-26T21:35:00Z",
      "text": "Now targeting Dec 26 at 22:28 UTC",
@@ -469,36 +395,21 @@
      "at": "2026-12-20T16:54:00Z",
      "text": "Now targeting Dec 23 at 20:02 UTC",
      "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-20T02:00:00Z",
-     "text": "Now targeting Dec 20 at 20:59 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-20T01:55:00Z",
-     "text": "Now targeting Dec 20 at 20:59 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
-    },
-    {
-     "at": "2026-12-18T01:09:00Z",
-     "text": "Now targeting Dec 20 at 20:45 UTC",
-     "url": "https://www.spacex.com/launches/sl-15-21"
     }
    ]
   },
   "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "precision": "HR",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07",
+   "net": "2026-12-27T00:51:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
    "provider": "China Rocket Co. Ltd.",
    "providerId": 272,
    "rocket": "Smart Dragon 3",
-   "mission": "Geely Constellation Group 07?",
+   "mission": "Geely Constellation Group 07",
    "missionType": "Communications",
    "about": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
    "orbit": "Low Earth Orbit",
@@ -506,7 +417,7 @@
    "site": "Haiyang Oriental Spaceport",
    "country": "CN",
    "countryName": "China",
-   "updatedAt": "2026-12-22T05:14:11Z",
+   "updatedAt": "2026-12-27T01:44:43Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
@@ -545,15 +456,37 @@
     "thrust": null,
     "leo": null,
     "gto": null,
-    "flights": 12,
-    "successes": 12
+    "flights": 13,
+    "successes": 13
    },
    "boosters": [],
    "ships": [],
    "timeline": [],
-   "videos": [],
+   "videos": [
+    {
+     "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309",
+     "title": "微博直播",
+     "by": "Weibo",
+     "kind": "Unofficial Webcast",
+     "image": "",
+     "live": false,
+     "start": "",
+     "end": "",
+     "lang": "zn"
+    }
+   ],
    "links": [],
    "updates": [
+    {
+     "at": "2026-12-27T01:44:00Z",
+     "text": "Launch success.",
+     "url": "https://m.weibo.cn/detail/5380666139345942"
+    },
+    {
+     "at": "2026-12-27T00:56:00Z",
+     "text": "Liftoff.",
+     "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309"
+    },
     {
      "at": "2026-12-22T05:14:00Z",
      "text": "Tweaked launch window per NOTAMs. (see https://forum.nasaspaceflight.com/index.php?topic=66695.msg2850414#msg2850414 for identification of payload)",
@@ -673,7 +606,7 @@
    "site": "Guiana Space Centre, French Guiana",
    "country": "GF",
    "countryName": "French Guiana",
-   "updatedAt": "2026-12-23T15:41:27Z",
+   "updatedAt": "2026-12-27T01:16:21Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
@@ -719,6 +652,17 @@
    "ships": [],
    "timeline": [],
    "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
+     "by": "Avio SpA",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/bWJNVIyAQ1U/maxresdefault.jpg?v=6b22a5ae",
+     "live": false,
+     "start": "2026-12-28T09:17:00Z",
+     "end": "",
+     "lang": "en"
+    },
     {
      "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
      "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
@@ -799,7 +743,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T19:46:15Z",
+   "updatedAt": "2026-12-26T22:23:57Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -838,8 +782,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -963,7 +907,7 @@
      "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
      "title": "SpaceX USSF-494",
      "by": "The Space Devs",
-     "kind": "Official Webcast",
+     "kind": "Unofficial Re-stream",
      "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2d296e",
      "live": false,
      "start": "2026-12-28T01:36:00Z",
@@ -1026,7 +970,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T19:46:00Z",
+   "updatedAt": "2026-12-26T22:24:12Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -1065,8 +1009,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -1210,7 +1154,7 @@
      "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY",
      "title": "SpaceX Starlink Group 15-19",
      "by": "The Space Devs",
-     "kind": "Official Webcast",
+     "kind": "Unofficial Re-stream",
      "image": "https://i.ytimg.com/vi/MZD8P9Wz-BY/hqdefault.jpg?v=6b2d49d6",
      "live": false,
      "start": "2026-12-30T18:11:00Z",
@@ -2038,8 +1982,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [],
    "ships": [],
@@ -2117,8 +2061,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [],
    "ships": [],
@@ -2196,8 +2140,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -2898,8 +2842,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -2921,6 +2865,179 @@
      "at": "2026-03-16T21:04:00Z",
      "text": "Added launch.",
      "url": "https://www.spaceintelreport.com/italian-defense-ministry-to-launch-two-sicral-3-military-satellites-on-spacex-falcon-9-rockets-in-2027/"
+    }
+   ]
+  },
+  "22023c17-c196-4b56-bfd4-7fc5e9db84c0": {
+   "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
+   "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Transporter 19 (Dedicated SSO Rideshare)",
+   "missionType": "Dedicated Rideshare",
+   "about": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-09-30T06:39:42Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
+    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/spacex2520tran_mission_patch_20230102202140.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
+   "yearCount": 8,
+   "worldYearCount": 21,
+   "customer": "SpaceX",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 659,
+    "successes": 658
+   },
+   "boosters": [
+    {
+     "serial": "Unknown F9",
+     "type": "Core",
+     "flight": null,
+     "reused": false,
+     "about": "Booster serial number unknown.",
+     "previous": "",
+     "landing": null
+    }
+   ],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-09-30T06:39:00Z",
+     "text": "Added launch.",
+     "url": "https://rideshare.spacex.com"
+    }
+   ]
+  },
+  "82949491-5117-4e7c-8d48-10304d2868ca": {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+   "net": "2026-12-26T03:30:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Russian Space Forces",
+   "providerId": 193,
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
+   "missionType": "Government/Top Secret",
+   "about": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "orbit": "Elliptical Orbit",
+   "pad": "43/4 (43R)",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-26T21:09:07Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz25202.1b_image_20231221133123.png",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193046.png",
+    "name": "Soyuz 2.1b liftoff from 43/4 (Kosmos 2573)",
+    "credit": "Mil.ru",
+    "license": "CC BY 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "name": "Soyuz 2.1b on the pad",
+    "credit": "Roscosmos",
+    "license": "Roscosmos Image Use Policy"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=62.92883,40.457098",
+   "yearCount": 9,
+   "worldYearCount": 304,
+   "customer": "",
+   "spec": {
+    "height": 46.3,
+    "diameter": 2.95,
+    "mass": 312,
+    "thrust": 4150,
+    "leo": 8200,
+    "gto": 3250,
+    "flights": 27,
+    "successes": 25
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-26T21:09:00Z",
+     "text": "Adjusted actual T-0 based on observed satellite orbit.",
+     "url": "https://x.com/planet4589/status/2136929890049916989"
+    },
+    {
+     "at": "2026-12-26T11:26:00Z",
+     "text": "Launch success.\r\nLaunch time is an approximation based on news report timing, TBC.",
+     "url": "https://t.me/roscosmos_gk/21295"
+    },
+    {
+     "at": "2026-12-23T14:23:00Z",
+     "text": "Reverted back to NET December due to lack of updates.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2851326#msg2851326"
+    },
+    {
+     "at": "2026-12-22T16:20:00Z",
+     "text": "Added launch per NOTAMs; Payload identity highly uncertain and is based on launch drop zone locations, TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66795.msg2850905#msg2850905"
     }
    ]
   },
@@ -3895,8 +4012,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -4287,8 +4404,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -5035,8 +5152,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -5299,8 +5416,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -5681,85 +5798,6 @@
     }
    ]
   },
-  "269aaac7-1875-4fd8-88df-dadfdea16c50": {
-   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "name": "Long March 4B | Yaogan 56-22 to 27",
-   "net": "2026-12-09T23:27:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "providerId": 88,
-   "rocket": "Long March 4B",
-   "mission": "Yaogan 56-22 to 27",
-   "missionType": "Government/Top Secret",
-   "about": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "country": "CN",
-   "countryName": "China",
-   "updatedAt": "2026-12-11T12:08:11Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "name": "Long March 4B launching YG-43 Group 01",
-    "credit": "CASC",
-    "license": ""
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march_image_20230907133532.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192550.jpeg",
-    "name": "Long March 2D liftoff from Launch Area 4 (Yaogan 37 & Shiyan 22A/B)",
-    "credit": "Xinhua/Wang Jiangbo",
-    "license": ""
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "name": "Long March 4B launching YG-43 Group 01",
-    "credit": "CASC",
-    "license": ""
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059",
-   "yearCount": 61,
-   "worldYearCount": 288,
-   "customer": "",
-   "spec": {
-    "height": 44.1,
-    "diameter": 3.35,
-    "mass": 249,
-    "thrust": 2961,
-    "leo": 4200,
-    "gto": 1500,
-    "flights": 62,
-    "successes": 61
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-10T00:11:00Z",
-     "text": "Launch success.",
-     "url": "https://m.weibo.cn/detail/5374488583605141"
-    },
-    {
-     "at": "2026-12-04T13:18:00Z",
-     "text": "Added launch per NOTAMs; Payload and launch vehicle identities highly uncertain.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2846362#msg2846362"
-    }
-   ]
-  },
   "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -5818,8 +5856,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -6126,8 +6164,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -6404,8 +6442,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -6753,8 +6791,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -7026,8 +7064,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -7055,10 +7093,10 @@
      "destination": "ISS",
      "reusableStage": false,
      "image": {
-      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cygnus2520enhanced_image_20190207032513.jpeg",
-      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305194119.jpeg",
-      "name": "Cygnus Enhanced",
-      "credit": "",
+      "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cygnus_crs_ng-2_image_20261227034036.jpg",
+      "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cygnus_crs_ng-2_image_thumbnail_20261227034036.jpeg",
+      "name": "Cygnus CRS NG-25 (S.S. James “Jim” A. Lovell)",
+      "credit": "NASA",
       "license": ""
      },
      "landing": {
@@ -7390,8 +7428,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -7669,8 +7707,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -7932,8 +7970,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -8638,8 +8676,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -8931,8 +8969,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -9210,8 +9248,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -9498,8 +9536,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -9786,8 +9824,8 @@
     "thrust": 7607,
     "leo": 22800,
     "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "flights": 659,
+    "successes": 658
    },
    "boosters": [
     {
@@ -10041,337 +10079,82 @@
     }
    ]
   },
-  "3b430f81-0ff1-4d85-8a1a-cef0de326198": {
-   "id": "3b430f81-0ff1-4d85-8a1a-cef0de326198",
-   "name": "Falcon 9 Block 5 | Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-   "net": "2026-10-20T11:04:00Z",
-   "precision": "SEC",
+  "269aaac7-1875-4fd8-88df-dadfdea16c50": {
+   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "name": "Long March 4B | Yaogan 56-22 to 27",
+   "net": "2026-12-09T23:27:00Z",
+   "precision": "MIN",
    "status": "Launch Successful",
    "statusAbbrev": "Success",
    "outcome": "success",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-   "missionType": "Dedicated Rideshare",
-   "about": "Dedicated rideshare flight to a mid-inclination orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.\r\n\r\nThis launch also carries the second demonstration mission for SpaceX’s Project Starfall, which aims to mass-produce reentry capsules designed to autonomously transport valuable customer experiments and other payloads safely back from space to Earth, including for in-orbit manufacturing. \r\n\r\nStarfall is a cylindrical shaped capsule approximately 0.75 meters tall with a diameter of 3.1 meters, weighing approximately 2100 kilograms, and capable of carrying 1000 kilograms of payload. It is designed to be carried on Starship flights.",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "providerId": 88,
+   "rocket": "Long March 4B",
+   "mission": "Yaogan 56-22 to 27",
+   "missionType": "Government/Top Secret",
+   "about": "6 Chinese military “remote sensing” satellite of unknown purposes.",
    "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-10-24T02:22:27Z",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "country": "CN",
+   "countryName": "China",
+   "updatedAt": "2026-12-11T12:08:11Z",
    "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20251102082912.jpeg",
-    "name": "Falcon 9 liftoff from SLC-40 (Bandwagon-4)",
-    "credit": "SpaceX",
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+    "name": "Long March 4B launching YG-43 Group 01",
+    "credit": "CASC",
     "license": ""
    },
    "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg",
-    "name": "F9 liftoff from SLC-40 (SES-24)",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march_image_20230907133532.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192550.jpeg",
+    "name": "Long March 2D liftoff from Launch Area 4 (Yaogan 37 & Shiyan 22A/B)",
+    "credit": "Xinhua/Wang Jiangbo",
+    "license": ""
    },
    "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+    "name": "Long March 4B launching YG-43 Group 01",
+    "credit": "CASC",
+    "license": ""
    },
    "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/bandwagon25205_mission_patch_20261017042118.png",
+   "patch": "",
    "live": false,
-   "weather": 95,
-   "weatherNote": "Liftoff Winds",
+   "weather": null,
+   "weatherNote": "",
    "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 121,
-   "worldYearCount": 245,
-   "customer": "SpaceX",
+   "mapUrl": "https://www.google.com/maps?q=40.960482,100.298059",
+   "yearCount": 61,
+   "worldYearCount": 288,
+   "customer": "",
    "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 658,
-    "successes": 657
+    "height": 44.1,
+    "diameter": 3.35,
+    "mass": 249,
+    "thrust": 2961,
+    "leo": 4200,
+    "gto": 1500,
+    "flights": 62,
+    "successes": 61
    },
-   "boosters": [
-    {
-     "serial": "B1085",
-     "type": "Core",
-     "flight": 19,
-     "reused": true,
-     "about": "Booster used during the Crew-9 and Fram2 mission.",
-     "previous": "2026-08-11T15:58:26Z",
-     "landing": {
-      "attempt": true,
-      "success": true,
-      "about": "The Falcon 9 first stage B1085 has landed on ASDS ASOG after its 19th flight.",
-      "place": "A Shortfall of Gravitas",
-      "code": "ASOG",
-      "type": "ASDS",
-      "typeName": "Autonomous Spaceport Drone Ship"
-     }
-    }
-   ],
+   "boosters": [],
    "ships": [],
-   "timeline": [
-    {
-     "t": -2280,
-     "name": "GO for Prop Load",
-     "about": "Launch director verifies go for propellant load"
-    },
-    {
-     "t": -2100,
-     "name": "Prop Load",
-     "about": "Start of propelland loading"
-    },
-    {
-     "t": -2100,
-     "name": "Stage 1 LOX Load",
-     "about": "Start of liquid oxygen loading in the first stage"
-    },
-    {
-     "t": -960,
-     "name": "Stage 2 LOX Load",
-     "about": "Start of liquid oxygen loading in the second stage"
-    },
-    {
-     "t": -420,
-     "name": "Engine Chill",
-     "about": "Start of engine chilling"
-    },
-    {
-     "t": -60,
-     "name": "Startup",
-     "about": "The onboard computer takes control over the countdown and runs last checks"
-    },
-    {
-     "t": -60,
-     "name": "Tank Press",
-     "about": "Fuel tanks are pressurized to flight levels"
-    },
-    {
-     "t": -45,
-     "name": "GO for Launch",
-     "about": "Launch director verifies go for launch"
-    },
-    {
-     "t": -3,
-     "name": "Ignition",
-     "about": "Start of the engine ignition sequence"
-    },
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 69,
-     "name": "Max-Q",
-     "about": "Maximum dynamic pressure"
-    },
-    {
-     "t": 146,
-     "name": "MECO",
-     "about": "Cut-off of the main engine"
-    },
-    {
-     "t": 149,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 157,
-     "name": "SES-1",
-     "about": "First start of the second engine"
-    },
-    {
-     "t": 180,
-     "name": "Fairing Separation",
-     "about": "Separation of the payload fairing"
-    },
-    {
-     "t": 396,
-     "name": "Entry Burn Startup",
-     "about": "Start of the atmospheric entry burn"
-    },
-    {
-     "t": 423,
-     "name": "Entry Burn Shutdown",
-     "about": "End of the atmospheric entry burn"
-    },
-    {
-     "t": 497,
-     "name": "SECO-1",
-     "about": "First cut-off of the second engine"
-    },
-    {
-     "t": 513,
-     "name": "Stage 1 Landing Burn",
-     "about": "Start of the first stage landing burn"
-    },
-    {
-     "t": 538,
-     "name": "Stage 1 Landing",
-     "about": "Landing of the first stage"
-    },
-    {
-     "t": 3228,
-     "name": "SES-2",
-     "about": "Second start of the second engine"
-    },
-    {
-     "t": 3232,
-     "name": "SECO-2",
-     "about": "Second cut-off of the second engine"
-    },
-    {
-     "t": 3438,
-     "name": "Payload Deployment Sequence Start",
-     "about": "Start of the payload deployment sequence"
-    },
-    {
-     "t": 4170,
-     "name": "Payload Deployment Sequence End",
-     "about": "End of the payload deployment sequence."
-    },
-    {
-     "t": 10108,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    }
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=UJmcwHwxip0",
-     "title": "SpaceX Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-     "by": "The Space Devs",
-     "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/UJmcwHwxip0/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-10-20T12:36:51Z",
-     "end": "2026-10-20T13:57:50Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=WtuZaR5vryo",
-     "title": "Live: SpaceX Falcon 9 rocket launches Bandwagon-5 rideshare mission from Cape Canaveral",
-     "by": "Spaceflight Now",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/WtuZaR5vryo/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-10-20T09:59:43Z",
-     "end": "2026-10-20T12:52:38Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=8t6CQp9-bpk",
-     "title": "SpaceX Launches Falcon 9 with Bandwagon-5",
-     "by": "NASASpaceflight",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/8t6CQp9-bpk/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-10-20T10:06:23Z",
-     "end": "2026-10-20T11:38:36Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://x.com/i/broadcasts/1nxeLMddZlEJX",
-     "title": "Bandwagon-5 Mission",
-     "by": "SpaceX",
-     "kind": "Official Webcast",
-     "image": "https://pbs.twimg.com/media/HUhnl7NWoAAts9l.jpg",
-     "live": false,
-     "start": "2026-10-20T10:53:56Z",
-     "end": "2026-10-20T12:14:55Z",
-     "lang": "en"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.spacex.com/launches/bandwagon5",
-     "title": "SpaceX",
-     "by": "spacex.com"
-    }
-   ],
+   "timeline": [],
+   "videos": [],
+   "links": [],
    "updates": [
     {
-     "at": "2026-10-20T13:58:00Z",
+     "at": "2026-12-10T00:11:00Z",
      "text": "Launch success.",
-     "url": "https://x.com/SpaceX/status/2112543527481876848"
+     "url": "https://m.weibo.cn/detail/5374488583605141"
     },
     {
-     "at": "2026-10-20T11:04:00Z",
-     "text": "Liftoff.",
-     "url": "https://x.com/i/broadcasts/1nxeLMddZlEJX"
-    },
-    {
-     "at": "2026-10-20T10:51:00Z",
-     "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
-     "url": "https://www.youtube.com/watch?v=GxvZk5YHfR4"
-    },
-    {
-     "at": "2026-10-20T10:02:00Z",
-     "text": "Now targeting Oct 20 at 11:04 UTC",
-     "url": "https://www.spacex.com/launches/bandwagon5"
-    },
-    {
-     "at": "2026-10-19T23:34:00Z",
-     "text": "Launch time is to the second.",
-     "url": "https://celestrak.org/NORAD/elements/supplemental/"
-    },
-    {
-     "at": "2026-10-19T14:55:00Z",
-     "text": "Updated launch weather, 90% GO.",
-     "url": "https://45thweathersquadron.nebula.spaceforce.mil/assets/LaunchForecasts/Falcon%209%20Bandwagon-5%20L-1%20Forecast%20-%2020%20Oct%20Launch.pdf"
-    },
-    {
-     "at": "2026-10-19T10:08:00Z",
-     "text": "Updated launch weather, 85% GO.",
-     "url": "https://45thweathersquadron.nebula.spaceforce.mil/assets/LaunchForecasts/Falcon%209%20Bandwagon-5%20L-2%20Forecast%20-%2019%20Oct%20Launch.pdf"
-    },
-    {
-     "at": "2026-10-19T07:33:00Z",
-     "text": "Now targeting Oct 20 at 10:30 UTC",
-     "url": "https://www.spacex.com/launches/bandwagon5"
-    },
-    {
-     "at": "2026-10-17T17:51:00Z",
-     "text": "Updated launch weather, 55% GO.",
-     "url": "https://45thweathersquadron.nebula.spaceforce.mil/assets/LaunchForecasts/Falcon%209%20Bandwagon-5%20L-2%20Forecast%20-%2019%20Oct%20Launch.pdf"
-    },
-    {
-     "at": "2026-10-13T17:28:00Z",
-     "text": "GO for launch.",
-     "url": "https://www.spacex.com/launches/bandwagon5"
-    },
-    {
-     "at": "2026-10-13T12:48:00Z",
-     "text": "Tweaked launch window.",
-     "url": "https://compass.atfm.aero/public_svcdynamic/getfile?download=false&fileuuid=a2992fae-e80b-4e71-8514-ee22809cb062"
-    },
-    {
-     "at": "2026-10-13T00:46:00Z",
-     "text": "Added tentative launch time.",
-     "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
-    },
-    {
-     "at": "2026-10-12T23:59:00Z",
-     "text": "NET October 19.",
-     "url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82720503"
-    },
-    {
-     "at": "2026-08-20T21:15:00Z",
-     "text": "Added launch.",
-     "url": "https://www.portalsystems.space/news/portal-space-systems-signs-contract-with-spacex-for-falcon-9-launch"
+     "at": "2026-12-04T13:18:00Z",
+     "text": "Added launch per NOTAMs; Payload and launch vehicle identities highly uncertain.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=57867.msg2846362#msg2846362"
     }
    ]
   },
