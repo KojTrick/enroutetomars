@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-27T05:56:01.191Z",
+ "updated": "2026-12-27T13:30:46.079Z",
  "year": 2026,
  "complete": true,
  "launches": [
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-27T12:45:00Z",
+   "outcome": "pending",
+   "provider": "Rocket Lab",
+   "providerId": 147,
+   "country": "NZ",
+   "countryName": "New Zealand",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+  },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "name": "Smart Dragon 3 | Geely Constellation Group 07",

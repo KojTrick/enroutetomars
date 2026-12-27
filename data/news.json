@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:56:01.191Z",
+ "updated": "2026-12-27T13:30:46.079Z",
  "articles": [
   {
    "id": 41567,
@@ -272,6 +272,14 @@
    "site": "European Spaceflight",
    "at": "2026-12-22T06:00:50Z",
    "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite…"
+  },
+  {
+   "id": 41568,
+   "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
+   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
+   "site": "European Spaceflight",
+   "at": "2026-12-22T06:00:46Z",
+   "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A…"
   },
   {
    "id": 41532,
@@ -1592,14 +1600,6 @@
    "site": "SpacePolicyOnline.com",
    "at": "2026-12-08T23:12:05Z",
    "summary": "The bipartisan leadership of the House Appropriations Committee introduced a Continuing Resolution today to keep the government funded through March 19, 2027. The…"
-  },
-  {
-   "id": 41107,
-   "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-   "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-   "site": "NASASpaceflight",
-   "at": "2026-12-08T22:30:22Z",
-   "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…"
   }
  ]
 }
