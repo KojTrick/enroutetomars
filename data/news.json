@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T19:51:22.876Z",
+ "updated": "2026-12-28T01:17:30.376Z",
  "articles": [
+  {
+   "id": 41570,
+   "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-27T21:16:14Z",
+   "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked…"
+  },
+  {
+   "id": 41571,
+   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-27T20:55:45Z",
+   "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to…"
+  },
   {
    "id": 41569,
    "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
@@ -1584,22 +1600,6 @@
    "site": "SpacePolicyOnline.com",
    "at": "2026-12-09T04:31:48Z",
    "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the…"
-  },
-  {
-   "id": 41110,
-   "title": "HASC Releases Final FY2027 NDAA",
-   "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
-   "site": "SpacePolicyOnline.com",
-   "at": "2026-12-09T02:42:43Z",
-   "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other…"
-  },
-  {
-   "id": 41109,
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "site": "NASA",
-   "at": "2026-12-09T02:03:37Z",
-   "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed…"
   }
  ]
 }
