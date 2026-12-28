@@ -1,8 +1,19 @@
 {
- "updated": "2026-12-28T01:17:30.376Z",
+ "updated": "2026-12-28T11:45:20.910Z",
  "year": 2026,
  "complete": true,
  "launches": [
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "outcome": "success",
+   "provider": "Avio S.p.A",
+   "providerId": 159,
+   "country": "GF",
+   "countryName": "French Guiana",
+   "site": "Guiana Space Centre, French Guiana"
+  },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",

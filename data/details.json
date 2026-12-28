@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:17:30.376Z",
+ "updated": "2026-12-28T11:45:20.910Z",
  "items": {
   "5aa3575e-f3ff-48ec-969f-e7e4c669f866": {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -115,9 +115,9 @@
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "status": "Payload Deployed",
+   "statusAbbrev": "Deployed",
+   "outcome": "success",
    "provider": "Avio S.p.A",
    "providerId": 159,
    "rocket": "Vega-C",
@@ -129,7 +129,7 @@
    "site": "Guiana Space Centre, French Guiana",
    "country": "GF",
    "countryName": "French Guiana",
-   "updatedAt": "2026-12-27T14:56:15Z",
+   "updatedAt": "2026-12-28T11:33:28Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
@@ -153,7 +153,7 @@
    },
    "infographic": "",
    "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
-   "live": false,
+   "live": true,
    "weather": null,
    "weatherNote": "",
    "failReason": "",
@@ -168,7 +168,7 @@
     "thrust": 2974,
     "leo": 3300,
     "gto": null,
-    "flights": 8,
+    "flights": 9,
     "successes": 7
    },
    "boosters": [],
@@ -180,9 +180,14 @@
      "about": "First upwards movement of the rocket"
     },
     {
-     "t": 144,
+     "t": 143,
      "name": "Stage 2 Separation",
      "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 144,
+     "name": "SES",
+     "about": "Start of the second engine"
     },
     {
      "t": 269,
@@ -190,7 +195,12 @@
      "about": "Separation of the third stage from the second"
     },
     {
-     "t": 281,
+     "t": 275,
+     "name": "Stage 3 Ignition",
+     "about": "Third stage engine ignites."
+    },
+    {
+     "t": 280,
      "name": "Fairing Separation",
      "about": "Separation of the payload fairing"
     },
@@ -205,44 +215,64 @@
      "about": "Start of the kick stage engine"
     },
     {
-     "t": 3970,
+     "t": 2349,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 3971,
      "name": "Kick Stage Ignition",
      "about": "Start of the kick stage engine"
     },
     {
-     "t": 4167,
+     "t": 4059,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 4168,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 4374,
+     "t": 4375,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 4443,
+     "t": 4444,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 6070,
+     "t": 6071,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 6177,
+     "t": 6178,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 6445,
+     "t": 6370,
+     "name": "Dispenser Separation",
+     "about": "Separation of parts of the dispenser(s) that stack some of the payload above others (e.g. SYLDA, VESPA)."
+    },
+    {
+     "t": 6446,
      "name": "Payload Separation",
      "about": "Final deployment of the payload from the rocket"
     },
     {
-     "t": 9826,
+     "t": 9827,
      "name": "Kick Stage Ignition",
      "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 9958,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
     }
    ],
    "videos": [
@@ -252,8 +282,8 @@
      "by": "Avio SpA",
      "kind": "Official Webcast",
      "image": "https://i.ytimg.com/vi/bWJNVIyAQ1U/maxresdefault.jpg?v=6b22a5ae",
-     "live": false,
-     "start": "2026-12-28T09:17:00Z",
+     "live": true,
+     "start": "2026-12-28T09:22:26Z",
      "end": "",
      "lang": "en"
     },
@@ -263,8 +293,8 @@
      "by": "European Space Agency, ESA",
      "kind": "Official Webcast",
      "image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg?v=6b2274a6",
-     "live": false,
-     "start": "2026-12-28T09:25:00Z",
+     "live": true,
+     "start": "2026-12-28T09:23:33Z",
      "end": "",
      "lang": "en"
     }
@@ -277,6 +307,21 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-28T11:33:00Z",
+     "text": "All 6 satellites have separated.",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "at": "2026-12-28T09:44:00Z",
+     "text": "Liftoff!",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "at": "2026-12-28T09:24:00Z",
+     "text": "Official Webcast by Avio SpA has started",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
     {
      "at": "2026-12-23T15:39:00Z",
      "text": "Rescheduled for December 28.",
@@ -343,7 +388,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-26T22:23:57Z",
+   "updatedAt": "2026-12-28T01:20:16Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -508,9 +553,9 @@
      "title": "SpaceX USSF-494",
      "by": "The Space Devs",
      "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2d296e",
+     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2e1359",
      "live": false,
-     "start": "2026-12-28T01:36:00Z",
+     "start": "2026-12-30T01:08:00Z",
      "end": "",
      "lang": "en"
     },
@@ -6112,84 +6157,6 @@
     }
    ]
   },
-  "a2987e9d-6996-4d39-a386-4de61b3f122d": {
-   "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-   "name": "Angara 1.2 | Kosmos 2622-2625?",
-   "net": "2026-12-11T10:50:00Z",
-   "precision": "MIN",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Russian Space Forces",
-   "providerId": 193,
-   "rocket": "Angara 1.2",
-   "mission": "Kosmos 2622-2625?",
-   "missionType": "Government/Top Secret",
-   "about": "Note: Payload identities and Kosmos designation uncertain.\r\n\r\n4 classified satellites for the Russian military, presumably for optical reconnaissance purposes.",
-   "orbit": "Sun-Synchronous Orbit",
-   "pad": "35/1",
-   "site": "Plesetsk Cosmodrome, Russian Federation",
-   "country": "RU",
-   "countryName": "Russia",
-   "updatedAt": "2026-12-26T21:07:25Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
-    "name": "Angara 1.2 - Kosmos 2555 Liftoff",
-    "credit": "Russian Ministry of Defense",
-    "license": ""
-   },
-   "padImage": null,
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
-    "name": "Angara 1.2 - Kosmos 2555 Liftoff",
-    "credit": "Russian Ministry of Defense",
-    "license": ""
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=62.927319,40.574897",
-   "yearCount": 8,
-   "worldYearCount": 290,
-   "customer": "",
-   "spec": {
-    "height": 41.5,
-    "diameter": 2.9,
-    "mass": 171,
-    "thrust": 1920,
-    "leo": 3700,
-    "gto": null,
-    "flights": 8,
-    "successes": 8
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-12T17:54:00Z",
-     "text": "Adjusted approximate T-0 based on actual orbit parameters.",
-     "url": "https://x.com/orbitalfocus/status/2131805156614561907"
-    },
-    {
-     "at": "2026-12-11T15:59:00Z",
-     "text": "Launch success. Launch time is an approximation based on news release timing, TBC.",
-     "url": "https://ria.ru/20261211/raketa-2137825751.html"
-    },
-    {
-     "at": "2026-12-10T13:09:00Z",
-     "text": "Added launch per NOTAMs and marine navigation warnings; Payload identities uncertain.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66693.msg2847901#msg2847901"
-    }
-   ]
-  },
   "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -10468,6 +10435,84 @@
      "at": "2026-10-21T21:01:00Z",
      "text": "Now targeting Oct 21 at 23:22 UTC",
      "url": "https://www.spacex.com/launches/sl-15-15"
+    }
+   ]
+  },
+  "a2987e9d-6996-4d39-a386-4de61b3f122d": {
+   "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+   "name": "Angara 1.2 | Kosmos 2622-2625?",
+   "net": "2026-12-11T10:50:00Z",
+   "precision": "MIN",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Russian Space Forces",
+   "providerId": 193,
+   "rocket": "Angara 1.2",
+   "mission": "Kosmos 2622-2625?",
+   "missionType": "Government/Top Secret",
+   "about": "Note: Payload identities and Kosmos designation uncertain.\r\n\r\n4 classified satellites for the Russian military, presumably for optical reconnaissance purposes.",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "35/1",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "country": "RU",
+   "countryName": "Russia",
+   "updatedAt": "2026-12-26T21:07:25Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
+    "name": "Angara 1.2 - Kosmos 2555 Liftoff",
+    "credit": "Russian Ministry of Defense",
+    "license": ""
+   },
+   "padImage": null,
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
+    "name": "Angara 1.2 - Kosmos 2555 Liftoff",
+    "credit": "Russian Ministry of Defense",
+    "license": ""
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=62.927319,40.574897",
+   "yearCount": 8,
+   "worldYearCount": 290,
+   "customer": "",
+   "spec": {
+    "height": 41.5,
+    "diameter": 2.9,
+    "mass": 171,
+    "thrust": 1920,
+    "leo": 3700,
+    "gto": null,
+    "flights": 8,
+    "successes": 8
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-12T17:54:00Z",
+     "text": "Adjusted approximate T-0 based on actual orbit parameters.",
+     "url": "https://x.com/orbitalfocus/status/2131805156614561907"
+    },
+    {
+     "at": "2026-12-11T15:59:00Z",
+     "text": "Launch success. Launch time is an approximation based on news release timing, TBC.",
+     "url": "https://ria.ru/20261211/raketa-2137825751.html"
+    },
+    {
+     "at": "2026-12-10T13:09:00Z",
+     "text": "Added launch per NOTAMs and marine navigation warnings; Payload identities uncertain.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66693.msg2847901#msg2847901"
     }
    ]
   },

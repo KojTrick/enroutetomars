@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-28T01:17:30.376Z",
+ "updated": "2026-12-28T11:45:20.910Z",
  "articles": [
+  {
+   "id": 41575,
+   "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+   "site": "European Spaceflight",
+   "at": "2026-12-28T06:30:54Z",
+   "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a…"
+  },
+  {
+   "id": 41574,
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "site": "NASA",
+   "at": "2026-12-28T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41573,
+   "title": "Counting Down to 2027: Four",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "site": "NASA",
+   "at": "2026-12-28T05:01:00Z",
+   "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border."
+  },
+  {
+   "id": 41572,
+   "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-28T04:44:00Z",
+   "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…"
+  },
   {
    "id": 41570,
    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1568,38 +1600,6 @@
    "site": "SpaceNews",
    "at": "2026-12-09T14:00:00Z",
    "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all…"
-  },
-  {
-   "id": 41114,
-   "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
-   "site": "European Spaceflight",
-   "at": "2026-12-09T07:16:54Z",
-   "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial…"
-  },
-  {
-   "id": 41113,
-   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "site": "NASA",
-   "at": "2026-12-09T05:05:00Z",
-   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
-  },
-  {
-   "id": 41112,
-   "title": "Hunting for Hidden Fires in the Amazon",
-   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-   "site": "NASA",
-   "at": "2026-12-09T05:01:00Z",
-   "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot."
-  },
-  {
-   "id": 41111,
-   "title": "House and Senate Committees Release New NASA Authorization Bill",
-   "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
-   "site": "SpacePolicyOnline.com",
-   "at": "2026-12-09T04:31:48Z",
-   "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the…"
   }
  ]
 }

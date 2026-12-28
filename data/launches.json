@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:17:30.376Z",
+ "updated": "2026-12-28T11:45:20.910Z",
  "launches": [
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -26,9 +26,9 @@
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
+   "status": "Payload Deployed",
+   "statusAbbrev": "Deployed",
+   "outcome": "success",
    "provider": "Avio S.p.A",
    "providerId": 159,
    "rocket": "Vega-C",
