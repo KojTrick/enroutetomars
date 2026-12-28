@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T11:45:20.910Z",
+ "updated": "2026-12-28T22:37:07.548Z",
  "articles": [
+  {
+   "id": 41612,
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "site": "NASA",
+   "at": "2026-12-28T20:58:44Z",
+   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe…"
+  },
+  {
+   "id": 41579,
+   "title": "Avio’s Vega C launches all-Italian radar constellation",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-28T16:38:40Z",
+   "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…"
+  },
+  {
+   "id": 41578,
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "site": "NASA",
+   "at": "2026-12-28T15:25:51Z",
+   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility."
+  },
+  {
+   "id": 41577,
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "site": "NASA",
+   "at": "2026-12-28T15:13:01Z",
+   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its…"
+  },
+  {
+   "id": 41576,
+   "title": "Avio Completes Third and Final Vega C Mission of 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "site": "European Spaceflight",
+   "at": "2026-12-28T15:02:43Z",
+   "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s…"
+  },
   {
    "id": 41575,
    "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
@@ -1560,46 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-09T17:29:13Z",
    "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference…"
-  },
-  {
-   "id": 41121,
-   "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-   "site": "NASA",
-   "at": "2026-12-09T17:28:00Z",
-   "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used…"
-  },
-  {
-   "id": 41144,
-   "title": "Latest updates: BepiColombo's arrival at Mercury",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "site": "ESA",
-   "at": "2026-12-09T17:00:00Z",
-   "summary": "From the ESA Blogs."
-  },
-  {
-   "id": 41117,
-   "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-   "site": "NASA",
-   "at": "2026-12-09T15:37:07Z",
-   "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica."
-  },
-  {
-   "id": 41116,
-   "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-   "site": "Spaceflight Now",
-   "at": "2026-12-09T14:03:21Z",
-   "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station."
-  },
-  {
-   "id": 41115,
-   "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-   "site": "SpaceNews",
-   "at": "2026-12-09T14:00:00Z",
-   "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all…"
   }
  ]
 }

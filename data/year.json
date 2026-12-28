@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:45:20.910Z",
+ "updated": "2026-12-28T22:37:07.548Z",
  "year": 2026,
  "complete": true,
  "launches": [
@@ -61,7 +61,7 @@
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-   "net": "2026-12-26T03:30:00Z",
+   "net": "2026-12-26T03:06:00Z",
    "outcome": "success",
    "provider": "Russian Space Forces",
    "providerId": 193,
