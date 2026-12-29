@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:07.548Z",
+ "updated": "2026-12-29T07:19:08.632Z",
  "records": {
   "spacex": {
    "success": 745,
@@ -20,7 +20,7 @@
   "rocketlab": {
    "success": 101,
    "failure": 4,
-   "pending": 58,
+   "pending": 61,
    "landings": 7,
    "landingAttempts": 9,
    "streak": 64
@@ -44,7 +44,7 @@
   "avio": {
    "success": 3,
    "failure": 0,
-   "pending": 23,
+   "pending": 24,
    "landings": 0,
    "landingAttempts": 0,
    "streak": 3
@@ -52,7 +52,7 @@
   "firefly": {
    "success": 4,
    "failure": 3,
-   "pending": 7,
+   "pending": 12,
    "landings": 0,
    "landingAttempts": 0,
    "streak": 1
@@ -60,7 +60,7 @@
   "relativity": {
    "success": 0,
    "failure": 1,
-   "pending": 4,
+   "pending": 5,
    "landings": 0,
    "landingAttempts": 0,
    "streak": 0

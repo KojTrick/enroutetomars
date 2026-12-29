@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-28T22:37:07.548Z",
+ "updated": "2026-12-29T07:19:08.632Z",
  "articles": [
+  {
+   "id": 41614,
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "site": "NASA",
+   "at": "2026-12-29T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41613,
+   "title": "Counting Down to 2027: Three",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "site": "NASA",
+   "at": "2026-12-29T05:00:00Z",
+   "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015."
+  },
   {
    "id": 41612,
    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -1584,22 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-09T17:30:08Z",
    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and…"
-  },
-  {
-   "id": 41119,
-   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "site": "NASA",
-   "at": "2026-12-09T17:30:08Z",
-   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and…"
-  },
-  {
-   "id": 41120,
-   "title": "NASA’s Europa Clipper Captures Crescent Earth",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-   "site": "NASA",
-   "at": "2026-12-09T17:29:13Z",
-   "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference…"
   }
  ]
 }

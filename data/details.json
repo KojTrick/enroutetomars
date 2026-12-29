@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:07.548Z",
+ "updated": "2026-12-29T07:19:08.632Z",
  "items": {
   "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -20,7 +20,7 @@
    "site": "Guiana Space Centre, French Guiana",
    "country": "GF",
    "countryName": "French Guiana",
-   "updatedAt": "2026-12-28T16:46:13Z",
+   "updatedAt": "2026-12-29T01:27:41Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
@@ -5305,13 +5305,13 @@
    "rocket": "Electron",
    "mission": "Blizzard",
    "missionType": "Government/Top Secret",
-   "about": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "about": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program. This launch was the first HASTE launch conducted for the U.S. Space Force’s Space Systems Command’s System Delta 80's Rocket Systems Launch Program (RSLP) in support of missile defense.",
    "orbit": "Suborbital",
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "site": "Wallops Flight Facility, Virginia, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-18T17:20:49Z",
+   "updatedAt": "2026-12-29T01:17:34Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",

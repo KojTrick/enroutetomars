@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:07.548Z",
+ "updated": "2026-12-29T07:19:08.632Z",
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -1762,6 +1762,26 @@
    "countryName": "United States of America"
   },
   {
+   "id": "9c377972-9088-401f-bd63-c324c6941981",
+   "name": "PSLV | TRISHNA",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Indian Space Research Organization",
+   "providerId": 31,
+   "rocket": "PSLV",
+   "mission": "TRISHNA",
+   "missionType": "Earth Science",
+   "about": "TRISHNA (Thermal infraRed Imaging Satellite for High-resolution Natural resource Assessment) is a joint Earth observation mission by the French Space Agency CNES and Indian Space Research Organization (ISRO). TRISHNA's observations will enhance our understanding of the water cycle and improve management of the planet’s precious water resources, to better define the impacts of climate change, especially at local level",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "site": "Satish Dhawan Space Centre, India",
+   "country": "IN",
+   "countryName": "India"
+  },
+  {
    "id": "37908d2e-fb37-4cb1-80ca-35f1ca949b76",
    "name": "Falcon 9 Block 5 | Exolaunch Exo-1",
    "net": "2027-12-31T00:00:00Z",
@@ -1980,26 +2000,6 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America"
-  },
-  {
-   "id": "b40ee62a-db10-4eb0-bb00-2cfbf6d2a3eb",
-   "name": "Maia | Demo Flight",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "H2",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "MaiaSpace",
-   "providerId": 1103,
-   "rocket": "Maia",
-   "mission": "Demo Flight",
-   "missionType": "Test Flight",
-   "about": "First launch of MaiaSpace’s Maia launch vehicle",
-   "orbit": "Low Earth Orbit",
-   "pad": "Soyuz Launch Complex",
-   "site": "Guiana Space Centre, French Guiana",
-   "country": "GF",
-   "countryName": "French Guiana"
   }
  ]
 }
