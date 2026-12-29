@@ -1,275 +1,11 @@
 {
- "updated": "2026-12-29T07:19:08.632Z",
+ "updated": "2026-12-29T17:22:13.257Z",
  "items": {
-  "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-28T09:44:25Z",
-   "precision": "SEC",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Avio S.p.A",
-   "providerId": 159,
-   "rocket": "Vega-C",
-   "mission": "IRIDE 1",
-   "missionType": "Earth Science",
-   "about": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "country": "GF",
-   "countryName": "French Guiana",
-   "updatedAt": "2026-12-29T01:27:41Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
-    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_20240310185520.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_thumbnail_20240310185520.jpeg",
-    "name": "Ensemble de lancement Vega",
-    "credit": "Camille Gévaudan",
-    "license": "CC BY-SA 4.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
-    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
-   },
-   "infographic": "",
-   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=5.236,-52.775",
-   "yearCount": 3,
-   "worldYearCount": 309,
-   "customer": "European Space Agency, Italian Space Agency",
-   "spec": {
-    "height": 34.8,
-    "diameter": 3,
-    "mass": 210,
-    "thrust": 2974,
-    "leo": 3300,
-    "gto": null,
-    "flights": 9,
-    "successes": 8
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 143,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 144,
-     "name": "SES",
-     "about": "Start of the second engine"
-    },
-    {
-     "t": 269,
-     "name": "Stage 3 Separation",
-     "about": "Separation of the third stage from the second"
-    },
-    {
-     "t": 275,
-     "name": "Stage 3 Ignition",
-     "about": "Third stage engine ignites."
-    },
-    {
-     "t": 280,
-     "name": "Fairing Separation",
-     "about": "Separation of the payload fairing"
-    },
-    {
-     "t": 432,
-     "name": "Kick Stage Separation",
-     "about": "Separation of the kick stage from the previous stage"
-    },
-    {
-     "t": 2106,
-     "name": "Kick Stage Ignition",
-     "about": "Start of the kick stage engine"
-    },
-    {
-     "t": 2349,
-     "name": "Kick Stage Cut-off",
-     "about": "Cut-off of the kick stage engine"
-    },
-    {
-     "t": 3971,
-     "name": "Kick Stage Ignition",
-     "about": "Start of the kick stage engine"
-    },
-    {
-     "t": 4059,
-     "name": "Kick Stage Cut-off",
-     "about": "Cut-off of the kick stage engine"
-    },
-    {
-     "t": 4168,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 4375,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 4444,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 6071,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 6178,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 6370,
-     "name": "Dispenser Separation",
-     "about": "Separation of parts of the dispenser(s) that stack some of the payload above others (e.g. SYLDA, VESPA)."
-    },
-    {
-     "t": 6446,
-     "name": "Payload Separation",
-     "about": "Final deployment of the payload from the rocket"
-    },
-    {
-     "t": 9827,
-     "name": "Kick Stage Ignition",
-     "about": "Start of the kick stage engine"
-    },
-    {
-     "t": 9958,
-     "name": "Kick Stage Cut-off",
-     "about": "Cut-off of the kick stage engine"
-    }
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
-     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
-     "by": "Avio SpA",
-     "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/bWJNVIyAQ1U/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-28T09:22:26Z",
-     "end": "2026-12-28T11:49:04Z",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-     "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
-     "by": "European Space Agency, ESA",
-     "kind": "Official Webcast",
-     "image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg",
-     "live": false,
-     "start": "2026-12-28T09:23:33Z",
-     "end": "2026-12-28T11:49:19Z",
-     "lang": "en"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
-     "title": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
-     "by": ""
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-28T16:46:00Z",
-     "text": "Launch success.",
-     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
-    },
-    {
-     "at": "2026-12-28T11:33:00Z",
-     "text": "All 6 satellites have separated.",
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
-    },
-    {
-     "at": "2026-12-28T09:44:00Z",
-     "text": "Liftoff!",
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
-    },
-    {
-     "at": "2026-12-28T09:24:00Z",
-     "text": "Official Webcast by Avio SpA has started",
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
-    },
-    {
-     "at": "2026-12-23T15:39:00Z",
-     "text": "Rescheduled for December 28.",
-     "url": "https://x.com/Avio_Group/status/2135755208957579693"
-    },
-    {
-     "at": "2026-12-22T15:45:00Z",
-     "text": "Reverted to NET December pending launch of Ariane 6/Metop-SG B1.",
-     "url": "https://x.com/Avio_Group/status/2135307713806839980"
-    },
-    {
-     "at": "2026-12-21T19:53:00Z",
-     "text": "Delayed to NET December 26 per new NOTAMs; TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497"
-    },
-    {
-     "at": "2026-12-15T13:39:00Z",
-     "text": "Tweaked T-0.",
-     "url": "https://x.com/Avio_Group/status/2132770413524504596"
-    },
-    {
-     "at": "2026-12-15T10:07:00Z",
-     "text": "Setting GO",
-     "url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
-    },
-    {
-     "at": "2026-12-14T06:59:00Z",
-     "text": "Added tentative launch time per NOTAMs.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724"
-    },
-    {
-     "at": "2026-12-09T18:13:00Z",
-     "text": "NET December 23 per air space closure notices.",
-     "url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702"
-    },
-    {
-     "at": "2026-11-16T12:44:00Z",
-     "text": "Targeting December 2026",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
-    },
-    {
-     "at": "2023-03-14T17:31:28Z",
-     "text": "Adding launch NET Q4 2025",
-     "url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/"
-    }
-   ]
-  },
   "0825dab9-0f0f-4855-818e-3e88038d5799": {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:20:00Z",
-   "precision": "MIN",
+   "net": "2026-12-30T01:28:11Z",
+   "precision": "SEC",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
    "outcome": "pending",
@@ -284,7 +20,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-28T01:20:16Z",
+   "updatedAt": "2026-12-29T16:54:25Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -449,9 +185,20 @@
      "title": "SpaceX USSF-494",
      "by": "The Space Devs",
      "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2e1359",
+     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b33e1fd",
      "live": false,
-     "start": "2026-12-30T01:08:00Z",
+     "start": "2026-12-30T01:16:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
+     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+     "by": "Spaceflight Now",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/kHD2ATjdk3g/maxresdefault.jpg?v=6b32d209",
+     "live": false,
+     "start": "2026-12-30T00:58:00Z",
      "end": "",
      "lang": "en"
     },
@@ -462,7 +209,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
      "live": false,
-     "start": "2026-12-30T01:08:00Z",
+     "start": "2026-12-30T01:16:00Z",
      "end": "",
      "lang": "en"
     }
@@ -475,6 +222,11 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-29T12:20:00Z",
+     "text": "Now targeting Dec 30 at 01:28 UTC",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
     {
      "at": "2026-12-24T18:00:00Z",
      "text": "Now targeting Dec 30 at 01:20 UTC",
@@ -2725,7 +2477,7 @@
    "weather": null,
    "weatherNote": "",
    "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.4705556,-80.542194",
+   "mapUrl": "https://www.google.com/maps?q=28.471819,-80.538195",
    "yearCount": 1,
    "worldYearCount": 21,
    "customer": "Blue Origin",
@@ -2826,7 +2578,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
    "yearCount": 15,
-   "worldYearCount": 41,
+   "worldYearCount": 40,
    "customer": "Japan Aerospace Exploration Agency, National Aeronautics and Space Administration, Russian Federal Space Agency (ROSCOSMOS)",
    "spec": {
     "height": 70,
@@ -2964,7 +2716,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=45.996034,63.564003",
    "yearCount": 1,
-   "worldYearCount": 41,
+   "worldYearCount": 40,
    "customer": "National Aeronautics and Space Administration, Russian Federal Space Agency (ROSCOSMOS)",
    "spec": {
     "height": 46.3,
@@ -3015,6 +2767,349 @@
      "at": "2026-07-30T17:56:00Z",
      "text": "Added launch.",
      "url": "https://www.nasa.gov/news-release/nasa-assigns-astronaut-deniz-burnham-to-first-space-station-mission/"
+    }
+   ]
+  },
+  "c73425e7-d668-4b80-b123-39cff09b31d7": {
+   "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+   "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Q1",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "Arianespace",
+   "providerId": 115,
+   "rocket": "Ariane 62",
+   "mission": "Galileo L16 (FOC FM29 & FM30)",
+   "missionType": "Navigation",
+   "about": "Payload consists of two satellites for Europe's Galileo navigation system.",
+   "orbit": "Medium Earth Orbit",
+   "pad": "Ariane Launch Area 4",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana",
+   "updatedAt": "2025-12-10T18:29:21Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "name": "Ariane 62 liftoff (Maiden Flight)",
+    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_20240310184036.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_thumbnail_20240310184037.jpeg",
+    "name": "ELA-4",
+    "credit": "ESA/CNES/Arianespace/Optique Vidéo du CSG - P. PIRON",
+    "license": "ESA Standard Licence"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "name": "Ariane 62 liftoff (Maiden Flight)",
+    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
+   "yearCount": 3,
+   "worldYearCount": 40,
+   "customer": "European Space Agency",
+   "spec": {
+    "height": 63,
+    "diameter": 5.4,
+    "mass": 530,
+    "thrust": 10370,
+    "leo": 10900,
+    "gto": 5100,
+    "flights": 6,
+    "successes": 6
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2025-12-10T18:29:00Z",
+     "text": "NET early 2027. (37:20 mark)",
+     "url": "https://www.youtube.com/watch?v=48GrRjD2vnY"
+    },
+    {
+     "at": "2025-11-20T09:41:00Z",
+     "text": "Updating with Galileo FM numbers initially expected for L14, pending confirmation of assignment between L15 and L16.",
+     "url": "https://newsroom.arianespace.com/arianespace-to-launch-eus-galileo-l14-on-december-17-2025-with-ariane-6"
+    }
+   ]
+  },
+  "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "precision": "SEC",
+   "status": "Launch Successful",
+   "statusAbbrev": "Success",
+   "outcome": "success",
+   "provider": "Avio S.p.A",
+   "providerId": 159,
+   "rocket": "Vega-C",
+   "mission": "IRIDE 1",
+   "missionType": "Earth Science",
+   "about": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana",
+   "updatedAt": "2026-12-29T01:27:41Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
+    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_20240310185520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ensemble_de_lan_image_thumbnail_20240310185520.jpeg",
+    "name": "Ensemble de lancement Vega",
+    "credit": "Camille Gévaudan",
+    "license": "CC BY-SA 4.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+    "name": "Vega-C liftoff on its maiden flight (LARES-2)",
+    "credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin",
+    "license": "ESA Standard Licence"
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=5.236,-52.775",
+   "yearCount": 3,
+   "worldYearCount": 309,
+   "customer": "European Space Agency, Italian Space Agency",
+   "spec": {
+    "height": 34.8,
+    "diameter": 3,
+    "mass": 210,
+    "thrust": 2974,
+    "leo": 3300,
+    "gto": null,
+    "flights": 9,
+    "successes": 8
+   },
+   "boosters": [],
+   "ships": [],
+   "timeline": [
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 143,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 144,
+     "name": "SES",
+     "about": "Start of the second engine"
+    },
+    {
+     "t": 269,
+     "name": "Stage 3 Separation",
+     "about": "Separation of the third stage from the second"
+    },
+    {
+     "t": 275,
+     "name": "Stage 3 Ignition",
+     "about": "Third stage engine ignites."
+    },
+    {
+     "t": 280,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 432,
+     "name": "Kick Stage Separation",
+     "about": "Separation of the kick stage from the previous stage"
+    },
+    {
+     "t": 2106,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 2349,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 3971,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 4059,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    },
+    {
+     "t": 4168,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 4375,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 4444,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6071,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6178,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 6370,
+     "name": "Dispenser Separation",
+     "about": "Separation of parts of the dispenser(s) that stack some of the payload above others (e.g. SYLDA, VESPA)."
+    },
+    {
+     "t": 6446,
+     "name": "Payload Separation",
+     "about": "Final deployment of the payload from the rocket"
+    },
+    {
+     "t": 9827,
+     "name": "Kick Stage Ignition",
+     "about": "Start of the kick stage engine"
+    },
+    {
+     "t": 9958,
+     "name": "Kick Stage Cut-off",
+     "about": "Cut-off of the kick stage engine"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
+     "by": "Avio SpA",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/bWJNVIyAQ1U/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-28T09:22:26Z",
+     "end": "2026-12-28T11:49:04Z",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+     "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
+     "by": "European Space Agency, ESA",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg",
+     "live": false,
+     "start": "2026-12-28T09:23:33Z",
+     "end": "2026-12-28T11:49:19Z",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
+     "title": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
+     "by": ""
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-28T16:46:00Z",
+     "text": "Launch success.",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+    },
+    {
+     "at": "2026-12-28T11:33:00Z",
+     "text": "All 6 satellites have separated.",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "at": "2026-12-28T09:44:00Z",
+     "text": "Liftoff!",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "at": "2026-12-28T09:24:00Z",
+     "text": "Official Webcast by Avio SpA has started",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "at": "2026-12-23T15:39:00Z",
+     "text": "Rescheduled for December 28.",
+     "url": "https://x.com/Avio_Group/status/2135755208957579693"
+    },
+    {
+     "at": "2026-12-22T15:45:00Z",
+     "text": "Reverted to NET December pending launch of Ariane 6/Metop-SG B1.",
+     "url": "https://x.com/Avio_Group/status/2135307713806839980"
+    },
+    {
+     "at": "2026-12-21T19:53:00Z",
+     "text": "Delayed to NET December 26 per new NOTAMs; TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2850497#msg2850497"
+    },
+    {
+     "at": "2026-12-15T13:39:00Z",
+     "text": "Tweaked T-0.",
+     "url": "https://x.com/Avio_Group/status/2132770413524504596"
+    },
+    {
+     "at": "2026-12-15T10:07:00Z",
+     "text": "Setting GO",
+     "url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
+    },
+    {
+     "at": "2026-12-14T06:59:00Z",
+     "text": "Added tentative launch time per NOTAMs.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=64250.msg2848724#msg2848724"
+    },
+    {
+     "at": "2026-12-09T18:13:00Z",
+     "text": "NET December 23 per air space closure notices.",
+     "url": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381702"
+    },
+    {
+     "at": "2026-11-16T12:44:00Z",
+     "text": "Targeting December 2026",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/"
+    },
+    {
+     "at": "2023-03-14T17:31:28Z",
+     "text": "Adding launch NET Q4 2025",
+     "url": "https://newsroom.arianespace.com/arianespace-awarded-new-vega-c-launches-for-the-iride-programme/"
     }
    ]
   },
@@ -7546,7 +7641,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-28T14:44:44Z",
+   "updatedAt": "2026-12-29T14:22:15Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",

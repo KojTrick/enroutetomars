@@ -1,31 +1,11 @@
 {
- "updated": "2026-12-29T07:19:08.632Z",
+ "updated": "2026-12-29T17:22:13.257Z",
  "launches": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-28T09:44:25Z",
-   "precision": "SEC",
-   "status": "Launch Successful",
-   "statusAbbrev": "Success",
-   "outcome": "success",
-   "provider": "Avio S.p.A",
-   "providerId": 159,
-   "rocket": "Vega-C",
-   "mission": "IRIDE 1",
-   "missionType": "Earth Science",
-   "about": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "country": "GF",
-   "countryName": "French Guiana"
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:20:00Z",
-   "precision": "MIN",
+   "net": "2026-12-30T01:28:11Z",
+   "precision": "SEC",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
    "outcome": "pending",
@@ -2000,6 +1980,26 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America"
+  },
+  {
+   "id": "b40ee62a-db10-4eb0-bb00-2cfbf6d2a3eb",
+   "name": "Maia | Demo Flight",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "H2",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "MaiaSpace",
+   "providerId": 1103,
+   "rocket": "Maia",
+   "mission": "Demo Flight",
+   "missionType": "Test Flight",
+   "about": "First launch of MaiaSpace’s Maia launch vehicle",
+   "orbit": "Low Earth Orbit",
+   "pad": "Soyuz Launch Complex",
+   "site": "Guiana Space Centre, French Guiana",
+   "country": "GF",
+   "countryName": "French Guiana"
   }
  ]
 }

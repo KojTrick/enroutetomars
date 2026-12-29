@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T07:19:08.632Z",
+ "updated": "2026-12-29T17:22:13.257Z",
  "articles": [
+  {
+   "id": 41617,
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-29T17:03:20Z",
+   "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches…"
+  },
+  {
+   "id": 41616,
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "site": "NASA",
+   "at": "2026-12-29T15:23:02Z",
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation.…"
+  },
+  {
+   "id": 41615,
+   "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+   "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "site": "European Spaceflight",
+   "at": "2026-12-29T07:57:26Z",
+   "summary": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched…"
+  },
   {
    "id": 41614,
    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1576,30 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-09T18:14:54Z",
    "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025…"
-  },
-  {
-   "id": 41122,
-   "title": "Finding the gaps in space situational awareness",
-   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-   "site": "SpaceNews",
-   "at": "2026-12-09T18:01:26Z",
-   "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the…"
-  },
-  {
-   "id": 41118,
-   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "site": "NASA",
-   "at": "2026-12-09T17:33:54Z",
-   "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system.…"
-  },
-  {
-   "id": 41124,
-   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "site": "NASA",
-   "at": "2026-12-09T17:30:08Z",
-   "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and…"
   }
  ]
 }
