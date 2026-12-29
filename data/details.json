@@ -1,249 +1,6 @@
 {
- "updated": "2026-12-29T17:22:13.257Z",
+ "updated": "2026-12-29T23:44:49.761Z",
  "items": {
-  "0825dab9-0f0f-4855-818e-3e88038d5799": {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:28:11Z",
-   "precision": "SEC",
-   "status": "Go for Launch",
-   "statusAbbrev": "Go",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "USSF-494",
-   "missionType": "Government/Top Secret",
-   "about": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-12-29T16:54:25Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "name": "Falcon 9 liftoff from SLC-4E (USSF-366)",
-    "credit": "SpaceX",
-    "license": ""
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
-    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 142,
-   "worldYearCount": 310,
-   "customer": "United States Space Force",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 659,
-    "successes": 658
-   },
-   "boosters": [
-    {
-     "serial": "B1097",
-     "type": "Core",
-     "flight": 16,
-     "reused": true,
-     "about": "Falcon 9 booster.",
-     "previous": "2026-12-11T14:00:00Z",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
-      "place": "Of Course I Still Love You",
-      "code": "OCISLY",
-      "type": "ASDS",
-      "typeName": "Autonomous Spaceport Drone Ship"
-     }
-    }
-   ],
-   "ships": [],
-   "timeline": [
-    {
-     "t": -2280,
-     "name": "GO for Prop Load",
-     "about": "Launch director verifies go for propellant load"
-    },
-    {
-     "t": -2100,
-     "name": "Prop Load",
-     "about": "Start of propelland loading"
-    },
-    {
-     "t": -2100,
-     "name": "Stage 1 LOX Load",
-     "about": "Start of liquid oxygen loading in the first stage"
-    },
-    {
-     "t": -960,
-     "name": "Stage 2 LOX Load",
-     "about": "Start of liquid oxygen loading in the second stage"
-    },
-    {
-     "t": -420,
-     "name": "Engine Chill",
-     "about": "Start of engine chilling"
-    },
-    {
-     "t": -60,
-     "name": "Startup",
-     "about": "The onboard computer takes control over the countdown and runs last checks"
-    },
-    {
-     "t": -60,
-     "name": "Tank Press",
-     "about": "Fuel tanks are pressurized to flight levels"
-    },
-    {
-     "t": -45,
-     "name": "GO for Launch",
-     "about": "Launch director verifies go for launch"
-    },
-    {
-     "t": -3,
-     "name": "Ignition",
-     "about": "Start of the engine ignition sequence"
-    },
-    {
-     "t": 0,
-     "name": "Liftoff",
-     "about": "First upwards movement of the rocket"
-    },
-    {
-     "t": 67,
-     "name": "Max-Q",
-     "about": "Maximum dynamic pressure"
-    },
-    {
-     "t": 146,
-     "name": "MECO",
-     "about": "Cut-off of the main engine"
-    },
-    {
-     "t": 150,
-     "name": "Stage 2 Separation",
-     "about": "Separation of the second stage from the first"
-    },
-    {
-     "t": 156,
-     "name": "SES-1",
-     "about": "First start of the second engine"
-    },
-    {
-     "t": 176,
-     "name": "Fairing Separation",
-     "about": "Separation of the payload fairing"
-    },
-    {
-     "t": 364,
-     "name": "Entry Burn Startup",
-     "about": "Start of the atmospheric entry burn"
-    },
-    {
-     "t": 386,
-     "name": "Entry Burn Shutdown",
-     "about": "End of the atmospheric entry burn"
-    },
-    {
-     "t": 481,
-     "name": "Stage 1 Landing Burn",
-     "about": "Start of the first stage landing burn"
-    },
-    {
-     "t": 503,
-     "name": "Stage 1 Landing",
-     "about": "Landing of the first stage"
-    }
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
-     "title": "SpaceX USSF-494",
-     "by": "The Space Devs",
-     "kind": "Unofficial Re-stream",
-     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b33e1fd",
-     "live": false,
-     "start": "2026-12-30T01:16:00Z",
-     "end": "",
-     "lang": "en"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
-     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
-     "by": "Spaceflight Now",
-     "kind": "Unofficial Webcast",
-     "image": "https://i.ytimg.com/vi/kHD2ATjdk3g/maxresdefault.jpg?v=6b32d209",
-     "live": false,
-     "start": "2026-12-30T00:58:00Z",
-     "end": "",
-     "lang": "en"
-    },
-    {
-     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-     "title": "USSF-494 Mission",
-     "by": "SpaceX",
-     "kind": "Official Webcast",
-     "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
-     "live": false,
-     "start": "2026-12-30T01:16:00Z",
-     "end": "",
-     "lang": "en"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.spacex.com/launches/ussf494",
-     "title": "SpaceX",
-     "by": "spacex.com"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-29T12:20:00Z",
-     "text": "Now targeting Dec 30 at 01:28 UTC",
-     "url": "https://www.spacex.com/launches/ussf494"
-    },
-    {
-     "at": "2026-12-24T18:00:00Z",
-     "text": "Now targeting Dec 30 at 01:20 UTC",
-     "url": "https://www.spacex.com/launches/ussf494"
-    },
-    {
-     "at": "2026-12-18T21:50:00Z",
-     "text": "GO for launch.",
-     "url": "https://www.spacex.com/launches/ussf494"
-    },
-    {
-     "at": "2026-12-18T14:12:00Z",
-     "text": "Added launch.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66737.msg2849770#msg2849770"
-    }
-   ]
-  },
   "935c53f8-218c-425f-9644-6d083e9aa2fc": {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -590,6 +347,233 @@
     }
    ]
   },
+  "cde8d0ac-6b26-4da7-8c96-58666b0ab26d": {
+   "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+   "name": "Falcon 9 Block 5 | NROL-159",
+   "net": "2027-01-12T18:20:00Z",
+   "precision": "MIN",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "NROL-159",
+   "missionType": "Government/Top Secret",
+   "about": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-29T20:33:23Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+    "name": "Falcon 9 on SLC-4E (NROL-167)",
+    "credit": "SpaceX",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
+    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-146_mission_patch_20241020111152.png",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
+   "yearCount": 2,
+   "worldYearCount": 3,
+   "customer": "National Reconnaissance Office",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 659,
+    "successes": 658
+   },
+   "boosters": [
+    {
+     "serial": "B1088",
+     "type": "Core",
+     "flight": 22,
+     "reused": true,
+     "about": "Falcon 9 booster.",
+     "previous": "2026-12-05T21:00:00Z",
+     "landing": {
+      "attempt": true,
+      "success": null,
+      "about": "The Falcon 9 first stage B1088 will land on Landing Zone 4 after its 22nd flight.",
+      "place": "Landing Zone 4",
+      "code": "LZ-4",
+      "type": "RTLS",
+      "typeName": "Return to Launch Site"
+     }
+    }
+   ],
+   "ships": [],
+   "timeline": [
+    {
+     "t": -2280,
+     "name": "GO for Prop Load",
+     "about": "Launch director verifies go for propellant load"
+    },
+    {
+     "t": -2100,
+     "name": "Prop Load",
+     "about": "Start of propelland loading"
+    },
+    {
+     "t": -2100,
+     "name": "Stage 1 LOX Load",
+     "about": "Start of liquid oxygen loading in the first stage"
+    },
+    {
+     "t": -960,
+     "name": "Stage 2 LOX Load",
+     "about": "Start of liquid oxygen loading in the second stage"
+    },
+    {
+     "t": -420,
+     "name": "Engine Chill",
+     "about": "Start of engine chilling"
+    },
+    {
+     "t": -60,
+     "name": "Startup",
+     "about": "The onboard computer takes control over the countdown and runs last checks"
+    },
+    {
+     "t": -60,
+     "name": "Tank Press",
+     "about": "Fuel tanks are pressurized to flight levels"
+    },
+    {
+     "t": -45,
+     "name": "GO for Launch",
+     "about": "Launch director verifies go for launch"
+    },
+    {
+     "t": -3,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 62,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 131,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 135,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 143,
+     "name": "SES-1",
+     "about": "First start of the second engine"
+    },
+    {
+     "t": 148,
+     "name": "Booster Boostback Burn Startup",
+     "about": "Start of the booster boostback burn"
+    },
+    {
+     "t": 181,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 202,
+     "name": "Booster Boostback Burn Shutdown",
+     "about": "End of the booster boostback burn"
+    },
+    {
+     "t": 358,
+     "name": "Entry Burn Startup",
+     "about": "Start of the atmospheric entry burn"
+    },
+    {
+     "t": 372,
+     "name": "Entry Burn Shutdown",
+     "about": "End of the atmospheric entry burn"
+    },
+    {
+     "t": 430,
+     "name": "Stage 1 Landing Burn",
+     "about": "Start of the first stage landing burn"
+    },
+    {
+     "t": 445,
+     "name": "Stage 1 Landing",
+     "about": "Landing of the first stage"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ebi99gdATvY",
+     "title": "SpaceX NROL-159",
+     "by": "The Space Devs",
+     "kind": "Official Webcast",
+     "image": "https://i.ytimg.com/vi/ebi99gdATvY/maxresdefault.jpg",
+     "live": false,
+     "start": "2027-01-12T18:07:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2LPVyKPjVJqlvv",
+     "title": "NROL-159 Mission",
+     "by": "SpaceX",
+     "kind": "Official Webcast",
+     "image": "https://pbs.twimg.com/media/Hau0JYJWIAAGxbu.jpg",
+     "live": false,
+     "start": "2027-01-12T18:07:00Z",
+     "end": "",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/nrol159",
+     "title": "SpaceX",
+     "by": "spacex.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-29T20:26:00Z",
+     "text": "Added launch.",
+     "url": "https://www.spacex.com/launches/nrol159"
+    }
+   ]
+  },
   "2827cda3-4066-4607-a3f5-2baac564cafd": {
    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -668,8 +652,8 @@
    "name": "Atlas V N22 | Starliner-1",
    "net": "2027-01-19T19:35:00Z",
    "precision": "MIN",
-   "status": "To Be Confirmed",
-   "statusAbbrev": "TBC",
+   "status": "Go for Launch",
+   "statusAbbrev": "Go",
    "outcome": "pending",
    "provider": "United Launch Alliance",
    "providerId": 124,
@@ -682,7 +666,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-18T14:58:50Z",
+   "updatedAt": "2026-12-29T19:38:39Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193538.jpeg",
@@ -754,6 +738,11 @@
    "videos": [],
    "links": [],
    "updates": [
+    {
+     "at": "2026-12-29T19:38:00Z",
+     "text": "Go for launch.",
+     "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+    },
     {
      "at": "2026-12-17T18:23:00Z",
      "text": "NET January 19. (date is pending completion of all flight readiness reviews)",
@@ -1265,8 +1254,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 5,
-   "worldYearCount": 13,
+   "yearCount": 7,
+   "worldYearCount": 15,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -1344,8 +1333,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 5,
-   "worldYearCount": 13,
+   "yearCount": 7,
+   "worldYearCount": 15,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -1423,8 +1412,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 5,
-   "worldYearCount": 13,
+   "yearCount": 7,
+   "worldYearCount": 15,
    "customer": "National Reconnaissance Office",
    "spec": {
     "height": 70,
@@ -1479,6 +1468,254 @@
      "at": "2026-10-20T12:23:00Z",
      "text": "Added launch.",
      "url": "https://forum.nasaspaceflight.com/index.php?topic=65337.msg2834086#msg2834086"
+    }
+   ]
+  },
+  "0825dab9-0f0f-4855-818e-3e88038d5799": {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "M",
+   "status": "To Be Determined",
+   "statusAbbrev": "TBD",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "USSF-494",
+   "missionType": "Government/Top Secret",
+   "about": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-29T23:17:13Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+    "name": "Falcon 9 liftoff from SLC-4E (USSF-366)",
+    "credit": "SpaceX",
+    "license": ""
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20231223073520.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192449.jpeg",
+    "name": "Falcon 9 Block 5 | SARah 2 & 3 from SLC-4E",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
+   "yearCount": 7,
+   "worldYearCount": 15,
+   "customer": "United States Space Force",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 659,
+    "successes": 658
+   },
+   "boosters": [
+    {
+     "serial": "B1097",
+     "type": "Core",
+     "flight": 16,
+     "reused": true,
+     "about": "Falcon 9 booster.",
+     "previous": "2026-12-11T14:00:00Z",
+     "landing": {
+      "attempt": true,
+      "success": null,
+      "about": "The Falcon 9 first stage B1097 will land on ASDS OCISLY after its 16th flight.",
+      "place": "Of Course I Still Love You",
+      "code": "OCISLY",
+      "type": "ASDS",
+      "typeName": "Autonomous Spaceport Drone Ship"
+     }
+    }
+   ],
+   "ships": [],
+   "timeline": [
+    {
+     "t": -2280,
+     "name": "GO for Prop Load",
+     "about": "Launch director verifies go for propellant load"
+    },
+    {
+     "t": -2100,
+     "name": "Prop Load",
+     "about": "Start of propelland loading"
+    },
+    {
+     "t": -2100,
+     "name": "Stage 1 LOX Load",
+     "about": "Start of liquid oxygen loading in the first stage"
+    },
+    {
+     "t": -960,
+     "name": "Stage 2 LOX Load",
+     "about": "Start of liquid oxygen loading in the second stage"
+    },
+    {
+     "t": -420,
+     "name": "Engine Chill",
+     "about": "Start of engine chilling"
+    },
+    {
+     "t": -60,
+     "name": "Startup",
+     "about": "The onboard computer takes control over the countdown and runs last checks"
+    },
+    {
+     "t": -60,
+     "name": "Tank Press",
+     "about": "Fuel tanks are pressurized to flight levels"
+    },
+    {
+     "t": -45,
+     "name": "GO for Launch",
+     "about": "Launch director verifies go for launch"
+    },
+    {
+     "t": -3,
+     "name": "Ignition",
+     "about": "Start of the engine ignition sequence"
+    },
+    {
+     "t": 0,
+     "name": "Liftoff",
+     "about": "First upwards movement of the rocket"
+    },
+    {
+     "t": 67,
+     "name": "Max-Q",
+     "about": "Maximum dynamic pressure"
+    },
+    {
+     "t": 146,
+     "name": "MECO",
+     "about": "Cut-off of the main engine"
+    },
+    {
+     "t": 150,
+     "name": "Stage 2 Separation",
+     "about": "Separation of the second stage from the first"
+    },
+    {
+     "t": 156,
+     "name": "SES-1",
+     "about": "First start of the second engine"
+    },
+    {
+     "t": 176,
+     "name": "Fairing Separation",
+     "about": "Separation of the payload fairing"
+    },
+    {
+     "t": 364,
+     "name": "Entry Burn Startup",
+     "about": "Start of the atmospheric entry burn"
+    },
+    {
+     "t": 386,
+     "name": "Entry Burn Shutdown",
+     "about": "End of the atmospheric entry burn"
+    },
+    {
+     "t": 481,
+     "name": "Stage 1 Landing Burn",
+     "about": "Start of the first stage landing burn"
+    },
+    {
+     "t": 503,
+     "name": "Stage 1 Landing",
+     "about": "Landing of the first stage"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+     "title": "SpaceX USSF-494",
+     "by": "The Space Devs",
+     "kind": "Unofficial Re-stream",
+     "image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b33e1fd",
+     "live": false,
+     "start": "2026-12-30T01:16:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
+     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+     "by": "Spaceflight Now",
+     "kind": "Unofficial Webcast",
+     "image": "https://i.ytimg.com/vi/kHD2ATjdk3g/maxresdefault.jpg?v=6b32d209",
+     "live": false,
+     "start": "2026-12-30T00:58:00Z",
+     "end": "",
+     "lang": "en"
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+     "title": "USSF-494 Mission",
+     "by": "SpaceX",
+     "kind": "Official Webcast",
+     "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
+     "live": false,
+     "start": "2026-12-30T01:16:00Z",
+     "end": "",
+     "lang": "en"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/ussf494",
+     "title": "SpaceX",
+     "by": "spacex.com"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-29T23:16:00Z",
+     "text": "Delayed to NET January 1st UTC due to launch site weather.",
+     "url": "https://x.com/SLDelta30/status/2138025139635929511"
+    },
+    {
+     "at": "2026-12-29T12:20:00Z",
+     "text": "Now targeting Dec 30 at 01:28 UTC",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
+    {
+     "at": "2026-12-24T18:00:00Z",
+     "text": "Now targeting Dec 30 at 01:20 UTC",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
+    {
+     "at": "2026-12-18T21:50:00Z",
+     "text": "GO for launch.",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
+    {
+     "at": "2026-12-18T14:12:00Z",
+     "text": "Added launch.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66737.msg2849770#msg2849770"
     }
    ]
   },
@@ -1603,8 +1840,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 5,
-   "worldYearCount": 13,
+   "yearCount": 7,
+   "worldYearCount": 15,
    "customer": "SpaceX",
    "spec": {
     "height": 124.4,
@@ -2767,85 +3004,6 @@
      "at": "2026-07-30T17:56:00Z",
      "text": "Added launch.",
      "url": "https://www.nasa.gov/news-release/nasa-assigns-astronaut-deniz-burnham-to-first-space-station-mission/"
-    }
-   ]
-  },
-  "c73425e7-d668-4b80-b123-39cff09b31d7": {
-   "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
-   "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
-   "net": "2027-03-31T00:00:00Z",
-   "precision": "Q1",
-   "status": "To Be Determined",
-   "statusAbbrev": "TBD",
-   "outcome": "pending",
-   "provider": "Arianespace",
-   "providerId": 115,
-   "rocket": "Ariane 62",
-   "mission": "Galileo L16 (FOC FM29 & FM30)",
-   "missionType": "Navigation",
-   "about": "Payload consists of two satellites for Europe's Galileo navigation system.",
-   "orbit": "Medium Earth Orbit",
-   "pad": "Ariane Launch Area 4",
-   "site": "Guiana Space Centre, French Guiana",
-   "country": "GF",
-   "countryName": "French Guiana",
-   "updatedAt": "2025-12-10T18:29:21Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-    "name": "Ariane 62 liftoff (Maiden Flight)",
-    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_20240310184036.jpg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ela-4_image_thumbnail_20240310184037.jpeg",
-    "name": "ELA-4",
-    "credit": "ESA/CNES/Arianespace/Optique Vidéo du CSG - P. PIRON",
-    "license": "ESA Standard Licence"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-    "name": "Ariane 62 liftoff (Maiden Flight)",
-    "credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin",
-    "license": "ESA Standard Licence"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
-   "yearCount": 3,
-   "worldYearCount": 40,
-   "customer": "European Space Agency",
-   "spec": {
-    "height": 63,
-    "diameter": 5.4,
-    "mass": 530,
-    "thrust": 10370,
-    "leo": 10900,
-    "gto": 5100,
-    "flights": 6,
-    "successes": 6
-   },
-   "boosters": [],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2025-12-10T18:29:00Z",
-     "text": "NET early 2027. (37:20 mark)",
-     "url": "https://www.youtube.com/watch?v=48GrRjD2vnY"
-    },
-    {
-     "at": "2025-11-20T09:41:00Z",
-     "text": "Updating with Galileo FM numbers initially expected for L14, pending confirmation of assignment between L15 and L16.",
-     "url": "https://newsroom.arianespace.com/arianespace-to-launch-eus-galileo-l14-on-december-17-2025-with-ariane-6"
     }
    ]
   },

@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-29T17:22:13.257Z",
+ "updated": "2026-12-29T23:44:49.761Z",
  "articles": [
+  {
+   "id": 41624,
+   "title": "ISS Cooling Loop B Back in Operation",
+   "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-29T23:04:41Z",
+   "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space…"
+  },
+  {
+   "id": 41623,
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-29T22:41:56Z",
+   "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed…"
+  },
+  {
+   "id": 41622,
+   "title": "Successful spacewalk complete; replacement coolant pump up and running",
+   "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-29T22:00:53Z",
+   "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a…"
+  },
+  {
+   "id": 41621,
+   "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+   "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-29T21:47:58Z",
+   "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral."
+  },
+  {
+   "id": 41620,
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "site": "NASA",
+   "at": "2026-12-29T21:05:59Z",
+   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity…"
+  },
+  {
+   "id": 41619,
+   "title": "SLS for Artemis III Heads to Pad for Testing",
+   "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+   "site": "Space Scout",
+   "at": "2026-12-29T18:21:04Z",
+   "summary": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January."
+  },
+  {
+   "id": 41618,
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "site": "Spaceflight Now",
+   "at": "2026-12-29T17:56:06Z",
+   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space…"
+  },
   {
    "id": 41617,
    "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
@@ -1544,62 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-09T20:41:16Z",
    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge."
-  },
-  {
-   "id": 41129,
-   "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "site": "Arstechnica",
-   "at": "2026-12-09T19:50:20Z",
-   "summary": "Has the sleeping giant of the US space industry finally awoken?"
-  },
-  {
-   "id": 41128,
-   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "site": "NASA",
-   "at": "2026-12-09T19:47:42Z",
-   "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second…"
-  },
-  {
-   "id": 41130,
-   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "site": "NASA",
-   "at": "2026-12-09T19:46:11Z",
-   "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according…"
-  },
-  {
-   "id": 41126,
-   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-   "site": "NASA",
-   "at": "2026-12-09T19:26:45Z",
-   "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space…"
-  },
-  {
-   "id": 41127,
-   "title": "Senate Releases CR, NDAA, as Deadline Looms",
-   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
-   "site": "SpacePolicyOnline.com",
-   "at": "2026-12-09T19:24:12Z",
-   "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on…"
-  },
-  {
-   "id": 41125,
-   "title": "A Colorful View from the International Space Station",
-   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-   "site": "NASA",
-   "at": "2026-12-09T18:50:48Z",
-   "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as…"
-  },
-  {
-   "id": 41123,
-   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-   "site": "NASA",
-   "at": "2026-12-09T18:14:54Z",
-   "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025…"
   }
  ]
 }

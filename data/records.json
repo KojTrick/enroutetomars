@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T17:22:13.257Z",
+ "updated": "2026-12-29T23:44:49.761Z",
  "records": {
   "spacex": {
    "success": 745,
    "failure": 15,
-   "pending": 136,
+   "pending": 137,
    "landings": 704,
    "landingAttempts": 733,
    "streak": 245
@@ -28,7 +28,7 @@
   "ula": {
    "success": 175,
    "failure": 1,
-   "pending": 70,
+   "pending": 71,
    "landings": 0,
    "landingAttempts": 0,
    "streak": 0
