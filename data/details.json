@@ -1,10 +1,112 @@
 {
- "updated": "2026-12-30T17:06:22.129Z",
+ "updated": "2026-12-30T23:43:01.508Z",
  "items": {
+  "c277ebf9-3ce3-49d6-b212-2f350a2b89ee": {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-07T23:49:00Z",
+   "precision": "MIN",
+   "status": "To Be Confirmed",
+   "statusAbbrev": "TBC",
+   "outcome": "pending",
+   "provider": "SpaceX",
+   "providerId": 121,
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Amazon Leo (LF-05)",
+   "missionType": "Communications",
+   "about": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 40",
+   "site": "Cape Canaveral SFS, FL, USA",
+   "country": "US",
+   "countryName": "United States of America",
+   "updatedAt": "2026-12-30T15:24:03Z",
+   "image": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "padImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg",
+    "name": "F9 liftoff from SLC-40 (SES-24)",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "rocketImage": {
+    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "name": "Falcon 9 liftoff from LC-39A",
+    "credit": "SpaceX",
+    "license": "CC BY-NC 2.0"
+   },
+   "infographic": "",
+   "patch": "",
+   "live": false,
+   "weather": null,
+   "weatherNote": "",
+   "failReason": "",
+   "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
+   "yearCount": 1,
+   "worldYearCount": 1,
+   "customer": "Amazon Leo",
+   "spec": {
+    "height": 70,
+    "diameter": 3.65,
+    "mass": 549,
+    "thrust": 7607,
+    "leo": 22800,
+    "gto": 8300,
+    "flights": 659,
+    "successes": 658
+   },
+   "boosters": [
+    {
+     "serial": "Unknown F9",
+     "type": "Core",
+     "flight": null,
+     "reused": false,
+     "about": "Booster serial number unknown.",
+     "previous": "",
+     "landing": {
+      "attempt": true,
+      "success": null,
+      "about": "The Falcon 9 1st stage will land on ASDS ASOG after its flight.",
+      "place": "A Shortfall of Gravitas",
+      "code": "ASOG",
+      "type": "ASDS",
+      "typeName": "Autonomous Spaceport Drone Ship"
+     }
+    }
+   ],
+   "ships": [],
+   "timeline": [],
+   "videos": [],
+   "links": [],
+   "updates": [
+    {
+     "at": "2026-12-30T15:16:00Z",
+     "text": "NET January 7, TBC.",
+     "url": "https://forum.nasaspaceflight.com/index.php?topic=66617.msg2853154#msg2853154"
+    },
+    {
+     "at": "2026-11-29T17:22:00Z",
+     "text": "NET January.",
+     "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
+    },
+    {
+     "at": "2026-06-05T09:38:00Z",
+     "text": "Adding launch",
+     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/"
+    }
+   ]
+  },
   "0825dab9-0f0f-4855-818e-3e88038d5799": {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2027-01-04T00:11:00Z",
+   "net": "2027-01-08T23:02:00Z",
    "precision": "MIN",
    "status": "Go for Launch",
    "statusAbbrev": "Go",
@@ -20,7 +122,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-30T01:13:20Z",
+   "updatedAt": "2026-12-30T20:37:23Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -49,8 +151,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 1,
-   "worldYearCount": 1,
+   "yearCount": 2,
+   "worldYearCount": 2,
    "customer": "United States Space Force",
    "spec": {
     "height": 70,
@@ -209,7 +311,7 @@
      "kind": "Official Webcast",
      "image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
      "live": false,
-     "start": "2027-01-03T23:59:00Z",
+     "start": "2027-01-08T22:50:00Z",
      "end": "",
      "lang": "en"
     }
@@ -222,6 +324,11 @@
     }
    ],
    "updates": [
+    {
+     "at": "2026-12-30T20:33:00Z",
+     "text": "Now targeting Jan 08 at 23:02 UTC",
+     "url": "https://www.spacex.com/launches/ussf494"
+    },
     {
      "at": "2026-12-30T00:20:00Z",
      "text": "Now targeting Jan 04 at 00:11 UTC",
@@ -251,108 +358,6 @@
      "at": "2026-12-18T14:12:00Z",
      "text": "Added launch.",
      "url": "https://forum.nasaspaceflight.com/index.php?topic=66737.msg2849770#msg2849770"
-    }
-   ]
-  },
-  "c277ebf9-3ce3-49d6-b212-2f350a2b89ee": {
-   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "net": "2027-01-07T23:49:00Z",
-   "precision": "MIN",
-   "status": "To Be Confirmed",
-   "statusAbbrev": "TBC",
-   "outcome": "pending",
-   "provider": "SpaceX",
-   "providerId": 121,
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Amazon Leo (LF-05)",
-   "missionType": "Communications",
-   "about": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-   "orbit": "Low Earth Orbit",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "country": "US",
-   "countryName": "United States of America",
-   "updatedAt": "2026-12-30T15:24:03Z",
-   "image": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "padImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg",
-    "name": "F9 liftoff from SLC-40 (SES-24)",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "rocketImage": {
-    "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-    "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "name": "Falcon 9 liftoff from LC-39A",
-    "credit": "SpaceX",
-    "license": "CC BY-NC 2.0"
-   },
-   "infographic": "",
-   "patch": "",
-   "live": false,
-   "weather": null,
-   "weatherNote": "",
-   "failReason": "",
-   "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 2,
-   "worldYearCount": 2,
-   "customer": "Amazon Leo",
-   "spec": {
-    "height": 70,
-    "diameter": 3.65,
-    "mass": 549,
-    "thrust": 7607,
-    "leo": 22800,
-    "gto": 8300,
-    "flights": 659,
-    "successes": 658
-   },
-   "boosters": [
-    {
-     "serial": "Unknown F9",
-     "type": "Core",
-     "flight": null,
-     "reused": false,
-     "about": "Booster serial number unknown.",
-     "previous": "",
-     "landing": {
-      "attempt": true,
-      "success": null,
-      "about": "The Falcon 9 1st stage will land on ASDS ASOG after its flight.",
-      "place": "A Shortfall of Gravitas",
-      "code": "ASOG",
-      "type": "ASDS",
-      "typeName": "Autonomous Spaceport Drone Ship"
-     }
-    }
-   ],
-   "ships": [],
-   "timeline": [],
-   "videos": [],
-   "links": [],
-   "updates": [
-    {
-     "at": "2026-12-30T15:16:00Z",
-     "text": "NET January 7, TBC.",
-     "url": "https://forum.nasaspaceflight.com/index.php?topic=66617.msg2853154#msg2853154"
-    },
-    {
-     "at": "2026-11-29T17:22:00Z",
-     "text": "NET January.",
-     "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
-    },
-    {
-     "at": "2026-06-05T09:38:00Z",
-     "text": "Adding launch",
-     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/"
     }
    ]
   },
