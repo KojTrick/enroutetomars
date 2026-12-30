@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-30T06:43:52.065Z",
+ "updated": "2026-12-30T17:06:22.129Z",
  "articles": [
+  {
+   "id": 41628,
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "site": "NASA",
+   "at": "2026-12-30T16:33:12Z",
+   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space…"
+  },
+  {
+   "id": 41627,
+   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "site": "European Spaceflight",
+   "at": "2026-12-30T07:29:00Z",
+   "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted.…"
+  },
   {
    "id": 41626,
    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
@@ -1584,22 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-10T05:01:00Z",
    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
-  },
-  {
-   "id": 41134,
-   "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "site": "Spaceflight Now",
-   "at": "2026-12-10T02:03:43Z",
-   "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is…"
-  },
-  {
-   "id": 41133,
-   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "site": "NASA",
-   "at": "2026-12-09T23:16:19Z",
-   "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a…"
   }
  ]
 }
