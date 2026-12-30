@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-29T23:44:49.761Z",
+ "updated": "2026-12-30T06:43:52.065Z",
  "articles": [
+  {
+   "id": 41626,
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "site": "NASA",
+   "at": "2026-12-30T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41625,
+   "title": "Counting Down to 2027: Two",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "site": "NASA",
+   "at": "2026-12-30T05:00:00Z",
+   "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula."
+  },
   {
    "id": 41624,
    "title": "ISS Cooling Loop B Back in Operation",
@@ -1584,22 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-09T23:16:19Z",
    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a…"
-  },
-  {
-   "id": 41132,
-   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "site": "NASA",
-   "at": "2026-12-09T21:58:09Z",
-   "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space…"
-  },
-  {
-   "id": 41131,
-   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-   "site": "NASA",
-   "at": "2026-12-09T20:41:16Z",
-   "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge."
   }
  ]
 }
