@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T06:40:44.388Z",
+ "updated": "2026-12-31T17:18:30.118Z",
  "articles": [
+  {
+   "id": 41635,
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "site": "NASA",
+   "at": "2026-12-31T15:38:20Z",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly…"
+  },
   {
    "id": 41634,
    "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
@@ -1592,14 +1600,6 @@
    "site": "European Spaceflight",
    "at": "2026-12-10T15:25:45Z",
    "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three…"
-  },
-  {
-   "id": 41140,
-   "title": "A new test for Space Force acquisition",
-   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-   "site": "SpaceNews",
-   "at": "2026-12-10T15:03:03Z",
-   "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to…"
   }
  ]
 }

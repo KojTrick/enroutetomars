@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:40:44.388Z",
+ "updated": "2026-12-31T17:18:30.118Z",
  "items": {
   "c277ebf9-3ce3-49d6-b212-2f350a2b89ee": {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -502,7 +502,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=30.400938,130.97564",
    "yearCount": 1,
-   "worldYearCount": 2,
+   "worldYearCount": 4,
    "customer": "",
    "spec": {
     "height": 63,
@@ -580,8 +580,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 2,
-   "worldYearCount": 3,
+   "yearCount": 4,
+   "worldYearCount": 5,
    "customer": "National Reconnaissance Office",
    "spec": {
     "height": 70,
@@ -802,7 +802,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=19.59755,110.936481",
    "yearCount": 1,
-   "worldYearCount": 4,
+   "worldYearCount": 6,
    "customer": "",
    "spec": {
     "height": 62,
@@ -881,7 +881,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.58341025,-80.58303644",
    "yearCount": 1,
-   "worldYearCount": 5,
+   "worldYearCount": 7,
    "customer": "",
    "spec": {
     "height": 58,
@@ -1028,7 +1028,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 1,
-   "worldYearCount": 6,
+   "worldYearCount": 8,
    "customer": "",
    "spec": {
     "height": 18,
@@ -1101,7 +1101,7 @@
    "failReason": "",
    "mapUrl": "",
    "yearCount": 1,
-   "worldYearCount": 7,
+   "worldYearCount": 9,
    "customer": "National Aeronautics and Space Administration",
    "spec": {
     "height": 18,
@@ -1190,7 +1190,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 1,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "European Organisation for the Exploitation of Meteorological Satellites",
    "spec": {
     "height": 63,
@@ -1439,8 +1439,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 7,
-   "worldYearCount": 15,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "Amazon Leo",
    "spec": {
     "height": 70,
@@ -1518,8 +1518,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 7,
-   "worldYearCount": 15,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "National Reconnaissance Office",
    "spec": {
     "height": 70,
@@ -1625,8 +1625,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 7,
-   "worldYearCount": 15,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "SpaceX",
    "spec": {
     "height": 70,
@@ -1875,7 +1875,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=13.733,80.235",
    "yearCount": 1,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 34,
@@ -1947,8 +1947,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 7,
-   "worldYearCount": 15,
+   "yearCount": 8,
+   "worldYearCount": 16,
    "customer": "SpaceX",
    "spec": {
     "height": 124.4,
@@ -2047,7 +2047,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=37.9386111,-75.4594162",
    "yearCount": 1,
-   "worldYearCount": 15,
+   "worldYearCount": 16,
    "customer": "",
    "spec": {
     "height": 18.9,
@@ -2120,7 +2120,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=31.2509794,131.0821319",
    "yearCount": 1,
-   "worldYearCount": 16,
+   "worldYearCount": 17,
    "customer": "",
    "spec": {
     "height": 24.4,
@@ -2214,7 +2214,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.7556,-120.6224",
    "yearCount": 1,
-   "worldYearCount": 17,
+   "worldYearCount": 18,
    "customer": "National Oceanic and Atmospheric Administration",
    "spec": {
     "height": 31.6,
@@ -2298,7 +2298,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=30.400938,130.97564",
    "yearCount": 2,
-   "worldYearCount": 18,
+   "worldYearCount": 19,
    "customer": "",
    "spec": {
     "height": 63,
@@ -2392,7 +2392,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=5.256319,-52.786838",
    "yearCount": 2,
-   "worldYearCount": 23,
+   "worldYearCount": 24,
    "customer": "European Space Agency",
    "spec": {
     "height": 63,
@@ -2469,8 +2469,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.458,-80.528",
-   "yearCount": 10,
-   "worldYearCount": 23,
+   "yearCount": 11,
+   "worldYearCount": 24,
    "customer": "",
    "spec": {
     "height": 70,
@@ -2553,8 +2553,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=34.632,-120.611",
-   "yearCount": 10,
-   "worldYearCount": 23,
+   "yearCount": 11,
+   "worldYearCount": 24,
    "customer": "SpaceX",
    "spec": {
     "height": 70,
@@ -2637,8 +2637,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-   "yearCount": 10,
-   "worldYearCount": 23,
+   "yearCount": 11,
+   "worldYearCount": 24,
    "customer": "Voyager Technologies",
    "spec": {
     "height": 70,
@@ -2823,7 +2823,7 @@
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.471819,-80.538195",
    "yearCount": 1,
-   "worldYearCount": 23,
+   "worldYearCount": 24,
    "customer": "Blue Origin",
    "spec": {
     "height": 98,
@@ -2921,8 +2921,8 @@
    "weatherNote": "",
    "failReason": "",
    "mapUrl": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-   "yearCount": 17,
-   "worldYearCount": 42,
+   "yearCount": 18,
+   "worldYearCount": 43,
    "customer": "Japan Aerospace Exploration Agency, National Aeronautics and Space Administration, Russian Federal Space Agency (ROSCOSMOS)",
    "spec": {
     "height": 70,
@@ -7803,7 +7803,7 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-30T14:26:36Z",
+   "updatedAt": "2026-12-31T14:26:11Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
