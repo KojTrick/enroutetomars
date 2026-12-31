@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T23:43:01.508Z",
+ "updated": "2026-12-31T06:40:44.388Z",
  "articles": [
+  {
+   "id": 41634,
+   "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "site": "European Spaceflight",
+   "at": "2026-12-31T06:00:24Z",
+   "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant…"
+  },
+  {
+   "id": 41632,
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "site": "NASA",
+   "at": "2026-12-31T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41633,
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "site": "NASA",
+   "at": "2026-12-31T05:00:00Z",
+   "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”"
+  },
   {
    "id": 41631,
    "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -1576,30 +1600,6 @@
    "site": "SpaceNews",
    "at": "2026-12-10T15:03:03Z",
    "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to…"
-  },
-  {
-   "id": 41139,
-   "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
-   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-   "site": "Arstechnica",
-   "at": "2026-12-10T15:00:00Z",
-   "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\""
-  },
-  {
-   "id": 41138,
-   "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-   "site": "NASA",
-   "at": "2026-12-10T14:40:16Z",
-   "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached…"
-  },
-  {
-   "id": 41143,
-   "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-   "site": "ESA",
-   "at": "2026-12-10T09:40:00Z",
-   "summary": "From the ESA Blogs."
   }
  ]
 }
