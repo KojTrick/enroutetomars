@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T17:18:30.118Z",
+ "updated": "2026-12-31T23:42:14.836Z",
  "articles": [
+  {
+   "id": 41638,
+   "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+   "site": "NASASpaceflight",
+   "at": "2026-12-31T22:26:38Z",
+   "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…"
+  },
+  {
+   "id": 41637,
+   "title": "Trump Signs 2026 NASA Authorization Into Law",
+   "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
+   "site": "SpacePolicyOnline.com",
+   "at": "2026-12-31T20:21:11Z",
+   "summary": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly…"
+  },
+  {
+   "id": 41636,
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "site": "NASA",
+   "at": "2026-12-31T17:00:05Z",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full…"
+  },
   {
    "id": 41635,
    "title": "Artemis III SLS Short Stack Rolls Out",
@@ -1576,30 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-10T16:30:00Z",
    "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far…"
-  },
-  {
-   "id": 41158,
-   "title": "Replica Spacesuit at Embassy of Italy",
-   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-   "site": "NASA",
-   "at": "2026-12-10T16:12:40Z",
-   "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and…"
-  },
-  {
-   "id": 41142,
-   "title": "Space Force targets budget and procurement rules in next phase of reforms",
-   "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-   "site": "SpaceNews",
-   "at": "2026-12-10T15:36:06Z",
-   "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress."
-  },
-  {
-   "id": 41141,
-   "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-   "site": "European Spaceflight",
-   "at": "2026-12-10T15:25:45Z",
-   "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three…"
   }
  ]
 }
