@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T23:42:14.836Z",
+ "updated": "2027-01-01T07:07:56.811Z",
  "articles": [
+  {
+   "id": 41642,
+   "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "site": "European Spaceflight",
+   "at": "2027-01-01T06:00:51Z",
+   "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio…"
+  },
+  {
+   "id": 41640,
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "site": "NASA",
+   "at": "2027-01-01T05:05:00Z",
+   "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
+  },
+  {
+   "id": 41641,
+   "title": "2027 and Still Counting",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "site": "NASA",
+   "at": "2027-01-01T05:00:00Z",
+   "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own."
+  },
+  {
+   "id": 41639,
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "site": "NASA",
+   "at": "2027-01-01T03:02:03Z",
+   "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for…"
+  },
   {
    "id": 41638,
    "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
@@ -1568,38 +1600,6 @@
    "site": "NASA",
    "at": "2026-12-11T05:00:00Z",
    "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images."
-  },
-  {
-   "id": 41162,
-   "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-   "site": "Spaceflight Now",
-   "at": "2026-12-11T02:11:23Z",
-   "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028."
-  },
-  {
-   "id": 41161,
-   "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-   "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-   "site": "NASASpaceflight",
-   "at": "2026-12-11T01:46:57Z",
-   "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…"
-  },
-  {
-   "id": 41160,
-   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-   "site": "NASA",
-   "at": "2026-12-10T22:55:00Z",
-   "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers…"
-  },
-  {
-   "id": 41159,
-   "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-   "site": "NASA",
-   "at": "2026-12-10T16:30:00Z",
-   "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far…"
   }
  ]
 }
