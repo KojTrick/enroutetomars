@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:49:18.873Z",
+ "updated": "2027-01-02T06:39:35.873Z",
  "items": {
   "c277ebf9-3ce3-49d6-b212-2f350a2b89ee": {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -706,7 +706,7 @@
    "site": "Vandenberg SFB, CA, USA",
    "country": "US",
    "countryName": "United States of America",
-   "updatedAt": "2026-12-29T20:33:23Z",
+   "updatedAt": "2027-01-02T01:02:11Z",
    "image": {
     "url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
     "thumb": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
@@ -750,16 +750,16 @@
    },
    "boosters": [
     {
-     "serial": "B1088",
+     "serial": "B1093",
      "type": "Core",
-     "flight": 22,
+     "flight": 20,
      "reused": true,
-     "about": "Falcon 9 booster.",
-     "previous": "2026-12-05T21:00:00Z",
+     "about": "Falcon 9 booster debuting on Starlink Group 11-11.",
+     "previous": "2026-12-17T06:19:16Z",
      "landing": {
       "attempt": true,
       "success": null,
-      "about": "The Falcon 9 first stage B1088 will land on Landing Zone 4 after its 22nd flight.",
+      "about": "The Falcon 9 first stage B1093 will land on Landing Zone 4 after its 20th flight.",
       "place": "Landing Zone 4",
       "code": "LZ-4",
       "type": "RTLS",

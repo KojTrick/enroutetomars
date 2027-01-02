@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01T23:49:18.873Z",
+ "updated": "2027-01-02T06:39:35.873Z",
  "articles": [
+  {
+   "id": 41644,
+   "title": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+   "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "site": "European Spaceflight",
+   "at": "2027-01-02T06:00:42Z",
+   "summary": "Polish rocket builder SpaceForest has proposed financing the construction of a permanent suborbital launch facility on the country’s Baltic coast. In an 11 December…"
+  },
+  {
+   "id": 41643,
+   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "site": "NASA",
+   "at": "2027-01-02T05:05:00Z",
+   "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover…"
+  },
   {
    "id": 41642,
    "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
@@ -1584,22 +1600,6 @@
    "site": "European Spaceflight",
    "at": "2026-12-11T06:00:47Z",
    "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has…"
-  },
-  {
-   "id": 41163,
-   "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-   "site": "NASA",
-   "at": "2026-12-11T05:05:00Z",
-   "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day…"
-  },
-  {
-   "id": 41164,
-   "title": "Twin Cyclones, Opposite Spin",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "site": "NASA",
-   "at": "2026-12-11T05:00:00Z",
-   "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images."
   }
  ]
 }
